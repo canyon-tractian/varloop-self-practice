@@ -101,8 +101,8 @@ new, harder problems.
 
 \section{Setup}
 
-\paragraph{Model.} TML-d24-varloop-research \cite{tml2026varloop} is a 24-layer decoder-only transformer with sparse
-mixture-of-experts feed-forward layers, 26.4B parameters, released with open weights under Apache~2.0. The middle 12 layers
+\paragraph{Model.} We use TML-d24-varloop-research \cite{tml2026varloop}, a 24-layer decoder-only transformer with sparse
+mixture-of-experts feed-forward layers and 26.4B parameters, released with open weights under Apache~2.0. The middle 12 layers
 (6--17) run a variable number of times with shared weights; the model was trained with 1 to 5 passes. According to the model
 card, 3.4B parameters are active per token at 1 pass and 5.4B at 3 passes. The card also states that 3 passes dominated the
 later stages of training and that performance at other pass counts may understate what a model trained for them could reach.
@@ -413,7 +413,7 @@ one-step result is useful as a cheap, teacher-free tune-up for local models, and
 next.
 
 \paragraph{Release.} Code for task writing, sandboxed checking, search, repair, training and scoring, and the
-model-written drills and problems, are at \url{https://github.com/canyon-tractian/varloop-self-practice}.
+model-written drills and problems, are available at\\ \url{https://github.com/canyon-tractian/varloop-self-practice}.
 
 \begin{thebibliography}{9}
 \bibitem[Chen et~al.(2026a)]{chen2026recurrence}
@@ -446,10 +446,10 @@ Thinking Machines Lab.
 \newblock TML-d24-varloop-research (model card).
 \newblock \url{https://huggingface.co/thinkingmachines/tml-d24-varloop-research}, November 2026.
 
-\bibitem[LeetCodeDataset()]{leetcodedataset}
-newfacade.
-\newblock LeetCodeDataset.
-\newblock \url{https://huggingface.co/datasets/newfacade/LeetCodeDataset}. \textit{[check for an accompanying paper to cite]}
+\bibitem[Xia et~al.(2025)]{leetcodedataset}
+Y.~Xia, W.~Shen, Y.~Wang, J.~K.~Liu, H.~Sun, S.~Wu, J.~Hu, X.~Xu.
+\newblock LeetCodeDataset: A Temporal Dataset for Robust Evaluation and Efficient Training of Code LLMs.
+\newblock arXiv:2504.14655, 2025.
 \end{thebibliography}
 
 \end{document}
