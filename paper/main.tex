@@ -1,0 +1,455 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{microtype}
+\usepackage[numbers]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\definecolor{cbase}{HTML}{8A8A8A}\definecolor{cone}{HTML}{257DE0}\definecolor{ctwo}{HTML}{F47230}
+\setlist{itemsep=2pt,topsep=4pt}
+
+\title{Autonomous Self-Optimization of a Variable-Loop Transformer}
+\author{%
+  Canyon Grey Dell'Omo\\[2pt]
+  \normalsize \today
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A variable-loop transformer can run its shared middle layers more or fewer times on the same weights, trading compute for
+quality at inference. We ask whether such a model can use that dial on itself: spend idle compute at high depth on tasks it
+writes and checks itself, then fold the checked results back into its own weights, with no teacher model and no human data.
+We study this on the open 26B-parameter TML-d24-varloop-research model with a small low-rank update (3.3M parameters) to the
+attention of the looped layers. Three findings. (1)~On reasoning drills the model invents and writes generator and checker
+programs for, practising at 3 passes raises 1-pass accuracy on held-out instances from 240 to 337 of 520 without hurting 3
+passes; controls show the gain needs both the deeper teacher and the checker, and it does not carry to drill types that were
+not practised. (2)~On hard programming problems the model sets for itself, with a brute-force reference as the judge and
+repeated sampling as the teacher, one round of practice raises first-try accuracy at 3 passes on a trusted outside set of 208
+LeetCode problems from 41.2\% to 45.0\% at unchanged inference cost, and on the model's own held-out problems from 25.9\% to
+36.0\%; a second training seed gives the same result on both tests. (3)~The gain does not compound. Four designs for a second round (the
+same problems with more attempts and repair loops, more training on the old data, fresh harder problems with long attempts,
+and fresh problems keeping only the model's unedited answers) all stay at the level of the first round. On this setup,
+self-practice behaves as a one-time tune-up rather than a learning loop. We release the code and the model-written tasks.
+\end{abstract}
+
+\section{Introduction}
+
+Looped language models reuse a block of layers several times per token. When the number of passes can be chosen at inference
+time, one set of weights offers a range of cost and quality: fewer passes are cheaper, more passes are better. That makes
+a simple idea available. The same model, run deeper or sampled many times, is a stronger problem solver than itself run
+shallow and once. If it has spare time, it can act as its own teacher.
+
+We call this the \emph{night shift}: while nobody is using a local model, it writes practice tasks, solves them the
+expensive way, checks the answers with programs, and trains on what passed, so that the cheap first attempt the next day is
+better. Nothing outside the model is involved except a Python interpreter.
+
+Recent work has shown that deeper passes of a looped model can teach its shallower passes
+\cite{chen2026recurrence,wang2026loopopd,seo2026fluent}. Those methods take their questions from existing datasets and use
+no correctness filter. Self-generated, interpreter-verified programming practice for ordinary language models goes back to
+\citet{haluptzok2022}. We combine the two on a production-scale variable-loop model and ask three questions:
+
+\begin{enumerate}
+\item Can the model author its own practice, tasks and checkers included, and benefit from it?
+\item Is the benefit an efficiency gain only (shallow catches up with deep), or can the ceiling move (deep gets better too)?
+\item Does it compound over rounds?
+\end{enumerate}
+
+Our answers are yes, both, and no. The third answer is the main limitation of the method, and we report it in the same
+detail as the positive results.
+
+\paragraph{Contributions.}
+\begin{itemize}
+\item A checker-gated self-practice recipe for a variable-loop model in which the model writes the tasks and the programs
+that generate and grade them, with controls that isolate the role of the deeper teacher and of the checker
+(Section~\ref{sec:drills}).
+\item A hard-problem variant for code in which correctness is judged against a slow brute-force reference the model writes,
+so the model can set problems it cannot solve on a first try, and repeated sampling is the teacher
+(Section~\ref{sec:hard}). One round improves first-try accuracy at full depth on an outside test.
+\item A negative result with four second-round designs, including fresh problems pitched at the model's own failure level
+(Section~\ref{sec:rounds}).
+\end{itemize}
+
+\section{Related work}
+
+\paragraph{Deep-to-shallow self-distillation in looped models.}
+\citet{chen2026recurrence} retrofit a 1B model with a shared recurrent block, generate greedy continuations at greater depth
+and train the block through a single pass, explicitly without reference answers or correctness filtering; one-pass accuracy
+on math benchmarks improves. \citet{wang2026loopopd} distil the terminal loop of Ouro models into an intermediate loop with
+an on-policy reverse-KL loss on an existing math dataset, and refresh the teacher as training proceeds.
+\citet{seo2026fluent} distil the final-loop prediction into earlier loops with an anchor on the final loop and a learned exit
+gate, for control policies and language models. \citet{chen2026seopd} do the analogous thing across the thinking and
+non-thinking modes of an ordinary model. In all four the questions come from existing data and the targets are not checked.
+Our drill experiments confirm the core effect on a different, much larger model and add two things: the tasks and checkers
+are written by the model, and a control shows that without the checker-plus-depth combination the effect disappears or turns
+harmful (Section~\ref{sec:controls}).
+
+\paragraph{Self-generated, verified programming practice.}
+\citet{haluptzok2022} have a language model generate programming puzzles, sample many candidate solutions, keep those the
+Python interpreter verifies, and fine-tune on them; test accuracy more than doubles. They also report a second iteration
+with only small further gains and note that performance ``may have plateaued''. Our hard-coding experiment is in this
+tradition, with differences in setting: a variable-loop model where depth is part of the teacher, problems whose judge is a
+brute-force reference plus a time limit rather than a self-verifying puzzle, and evaluation of first-try accuracy at fixed
+inference cost. Our second-round result agrees with theirs and extends it: the plateau persists when the second round uses
+new, harder problems.
+
+\section{Setup}
+
+\paragraph{Model.} TML-d24-varloop-research \cite{tml2026varloop} is a 24-layer decoder-only transformer with sparse
+mixture-of-experts feed-forward layers, 26.4B parameters, released with open weights under Apache~2.0. The middle 12 layers
+(6--17) run a variable number of times with shared weights; the model was trained with 1 to 5 passes. According to the model
+card, 3.4B parameters are active per token at 1 pass and 5.4B at 3 passes. The card also states that 3 passes dominated the
+later stages of training and that performance at other pass counts may understate what a model trained for them could reach.
+This matters for interpreting our 1-pass gains: part of what practice recovers at 1 pass may be this known deficit.
+
+\paragraph{Serving and scoring.} We serve the unmodified checkpoint with SGLang, one server per pass count, low reasoning
+effort, and a 4,000-token reply cap unless stated. A reply counts only if it finishes within the cap and passes the task's
+checker. The server is not deterministic at temperature~0: about a quarter of individual answers on hard problems flip
+between identical runs, and totals move by a few tasks. We therefore repeat scoring runs (three or four per condition) and
+report per-problem differences in pass rate with standard errors.
+
+\paragraph{Update.} All training uses the same small update: rank-16 LoRA on the attention projections (q, k, v, o) of the
+looped layers, 48 matrices and 3.3M trainable parameters, learning rate $2\times10^{-4}$, hard-label loss on the model's own
+reasoning and answer for checked-correct replies. Each training step runs the forward pass at 1 or 3 passes chosen at
+random. The adapter is merged into the weights (a relative change of roughly 1\%) and the merged model is served exactly as
+the original. A later round can start from an earlier round's merged weights.
+
+\paragraph{Sandbox.} All model-written code (task generators, checkers, brute-force references, candidate solutions) runs
+in a restricted subprocess with CPU and memory limits and a deny-list of imports and calls.
+
+\section{Self-written drills: shallow catches up with deep}
+\label{sec:drills}
+
+\subsection{Method}
+The model is asked for ideas for reasoning drills that are checkable by program, then writes two Python functions for each:
+\texttt{make(rng)}, which produces a question, and \texttt{check(question, answer)}. A drill is kept if its programs run,
+are repeatable, vary their outputs, and separate pass counts on a probe (3 passes solves a fair share, 1 pass fewer). In the
+first full round 13 drill types survive. For each, fresh instances are solved at 3 passes; replies that pass the checker
+become training rows. Held-out instances of the same drill types are never trained on.
+
+\subsection{Results}
+Table~\ref{tab:drills} shows the main round. 1-pass accuracy on held-out instances rises from 240 to 337 of 520 (a second
+training seed gives 325), while 3-pass accuracy is unchanged. Repeated scoring of the same model moves these totals by
+about $\pm3$. Because some 1-pass failures are replies that hit the token cap, we rescored with a 12,000-token cap: the
+gain remains (275 to 339), so roughly two thirds of it is not a cap effect.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcc}
+\toprule
+Held-out drill instances (520) & 1 pass & 3 passes \\
+\midrule
+Untrained & 240 & 482 \\
+Self-practice, 3-pass teacher, checker gate & 337 & 489 \\
+\quad second seed & 325 & 488 \\
+\midrule
+Control: train at 3 passes only & 224 & -- \\
+Control: 1-pass teacher (same checker) & 244 & 373 \\
+\bottomrule
+\end{tabular}
+\caption{Model-written drills. Counts of held-out instances answered correctly within the cap.}
+\label{tab:drills}
+\end{table}
+
+\subsection{Controls}
+\label{sec:controls}
+\emph{Training at 3 passes only} on the same rows gives no 1-pass gain (224), so the effect is not generic fine-tuning on the
+drill format: the update has to be applied through the shallow computation. \emph{Using the 1-pass model as its own
+teacher}, with the same checker, gives no 1-pass gain (244) and damages 3 passes, on the drills (482 to 373) and on a
+separate nine-family benchmark of 720 tasks (641 to 580). Checked answers from the shallow model are a biased
+sample of what it already does; training on them narrows the model. An earlier round that trained through 1 pass only
+showed the same kind of damage at 3 passes; mixing 1 and 3 passes during training removed it.
+
+\subsection{Transfer}
+A broader round kept 38 drill types of 77 proposed, practised 29 and held 9 types out entirely. On practised types 1-pass
+accuracy rose from 301 to 391 of 696. On the 9 never-practised types it did not move (122 to 119 of 216). The gain is
+specific to the kinds of task practised. We also ran the same recipe on easy, self-set programming exercises: replies became
+22--31\% shorter with no detectable change in accuracy (HumanEval and MBPP combined: 478 to 486 of 591 at 1 pass), though an
+audit judged that experiment underpowered, with most training rows already solvable at 1 pass.
+
+\section{Hard self-set programming problems: the ceiling moves once}
+\label{sec:hard}
+
+Drills that 3 passes already solves can only pull 1 pass up towards 3 passes. To move the 3-pass ceiling the model needs
+problems it fails at full depth, which raises the question of how to check an answer to a problem the model cannot solve.
+
+\subsection{Method}
+The model is asked for competitive-programming-style problems it would expect to get wrong on a first attempt. For each it
+writes a problem statement, a slow but obviously correct brute-force solution, and generators for small and large inputs. A
+candidate solution passes if it matches the brute force on up to 40 small inputs and finishes the large inputs inside a CPU
+limit. A problem is kept if the programs run repeatably, the outputs vary, the brute force passes its own small inputs, and
+a do-nothing function fails. Of 436 kept problems, 327 are for practice and 109 are held out; on 406 the brute force is too
+slow for the large inputs, so a passing solution must be more efficient than the reference.
+
+The teacher is search: 8 independent attempts per practice problem at 3 passes and temperature 0.8, with no feedback
+between attempts, so every winner is a valid first-try example. The untrained model solves 102 of 327 practice problems on
+a first try at 3 passes; search solves 175, of which 75 were failed by the first try. Up to 4 of the shortest winners per
+problem (554 rows) are used for training.
+
+\subsection{Results on the model's own held-out problems}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{Mean passes of 109} & \multicolumn{2}{c}{Per-problem change (points)} \\
+ & 1 pass & 3 passes & 1 pass & 3 passes \\
+\midrule
+Untrained & 9.8 & 28.2 & & \\
+Night 1, seed 0 & 14.0 & 39.2 & $+3.9\pm1.6$ & $+10.1\pm2.7$ \\
+Night 1, seed 1 & 15.8 & 37.8 & $+5.5\pm1.9$ & $+8.7\pm2.1$ \\
+Night 1, small dose (2 epochs, 2 winners) & 12.2 & 35.8 & $+2.3\pm1.3$ & $+6.9\pm2.5$ \\
+\bottomrule
+\end{tabular}
+\caption{First-try accuracy on 109 held-out self-set problems, four scoring runs each, 4,000-token cap. $\pm$ is one
+standard error of the per-problem difference from untrained.}
+\label{tab:held}
+\end{table}
+
+With a 12,000-token cap at 3 passes the direction is the same but not clear of run-to-run noise (untrained 44, 52, 48 of 109
+across three runs; trained 52, 52, 55). HumanEval and MBPP do not change.
+
+An audit of this experiment found that the self-written judges are weak in specific ways: on roughly 45\% of problems the
+large inputs are only timed, not compared; about a quarter of sampled training rows were slow solutions that passed anyway;
+and 13--16\% of held-out problems are near-duplicates of practice problems, accounting for about a quarter of the gain. No
+leakage of held-out problems into training was found. The numbers in Table~\ref{tab:held} should be read as an upper bound.
+
+\subsection{Results on a trusted outside test}
+We therefore scored the same models on the test split of a public LeetCode dataset \cite{leetcodedataset}, using the
+dataset's own tests, keeping the 208 problems whose reference solution passes our scorer.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{Mean passes of 208} & \multicolumn{2}{c}{Per-problem change (points)} \\
+ & 1 pass & 3 passes & 1 pass & 3 passes \\
+\midrule
+Untrained & 50.3 & 85.7 & & \\
+Night 1, seed 0 & 55.0 & 93.7 & $+2.2\pm1.4$ & $+3.8\pm1.6$ \\
+Night 1, seed 1 & 55.0 & 95.7 & $+2.2\pm1.4$ & $+4.8\pm1.7$ \\
+\bottomrule
+\end{tabular}
+\caption{LeetCode, three scoring runs each, 4,000-token cap. $\pm$ is one standard error of the per-problem difference from untrained.}
+\label{tab:lc}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=9.5cm,height=6cm,xmin=0.6,xmax=1.5,ymin=18,ymax=50,
+  xlabel={Inference compute per problem (untrained 1 pass $=1$)},ylabel={LeetCode solved first try (\%)},
+  label style={font=\small},tick label style={font=\small},ymajorgrids,grid style={gray!20},axis line style={gray!60},tick style={draw=none}]
+\draw[gray!55,line width=0.8pt,-stealth] (axis cs:1.000,24.2)--(axis cs:0.905,26.2);
+\draw[gray!55,line width=0.8pt,-stealth] (axis cs:1.292,41.2)--(axis cs:1.290,44.5);
+\addplot[only marks,mark=*,mark size=3pt,cbase] coordinates {(1.000,24.2) (1.292,41.2)};
+\addplot[only marks,mark=*,mark size=3pt,cone] coordinates {(0.897,26.4) (1.290,45.0)};
+\node[font=\small,anchor=west] at (axis cs:1.02,23.6) {1 pass, untrained: 24.2};
+\node[font=\small,anchor=east] at (axis cs:0.885,27.6) {after: 26.4};
+\node[font=\small,anchor=east] at (axis cs:1.275,41.0) {3 passes, untrained: 41.2};
+\node[font=\small,anchor=east] at (axis cs:1.275,45.4) {after: 45.0};
+\end{axis}
+\end{tikzpicture}
+\caption{Score against inference compute on 208 LeetCode problems, before (grey) and after (blue) one round of self-practice.
+Compute is mean reply tokens times the parameters active per token at that pass count (3.4B at 1 pass, 5.4B at 3 passes),
+relative to the untrained model at 1 pass. At 3 passes the score rises at the same compute; at 1 pass it rises slightly
+while replies get about 10\% shorter.}
+\label{fig:cost}
+\end{figure}
+
+The 3-pass gain is concentrated in medium problems ($+6.2\pm3.0$ points on 92 problems for seed 0, $+5.4\pm3.1$ for seed 1). Hard problems barely move; most
+replies to them hit the token cap. Mean reply length at 3 passes is unchanged (about 2,490 tokens before and after), so the
+gain comes at the same inference cost (Figure~\ref{fig:cost}): the same weights' size, the same number of passes, the same number of tokens.
+At 1 pass replies are about 10\% shorter. The two independently trained night-1 seeds agree (Table~\ref{tab:lc}). Every model trained in
+Section~\ref{sec:rounds} starts from the seed-0 weights and retains a gain of 3.4 to 4.6 points over untrained on this
+test, so the gain also survives further training.
+
+\section{A second night does not compound}
+\label{sec:rounds}
+
+We tried four designs for a second round, each trained from the night-1 weights with the same recipe.
+
+\paragraph{Night 2: same problems, harder search.} The night-1 model makes 8 fresh attempts per practice problem, up to 24
+on problems still unsolved, and then enters repair loops on finished wrong answers: it is shown the failing input and the
+expected output (or ``too slow'') for up to three turns. A repaired answer is not a first-try example, so the model writes,
+from scratch, the reasoning that leads to the repaired code, and that pair becomes the training row. Winners for a problem
+must agree with each other on the large inputs. The trained model solved 181 practice problems in 8 attempts against 175
+for the untrained model; 2,128 further attempts added 12 problems and 97 repair chains added 9. On 76 of the 121 problems
+still unsolved every attempt had run out of tokens.
+
+\paragraph{Control: more training.} The same number of additional epochs on the night-1 data.
+
+\paragraph{Night 3: fresh problems at the model's failure level.} The night-1 model writes new problems. The prompt shows it
+which of the previous problems it now solves on nearly every attempt, which it solves occasionally, and which it never
+solved, and asks for problems at the middle level or slightly harder. Of 1,005 written, 827 pass the filters. The model
+takes one first try at each (311 pass) and only the 516 failures go to search, now with a 12,000-token cap and 6 attempts.
+Search solves 274 of them and repair loops 43 more; 488 winning attempts are longer than 4,000 tokens. Winners too long to
+train on are rewritten short in the same way as repaired answers. The training set is 605 rows from 301 problems, all new
+and all failed on a first try; 288 of the rows are rewritten.
+
+\paragraph{Night 3, plain rows.} The same, keeping only the 317 rows (147 problems) that are the model's own unedited
+replies.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{LeetCode (208)} & \multicolumn{2}{c}{Own held-out (109)} \\
+ & 1 pass & 3 passes & 1 pass & 3 passes \\
+\midrule
+Untrained & 50.3 & 85.7 & 9.8 & 28.2 \\
+Night 1 & 55.0 & 93.7 & 14.0 & 39.2 \\
+\midrule
+Night 2 (same problems) & 57.0 & 92.7 & 15.5 & 36.8 \\
+Control (more training) & 58.0 & 93.3 & 12.2 & 38.8 \\
+Night 3 (fresh, half rewritten) & 53.7 & 92.7 & 10.8 & 34.8 \\
+Night 3, plain rows & 59.7 & 95.3 & 16.2 & 37.5 \\
+\bottomrule
+\end{tabular}
+\caption{Mean first-try passes. No second-round design separates from night 1.}
+\label{tab:rounds}
+\end{table}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcccc}
+\toprule
+Change from night 1 (points) & \multicolumn{2}{c}{LeetCode} & \multicolumn{2}{c}{Own held-out} \\
+ & 1 pass & 3 passes & 1 pass & 3 passes \\
+\midrule
+Night 2 & $+1.0\pm1.5$ & $-0.5\pm1.5$ & $+1.5\pm1.8$ & $-2.1\pm2.4$ \\
+Control & $+1.4\pm1.5$ & $-0.2\pm1.4$ & $-1.8\pm2.3$ & $-0.6\pm2.3$ \\
+Night 3 & $-0.6\pm1.3$ & $-0.5\pm1.5$ & $-3.7\pm1.8$ & $-3.7\pm2.5$ \\
+Night 3, plain rows & $+2.2\pm1.5$ & $+0.8\pm1.5$ & $+1.8\pm2.0$ & $-2.1\pm2.0$ \\
+\bottomrule
+\end{tabular}
+\caption{Per-problem difference in pass rate against the night-1 model (three runs each), $\pm$ one standard error.}
+\label{tab:paired}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=6.1cm,height=5.1cm,xmin=36,xmax=50,ymin=0.2,ymax=6.6,ytick={1,2,3,4,5,6},yticklabels={{Night 3: plain rows},{Night 3: fresh problems},{Control: more training},{Night 2: same problems},{Night 1},{Untrained}},xlabel={LeetCode, 3 passes: solved first try (\%)},xlabel style={font=\small},tick label style={font=\small},xmajorgrids,grid style={gray!20},axis line style={gray!60},tick style={draw=none},]
+\draw[cone,dashed,line width=0.6pt] (axis cs:45.03,0.2)--(axis cs:45.03,6.6);
+\addplot[only marks,mark=*,mark size=1.1pt,cbase,opacity=0.55] coordinates {(41.83,5.78) (38.94,5.78) (42.79,5.78)};
+\addplot[only marks,mark=*,mark size=3pt,cbase] coordinates {(41.19,6)};
+\addplot[only marks,mark=*,mark size=1.1pt,cone,opacity=0.55] coordinates {(42.79,4.78) (46.15,4.78) (46.15,4.78)};
+\addplot[only marks,mark=*,mark size=3pt,cone] coordinates {(45.03,5)};
+\addplot[only marks,mark=*,mark size=1.1pt,ctwo,opacity=0.55] coordinates {(44.23,3.78) (45.67,3.78) (43.75,3.78)};
+\addplot[only marks,mark=*,mark size=3pt,ctwo] coordinates {(44.55,4)};
+\addplot[only marks,mark=*,mark size=1.1pt,ctwo,opacity=0.55] coordinates {(44.71,2.78) (45.67,2.78) (44.23,2.78)};
+\addplot[only marks,mark=*,mark size=3pt,ctwo] coordinates {(44.87,3)};
+\addplot[only marks,mark=*,mark size=1.1pt,ctwo,opacity=0.55] coordinates {(43.27,1.78) (43.27,1.78) (47.12,1.78)};
+\addplot[only marks,mark=*,mark size=3pt,ctwo] coordinates {(44.55,2)};
+\addplot[only marks,mark=*,mark size=1.1pt,ctwo,opacity=0.55] coordinates {(46.63,0.78) (45.19,0.78) (45.67,0.78)};
+\addplot[only marks,mark=*,mark size=3pt,ctwo] coordinates {(45.83,1)};
+\end{axis}
+\begin{axis}[width=6.1cm,height=5.1cm,xmin=22,xmax=42,ymin=0.2,ymax=6.6,ytick={1,2,3,4,5,6},yticklabels={{},{},{},{},{},{}},xlabel={Own held-out, 3 passes: solved first try (\%)},xlabel style={font=\small},tick label style={font=\small},xmajorgrids,grid style={gray!20},axis line style={gray!60},tick style={draw=none},at={(6.7cm,0)},]
+\draw[cone,dashed,line width=0.6pt] (axis cs:36.01,0.2)--(axis cs:36.01,6.6);
+\addplot[only marks,mark=*,mark size=1.1pt,cbase,opacity=0.55] coordinates {(27.52,5.78) (26.61,5.78) (24.77,5.78) (24.77,5.78)};
+\addplot[only marks,mark=*,mark size=3pt,cbase] coordinates {(25.92,6)};
+\addplot[only marks,mark=*,mark size=1.1pt,cone,opacity=0.55] coordinates {(36.70,4.78) (35.78,4.78) (33.94,4.78) (37.61,4.78)};
+\addplot[only marks,mark=*,mark size=3pt,cone] coordinates {(36.01,5)};
+\addplot[only marks,mark=*,mark size=1.1pt,ctwo,opacity=0.55] coordinates {(33.94,3.78) (32.11,3.78) (33.94,3.78) (34.86,3.78)};
+\addplot[only marks,mark=*,mark size=3pt,ctwo] coordinates {(33.72,4)};
+\addplot[only marks,mark=*,mark size=1.1pt,ctwo,opacity=0.55] coordinates {(36.70,2.78) (38.53,2.78) (30.28,2.78) (36.70,2.78)};
+\addplot[only marks,mark=*,mark size=3pt,ctwo] coordinates {(35.55,3)};
+\addplot[only marks,mark=*,mark size=1.1pt,ctwo,opacity=0.55] coordinates {(31.19,1.78) (33.94,1.78) (30.28,1.78) (32.11,1.78)};
+\addplot[only marks,mark=*,mark size=3pt,ctwo] coordinates {(31.88,2)};
+\addplot[only marks,mark=*,mark size=1.1pt,ctwo,opacity=0.55] coordinates {(36.70,0.78) (34.86,0.78) (33.94,0.78) (32.11,0.78)};
+\addplot[only marks,mark=*,mark size=3pt,ctwo] coordinates {(34.40,1)};
+\end{axis}
+\end{tikzpicture}
+\caption{No second-round design moves past night 1. Large dots are means, small dots single scoring runs; the dashed line marks the night-1 mean. Grey: untrained. Blue: one round of self-practice. Orange: second rounds trained from the night-1 weights.}
+\label{fig:rounds}
+\end{figure}
+
+No design improves on night 1 (Tables~\ref{tab:rounds} and~\ref{tab:paired}, Figure~\ref{fig:rounds}). The plain-rows variant has the best LeetCode
+means, but its paired differences are within about one and a half standard errors of zero and it is lower on the held-out
+set at 3 passes. The half-rewritten night 3 is the only variant that loses ground (1 pass, held-out), which suggests that
+rows whose reasoning was written after the fact are worse teaching material than the model's own first-try reasoning.
+
+\paragraph{The material was new; the model learned it; the tests did not move.} On 24 training answers held back from each
+run, night 3 reduced the loss substantially (0.63 to 0.41 at 3 passes), while night 2, the control and the plain-rows run
+left it essentially unchanged. So the model did fit the new, harder material in night 3, and this did not translate into
+first-try accuracy on the tests. Conversely, night 1 itself produced its gain with little movement in this loss. Held-back
+loss on self-generated data was not a useful predictor of benefit in either direction.
+
+\section{What kind of change is this?}
+
+Several observations point the same way. The night-1 gain did not grow with dose: 2 epochs on 2 winners per problem and 6
+epochs on 4 winners gave gains that do not differ significantly. Further rounds with very different inputs land at the same
+level. The visible changes after night 1 are behavioural: more replies finish inside the cap, replies are shorter at 1
+pass, and efficient approaches appear earlier. The update is small, about 1\% of the norm of the attention weights of
+twelve layers, learned from a few hundred examples.
+
+Our reading is that one round of self-practice adjusts how the model uses abilities it already has, under the conditions it
+was practised in, and that this adjustment is exhausted quickly. We did not find evidence that the model acquires new
+problem-solving ability this way. Whether a larger trainable subspace, an order of magnitude more solved problems per
+round, or stronger judges would change this is open.
+
+\section{Limitations}
+
+One model family and one model. A single small adapter configuration. Self-written judges with known weaknesses, so the
+own-problem numbers are upper bounds; the outside test is small (208 problems) and its gain, while reproduced across
+models, is a few points. A non-deterministic server, handled by repetition rather than removed. The drill result may partly
+reflect the model's documented under-training at 1 pass. The second-round experiments explore four designs, not the space;
+in particular we did not scale the number of problems per round or the size of the update. The first two drill rounds used
+task families scripted by us; only later rounds are fully model-authored.
+
+\section{Conclusion}
+
+A variable-loop model can improve itself once with nothing but its own compute and a Python interpreter: it writes tasks and
+checkers, solves them deeper or by repeated sampling, and distils the checked results into cheaper and somewhat better first
+attempts. The deeper teacher and the checker are both necessary. On this setup the improvement does not repeat. We think the
+one-step result is useful as a cheap, teacher-free tune-up for local models, and the plateau is the concrete problem to solve
+next.
+
+\paragraph{Release.} Code for task writing, sandboxed checking, search, repair, training and scoring, and the
+model-written drills and problems, are at \url{https://github.com/canyon-tractian/varloop-self-practice}.
+
+\begin{thebibliography}{9}
+\bibitem[Chen et~al.(2026a)]{chen2026recurrence}
+H.~Chen, J.~Elsdon, C.~Goksen.
+\newblock Learning from Recurrence: Internalizing Depth-Induced Preferences in Looped Language Models.
+\newblock arXiv:2611.33468, 2026.
+
+\bibitem[Wang et~al.(2026)]{wang2026loopopd}
+Y.~Wang, R.~Qian, Y.~Li, H.~Yao, W.~Wang.
+\newblock Recurrent Self-Improvement: Dynamic Cross-Loop On-Policy Distillation for Looped Language Models.
+\newblock arXiv:2610.10623, 2026.
+
+\bibitem[Seo et~al.(2026)]{seo2026fluent}
+M.~Seo, H.-S.~Kim, C.~Kim.
+\newblock Practice Makes Fluent: Learning to Use Earlier Predictions in Looped Models.
+\newblock arXiv:2611.33722, 2026.
+
+\bibitem[Chen et~al.(2026b)]{chen2026seopd}
+X.~Chen, S.~Zhou, K.~Liang, X.~Liu.
+\newblock SeOPD: Self-Evolving LLMs via Online Policy Distillation from Self-Generated Chain-of-Thought.
+\newblock arXiv:2609.33181, 2026.
+
+\bibitem[Haluptzok et~al.(2022)]{haluptzok2022}
+P.~Haluptzok, M.~Bowers, A.~T.~Kalai.
+\newblock Language Models Can Teach Themselves to Program Better.
+\newblock arXiv:2207.14502, 2022.
+
+\bibitem[Thinking Machines Lab(2026)]{tml2026varloop}
+Thinking Machines Lab.
+\newblock TML-d24-varloop-research (model card).
+\newblock \url{https://huggingface.co/thinkingmachines/tml-d24-varloop-research}, November 2026.
+
+\bibitem[LeetCodeDataset()]{leetcodedataset}
+newfacade.
+\newblock LeetCodeDataset.
+\newblock \url{https://huggingface.co/datasets/newfacade/LeetCodeDataset}. \textit{[check for an accompanying paper to cite]}
+\end{thebibliography}
+
+\end{document}

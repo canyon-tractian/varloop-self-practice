@@ -1,0 +1,3622 @@
+[
+ {
+  "name": "count_all_overlapping_pattern_occurrences",
+  "desc": "Given a text string and a list of nonempty patterns, return the total number of overlapping occurrences of any pattern in the text."
+ },
+ {
+  "name": "count_lattice_paths_avoiding_one_cell",
+  "desc": "Given a positive integer grid size m by n and one forbidden cell, return the number of monotone paths from the upper-left cell to the lower-right cell."
+ },
+ {
+  "name": "count_inversions_with_shift",
+  "desc": "Given an integer array and an integer shift, return the number of pairs i < j for which arr[i] - arr[j] > shift."
+ },
+ {
+  "name": "count_subarrays_with_minimum_k",
+  "desc": "Given a nonnegative integer array and a target value k, return the number of contiguous subarrays whose minimum element equals k."
+ },
+ {
+  "name": "min_swaps_to_preserve_subarray_order",
+  "desc": "Given a permutation 0..n-1 and a query list of intervals, return for each interval the minimum number of adjacent swaps needed to make the permutation strictly increasing inside that interval only."
+ },
+ {
+  "name": "weighted_string_matching_count",
+  "desc": "Given a text string and a list of patterns, return the sum, over all patterns, of the number of distinct start indices in the text where that pattern occurs."
+ },
+ {
+  "name": "xor_path_count_in_grid",
+  "desc": "Given a grid of 0/1 values, return the number of paths from top-left to bottom-right moving only right or down whose xor of traversed cell values equals 0, modulo 10^9+7."
+ },
+ {
+  "name": "longest_repeating_substring_length",
+  "desc": "Given a string, return the length of its longest substring that occurs at least twice."
+ },
+ {
+  "name": "count_paths_with_same_min_max",
+  "desc": "Given an integer array along edges and a directed acyclic graph represented by node indices, return the number of distinct paths from node 0 to node n-1 whose maximum edge weight equals its minimum edge weight."
+ },
+ {
+  "name": "grid_min_cut_edge_weight",
+  "desc": "Given an undirected weighted graph with n nodes, return the minimum weight of an edge cut separating node 0 from node 1."
+ },
+ {
+  "name": "smallest_k_distinct_window",
+  "desc": "Given a string and a positive integer k, return the length of the shortest contiguous substring containing at least k distinct characters, or 0 if impossible."
+ },
+ {
+  "name": "minimum_xor_pair_count",
+  "desc": "Given a list of distinct integers, count the number of unordered pairs whose xor equals a given integer."
+ },
+ {
+  "name": "weighted_krohn_vardi_duplicates",
+  "desc": "Given an integer array, return the length of the shortest subarray that contains at least one duplicate pair and one adjacent unequal element; use exact ordering as stated."
+ },
+ {
+  "name": "fractional_sum_permutation_queries",
+  "desc": "Given an array a of distinct integers and a list of rotations queries (for each i, return sum over j of a[(j+i) mod n] mod (n+1)), return those query sums as a list."
+ },
+ {
+  "name": "edge_reconstruction_witness",
+  "desc": "Given two undirected graphs represented as adjacency lists with possible duplicate edges, return whether the second graph can be reconstructed from the degree pairing constraints of the first, otherwise -1."
+ },
+ {
+  "name": "segment_tree_range_add_range_sum_query",
+  "desc": "Answer many range-add and range-sum queries on a large array using lazy propagation without recomputing intervals."
+ },
+ {
+  "name": "fenwick_2d_prefix_sum_queries",
+  "desc": "Maintain a 2D grid under point updates and answer many 2D prefix-sum queries efficiently."
+ },
+ {
+  "name": "sparse_table_range_minimum_queries",
+  "desc": "Preprocess a large list once and answer many range-minimum queries in logarithmic or O(1) time."
+ },
+ {
+  "name": "heavy_light_path_query",
+  "desc": "Answer minimum/sum queries along arbitrary root-to-node paths in multiple trees efficiently."
+ },
+ {
+  "name": "binary_lifting_kth_ancestor",
+  "desc": "For many tree queries ask which vertex is exactly k levels above a given node."
+ },
+ {
+  "name": "dsu_on_tree_subtree_counts",
+  "desc": "For every tree node, count how many descendants match color or property requests, with queries answered quickly."
+ },
+ {
+  "name": "order_statistics_sliding_window_kth",
+  "desc": "For a sliding window over a very large stream, report the kth-smallest value in each window."
+ },
+ {
+  "name": "interval_stabbing_max_points",
+  "desc": "Given overlapping intervals of possibly different endpoints, compute exact stabbing depth and points with maximum load."
+ },
+ {
+  "name": "suffix_automaton_pattern_counts",
+  "desc": "Count occurrences of many patterns inside a large text cheaply."
+ },
+ {
+  "name": "rolling_hash_min_substring_window",
+  "desc": "Find the shortest window in text containing all patterns using hashing and sliding-window bookkeeping."
+ },
+ {
+  "name": "mobius_sieve_count_coprime_or_divisible",
+  "desc": "Count integers in a huge range having a divisor-sum property via inclusion-exclusion or Mobius sieve."
+ },
+ {
+  "name": "summatory_totient_upto",
+  "desc": "Compute 1 plus sum of Euler totient function values up to an extremely large N using fast number-theoretic sieving."
+ },
+ {
+  "name": "geometry_minimum_enclosing_triangle",
+  "desc": "Given many planar points, compute the minimum-area triangle whose vertices are points from the set."
+ },
+ {
+  "name": "graph_max_flow_and_min_cut",
+  "desc": "Compute maximum flow and a minimum-cut value for a large directed network with given capacities."
+ },
+ {
+  "name": "bitmask_dp_cold_game_outcome",
+  "desc": "Decide winning strategy or value of a small-board state game using memoized bitmask DP when brute force fails."
+ },
+ {
+  "name": "longest_repeated_substring_length",
+  "desc": "Given a string, return the length of the longest substring that occurs at least twice."
+ },
+ {
+  "name": "sliding_window_medians",
+  "desc": "Given an integer list and window size, return the median of every contiguous length-window subarray in order."
+ },
+ {
+  "name": "minimum_cost_path_binary",
+  "desc": "Given a rectangular grid containing only 0 and 1 step costs, return the minimum cost to move from top-left to bottom-right or None if unreachable."
+ },
+ {
+  "name": "offline_range_freq_queries",
+  "desc": "Given an integer array and queries of the form [left, right, value], return how many occurrence"
+ },
+ {
+  "name": "damerau_levenshtein_distance",
+  "desc": "Given two strings, return the minimum number of edits when insert, delete, substitute, and adjacent transposition operations are allowed."
+ },
+ {
+  "name": "min_insertions_to_palindrome",
+  "desc": "Given a string, return the minimum number of characters that must be inserted to make it a palindrome."
+ },
+ {
+  "name": "count_maximum_length_increasing_subsequences",
+  "desc": "Given an integer list, return the number of subsequences that attain the longest strictly increasing subsequence length."
+ },
+ {
+  "name": "maximum_weight_non_overlapping_intervals",
+  "desc": "Given intervals with integer (start, end, weight), return the maximum total weight of a collection of pairwise non-overlapping intervals."
+ },
+ {
+  "name": "shortest_paths_avoiding_nodes",
+  "desc": "Given a directed graph, source node, and forbidden nodes, return the shortest distance from the source to every reachable allowed node."
+ },
+ {
+  "name": "sliding_window_majority_count",
+  "desc": "Given an integer list and window size k, count the starting positions whose k-length window contains an element occurring at least ceil(k/2) times."
+ },
+ {
+  "name": "maximum_subrectangle_sum",
+  "desc": "Given a two-dimensional integer grid, return the maximum sum of any axis-aligned subrectangle."
+ },
+ {
+  "name": "range_add_range_sum_queries",
+  "desc": "Given an initial integer array and a sequence containing range-add and range-sum queries, return the results of the range-sum queries in order."
+ },
+ {
+  "name": "count_repeated_substrings",
+  "desc": "Given a string and integer minimum_length, return the number of distinct substrings of length at least minimum_length that occur at least twice in the string."
+ },
+ {
+  "name": "minimum_profitable_stock_trades",
+  "desc": "Given daily stock prices and a transaction limit k, return the maximum profit achievable while performing at most k buy-sell transactions."
+ },
+ {
+  "name": "longest_distinct_substring_sliding_window",
+  "desc": "Given a string and distinct integer k, return the length of the longest substring containing at most k distinct characters."
+ },
+ {
+  "name": "word_ladder_hops",
+  "desc": "Given a start word, a list of dictionary words, and a target word, return the minimum number of one-letter word-ladder hops from the start word to the target, or None if unreachable."
+ },
+ {
+  "name": "binary_search_escape_floor",
+  "desc": "Given an m by n grid where 1 denotes a wall and 0 a passage, source, and target, return the minimum number of moves to reach the target."
+ },
+ {
+  "name": "knapsack_partition_sum",
+  "desc": "Given positive integers, return a boolean indicating whether the integers can be partitioned into two subsets with equal sums."
+ },
+ {
+  "name": "minimum_coin_changes_for_divisible_amount",
+  "desc": "Given positive coin denominations, an amount, and an integer modulus, return the minimum number of coins required so the chosen coins sum to amount and are divisible by modulus, or None if impossible."
+ },
+ {
+  "name": "alien_word_order_cycle_check",
+  "desc": "Given a list of words generated from an unknown total ordering of alphabet symbols, decide whether the implied symbol constraints admit a cycle."
+ },
+ {
+  "name": "longest_rise_fall_subarray",
+  "desc": "Find the length of the longest contiguous subarray whose values increase then strictly decrease."
+ },
+ {
+  "name": "next_greater_element_pair_count",
+  "desc": "Given an array, count how many pairs each element forms with its next greater element."
+ },
+ {
+  "name": "merged_interval_covered_length",
+  "desc": "Merge overlapping intervals and return the total measure of coverage."
+ },
+ {
+  "name": "k_way_merge_kth_element",
+  "desc": "Merge K sorted lists and return the Kth smallest element under a fixed draw protocol."
+ },
+ {
+  "name": "range_chmin_beats_maximum",
+  "desc": "Maintain an array under range assign-min-current and range maximum queries."
+ },
+ {
+  "name": "implicit_treap_range_modify_rotate",
+  "desc": "Support sequence operations involving implicit treaps with splits, merges, and rotate-based rebalancing."
+ },
+ {
+  "name": "sqrt_decomp_kth_frequent_number",
+  "desc": "Use square-root decomposition and frequency bucketing to answer kth-frequent query changes efficiently."
+ },
+ {
+  "name": "bottleneck_mst_max_edge",
+  "desc": "Find a minimum bottleneck edge weight over spanning trees of a weighted undirected graph."
+ },
+ {
+  "name": "number_of_inequivalent_rotation_necklaces",
+  "desc": "Count rotation-distinct necklaces over alphabet symbols of fixed length and prime factorization multiplicities."
+ },
+ {
+  "name": "run_length_jump_compression_decompress",
+  "desc": "Answer range queries on repeatedly encoded run-length strings without plainly expanding the data."
+ },
+ {
+  "name": "string_range_xor_maximum_query",
+  "desc": "Maintain a string over binary characters under range XOR update and query each index by bitwise-XOR combinations."
+ },
+ {
+  "name": "weighted_interval_scheduling_with_revenue",
+  "desc": "Maximize revenue selecting non-overlapping intervals with per-interval weights and revenue."
+ },
+ {
+  "name": "fractional_matching_minimum_cost",
+  "desc": "Assign weighted demands to facilities with fractional capacities and minimize total assignment cost."
+ },
+ {
+  "name": "bitonic_sort_partition_count",
+  "desc": "Count the number of bitonic partitions possible in a permutation under strict rise-then-fall ordering."
+ },
+ {
+  "name": "segment_tree_beats_range_chmax_range_sum_query",
+  "desc": "maintain a large integer array under range max-update queries and answer range sum/minimum queries efficiently."
+ },
+ {
+  "name": "tree_reroot_minimum_root_distance",
+  "desc": "compute, for every tree vertex, the minimum distance from that vertex to every possible predecessor after rerooting."
+ },
+ {
+  "name": "euler_tour_subtree_order_statistics",
+  "desc": "answer subtree kth-value and rank queries on a tree represented by an Euler-tour sequence."
+ },
+ {
+  "name": "order_statistics_operation_list_queries",
+  "desc": "process mixed insertion, deletion, rank, select, and range-min operations on a dynamic set."
+ },
+ {
+  "name": "shortest_path_with_costly_vertex_toggle",
+  "desc": "find the minimum cost path in a directed graph where entering certain vertices requires an expensive state toggle."
+ },
+ {
+  "name": "minimum_bottleneck_assignment_value",
+  "desc": "assign workers to jobs minimizing the largest assigned cost without full Hungarian-matrix brute force."
+ },
+ {
+  "name": "convex_hull_lower_envelope_batch_queries",
+  "desc": "maintain a lower convex envelope under line insertions and answer batched weighted point-value queries."
+ },
+ {
+  "name": "modular_polynomial_convolution_at_roots",
+  "desc": "compute exact modular polynomial or sequence convolution for large inputs using appropriate transforms or lifting."
+ },
+ {
+  "name": "aho_corasick_stream_substring_counts",
+  "desc": "process a large stream and many patterns, reporting how often each pattern ends at each stream position."
+ },
+ {
+  "name": "binary_string_forbidden_factor_avoidance_count",
+  "desc": "count binary strings of length n avoiding a fixed forbidden factor for huge n."
+ },
+ {
+  "name": "alien_alphabet_lexical_ordering_constraints",
+  "desc": "derive or contradict a consistent topological order of symbols from lexical comparison evidence."
+ },
+ {
+  "name": "self_balancing_insert_lookup_rank_rebalance",
+  "desc": "implement operation-list inserts, membership tests, predecessor searches, and subtree ranks on a balanced ordered tree."
+ },
+ {
+  "name": "recursive_digit_substitution_sum_divisible",
+  "desc": "count digit substitutions in a partial encrypted number that satisfy a divisibility condition."
+ },
+ {
+  "name": "offline_range_min_queries_parallel_divide_conquer",
+  "desc": "answer static range-minimum queries offline with divide and conquer or merge-based global minimum structure."
+ },
+ {
+  "name": "bulk_substitution_edit_distance",
+  "desc": "given two long strings, find the minimum number of operations where replacing any contiguous substring of length at most L with its matched block costs 1, minimized over all alignments."
+ },
+ {
+  "name": "prefix_xor_geq_count",
+  "desc": "given array nums, K, count index pairs (i < j) such that xor(nums[i..j]) >= K in subquadratic time."
+ },
+ {
+  "name": "subset_xor_at_most_k_count",
+  "desc": "count subsets of a large list of integers whose xor is at most a given limit K, without explicitly enumerating subsets."
+ },
+ {
+  "name": "grid_min_latency_paths",
+  "desc": "in a grid graph with edge weights, find the minimum over all monotone paths from source to target of the maximum edge weight used plus a tie-breaker lexicographic path penalty."
+ },
+ {
+  "name": "online_set_union_queries_offline",
+  "desc": "given many range-set union questions over fixed universe elements, answer them offline using divide and conquer with persistent sets or Fenwick-like structures."
+ },
+ {
+  "name": "min_rotation_keep_sorted_pairs",
+  "desc": "given an array, minimize the number of elements that must be removed so the remaining cyclic order is nondecreasing."
+ },
+ {
+  "name": "interval_packing_with_pair_rewards",
+  "desc": "count maximum-weight collections of non-overlapping intervals where selecting a pair of intervals related by a fixed kernel gives bonus reward."
+ },
+ {
+  "name": "group_action_word_equivalence",
+  "desc": "two words over a small alphabet are equivalent if one can be matched to another by simultaneously applying a secret group-ordered substitution to positions, and several pairs are tested; decide equivalence in the fastest known way."
+ },
+ {
+  "name": "constrained_subsequence_min_xor",
+  "desc": "find the minimum xor of any contiguous subsequence with fixed length parity and at least one element from a designated set."
+ },
+ {
+  "name": "nested_interval_clique_count",
+  "desc": "given colored intervals, count maximum number of pairwise compatible intervals that can be simultaneously routed through one constraint machine."
+ },
+ {
+  "name": "zero_sum_pair_matching",
+  "desc": "given a multiset of signed values, determine feasibility and maximum number of pairs that can be matched so each pair sums to zero, handling multiplicities."
+ },
+ {
+  "name": "binary_trie_nearest_neighbor_time",
+  "desc": "given n integers and m queries asking for xor distance to the nearest already-seen integer along one streaming order, answer in near-linear total time."
+ },
+ {
+  "name": "range_minimum_xor_query",
+  "desc": "preprocess array A and answer range XOR-minimizing index queries where the query asks for the position inside [l,r] whose value has minimum xor to query parameter x."
+ },
+ {
+  "name": "edge_coloring_lower_bound_gap",
+  "desc": "given graph edge constraints and lower bounds on color counts, decide whether an edge coloring exists with the same number of colors as the structural lower bound."
+ },
+ {
+  "name": "quiver_orbit_minimum_partition",
+  "desc": "given a finite directed graph whose vertices are state labels and edges allowed transitions, find the minimum cardinality partition into transition-closed orbits."
+ },
+ {
+  "name": "longest_substring_pair_with_at_most_k_mismatches",
+  "desc": "Given two strings of length up to 200000, return the maximum length of a pair of substrings whose k possible edit mismatches can be made to match under optimal alignment."
+ },
+ {
+  "name": "minimum_weight_closed_walk_through_required_nodes",
+  "desc": "Given a directed weighted complete graph and a set of required visited nodes, return the minimum weight closed walk that visits every required node at least once."
+ },
+ {
+  "name": "count_grid_paths_by_forbidden_cell_parity",
+  "desc": "Given an n by m grid with cell weights, return the number of monotone paths from top-left to bottom-right whose forbidden-cell visits satisfy a specified parity or count bound."
+ },
+ {
+  "name": "batch_convex_hull_supporting_values",
+  "desc": "Given many points and many support queries asking for the maximum dot product in direction vectors, preprocess the points and answer all queries efficiently."
+ },
+ {
+  "name": "dominance_count_in_compressed_weight_grid",
+  "desc": "Given x and y values for many items, count pairs whose weights strictly coordinate-dominate on both axes with equality rules over compressed sorted indices."
+ },
+ {
+  "name": "order_statistics_two_sorted_lists_sliding_window",
+  "desc": "Given two fixed-length arrays and sliding windows over two sequences, report kth-largest values of combined per-index pair lists."
+ },
+ {
+  "name": "subsequence_lexicographic_first_with_xor_budget",
+  "desc": "Given a sequence and a target XOR limit, return the lexicographically smallest nonempty subsequence whose XOR is at most or divisible by the given budget under a defined cost model."
+ },
+ {
+  "name": "greedy_max_value_disjoint_intervals_with_deadline",
+  "desc": "Given weighted intervals with different deadlines, find the minimum-weight compatible set or maximum compatible value under interval overlap, weighted by arbitrary key comparability."
+ },
+ {
+  "name": "tree_subtree_pair_count_with_root_change",
+  "desc": "Given tree edges and per-node weights, answer many queries asking for the maximum or count of unordered node pairs whose pathsum equals a threshold after rotating the root."
+ },
+ {
+  "name": "fractional_interval_stabbing_cover_min_weight",
+  "desc": "Given weighted interval items and point demands on an integer line, return the minimum fractional weight assignment satisfying demands per unit interval length."
+ },
+ {
+  "name": "automorphic_or_fixed_point_query_batch",
+  "desc": "Given arrays of query integers and digit patterns, return answers about automorphic numbers, repetition structure, or modular return-zero properties efficiently."
+ },
+ {
+  "name": "closest_visible_pair_in_restricted_quadrant",
+  "desc": "Given many 2D points and query regions defined by rotated halfplanes, find the nearest visible pair inside each region under a path visibility constraint."
+ },
+ {
+  "name": "biconnected_block_value_change_simulation",
+  "desc": "Given a tree and edge weight increments, answer dynamic queries asking which biconnected blocks have changes in their all-pairs bottleneck after increments."
+ },
+ {
+  "name": "beam_search_kth_path_cost_bounded_degree",
+  "desc": "Given a weighted directed graph with branching factor bounded by B, return the cost of the kth cheapest s-t path and optionally its sequence after pruning dominated states."
+ },
+ {
+  "name": "range_xor_mode_query_offline_parallel",
+  "desc": "Given many range-XOR queries on an initially unknown bit array and reported answers, reconstruct a consistent array initialization with minimum possible cost or as few changes as possible."
+ },
+ {
+  "name": "persistent_segment_tree_range_add_kth_query",
+  "desc": "process many array updates and answer for each update how many elements fall between two thresholds of the immutable versioned tree after range increments"
+ },
+ {
+  "name": "centroid_decomposition_tree_path_cap_query",
+  "desc": "for every query node, compute the maximum root-to-node path sum subject to a node-cap constraint and return the dictionary of answers"
+ },
+ {
+  "name": "orthogonal_range_dominance_count",
+  "desc": "given weighted points and orthogonal query rectangles, count dominance pairs whose coordinates lexicographically fit without enumerating pairs"
+ },
+ {
+  "name": "dag_lexicographic_longest_decrement_path",
+  "desc": "given a DAG with source/sink constraints and a label sequence, find the lexicographically smallest longest strictly decreasing path"
+ },
+ {
+  "name": "constrained_merge_weight_tree_dp",
+  "desc": "given weighted leaves and allowed merge-depth bounds, compute the minimum total internal merge cost for an optimal binary hierarchy under depth constraints"
+ },
+ {
+  "name": "max_square_all_decrements_query",
+  "desc": "given a binary grid and many rectangular toggles, process online rectangular min-decrement queries and report whether each affected cell remains above a threshold"
+ },
+ {
+  "name": "stack_sort_min_swaps_to_valid_sequence",
+  "desc": "given a permutable stack sequence and an allowed swap adjacent behavior, determine the minimum adjacent swaps to make every prefix/suffix window satisfy a forbidden-pair rule"
+ },
+ {
+  "name": "parenthesization_min_absolute_difference_dp",
+  "desc": "given weights and parentheses to insert, choose parenthesization minimizing the maximum absolute diameter of every subtree-weight interval"
+ },
+ {
+  "name": "kth_smallest_staircase_matrix_with_diagonal_cutoff",
+  "desc": "given an n by n nonnegative matrix with weak monotonicity along row/column and a diagonal cutoff, output the kth smallest element under that cutoff"
+ },
+ {
+  "name": "subset_bitmask_partition_min_imbalance_count",
+  "desc": "for distinct small-cardinality subsets represented as bitmasks, count partitions into two groups whose sums differ by at most a given delta"
+ },
+ {
+  "name": "tree_edge_coloring_with_banned_paths",
+  "desc": "given a tree, for each edge a list of banned colors or edge count pairing constraints, determine the minimum coloring size or return the impossible index"
+ },
+ {
+  "name": "offline_range_minimum_xor_fractional_count",
+  "desc": "for intervals and XOR-weighted values, answer fractional counts of interval elements that can be simultaneously chosen by XOR greedily"
+ },
+ {
+  "name": "interval_stabbing_weighted_max_cardinality",
+  "desc": "given weighted intervals and a limited number of stabbing points, choose stable stabbing points maximizing covered weight with forbidden contains relations"
+ },
+ {
+  "name": "lower_envelope_point_query_batch",
+  "desc": "given dynamic linear functions added in batch, answer adaptive batch queries for lower envelope at many x-coordinates without querying all functions separately"
+ },
+ {
+  "name": "binary_trie_nearest_distance_prefix_pruning",
+  "desc": "given binary strings, build a trie keyed by prefixes and solve nearest-prefix queries for many query strings under Hamming distance during fixed-time adversarial prefix pruning"
+ },
+ {
+  "name": "minimum_assignment_cost_with_capacity_constraints",
+  "desc": "Given weighted bipartite assignment costs and per-side capacities, compute the minimum total cost of an integer feasible assignment after Hall-type feasibility checks."
+ },
+ {
+  "name": "count_binary_strings_by_run_length_sum_mod_prime",
+  "desc": "Count binary strings of length n whose number of maximal alternating runs is prescribed mod a given prime, for 1 <= n <= 10^18."
+ },
+ {
+  "name": "minimum_edits_with_block_swaps_and_mismatches",
+  "desc": "Find the minimum edit script cost to transform one string into another when adjacent block swaps, substitutions, insertions, and deletions are allowed, using dynamic programming over block boundaries."
+ },
+ {
+  "name": "offline_range_distinct_count_queries",
+  "desc": "Answer many range-distinct-count queries on an integer array of length up to about 2e5 given offline, by divide-and-conquer or offline BIT processing rather than recomputing each window."
+ },
+ {
+  "name": "sliding_window_pair_min_distance",
+  "desc": "For each length-w window in a numeric array, output the minimum absolute difference between values that differ in adjacency-rank or frequency while keeping a frequency-constrained matching."
+ },
+ {
+  "name": "minimum_circle_radius_avoiding_excluded_point",
+  "desc": "Find the minimum radius and lower-left boundary of a circle or rectangle that contains a point set while excluding a forbidden circle or polygon candidate region."
+ },
+ {
+  "name": "minimum_edge_cover_with_heavy_edge_weights",
+  "desc": "For a connected bipartite graph and edge weights, find a minimum total weight edge cover using maximum matching, with detection when an entire forced empty part makes a finite answer impossible."
+ },
+ {
+  "name": "count_smooth_factorial_multiples_mod_prime",
+  "desc": "Count integers k <= n such that k! divides a supplied integer range structure or its quotient modulo a prime, using factor valuations and enumeration of valid exponent choices."
+ },
+ {
+  "name": "alien_code_reconstruction_from_count_constraints",
+  "desc": "Recover a valid alien prefix-free code from paired counts of codewords by length, lexicographic gaps, and symbol usage, deciding existence via a tree pruning and flow feasibility search."
+ },
+ {
+  "name": "unique_k_window_frequency_threshold_count",
+  "desc": "For each sliding window of fixed size, output the number of distinct values whose frequency exceeds a threshold derived from the window, using multisets or indexed Fenwick counts to avoid hashing pain."
+ },
+ {
+  "name": "minimum_skew_partition_to_equalize_edge_boundaries",
+  "desc": "Partition tree edges into two groups with a target difference bound so that the number of boundary paths in the two final forests have bounded skew, using rooted DP plus containment-depth bitsets."
+ },
+ {
+  "name": "prefix_xor_range_count_queries",
+  "desc": "given an array and many interval xor-target queries, return the number of subarrays inside each query interval whose xor equals the target."
+ },
+ {
+  "name": "interval_knapsack_budget_packing",
+  "desc": "given intervals with weights and profits, select a max-profit subset that is disjoint in operations and fits a shared budget."
+ },
+ {
+  "name": "graphical_degree_sequence_rotation_check",
+  "desc": "given a nonnegative integer degree sequence and a vertex-colored extra-constraint list, determine whether such a graph exists or returns the minimum added edge."
+ },
+ {
+  "name": "modular_cubic_root_count_range",
+  "desc": "given a polynomial coefficient list modulo a large prime and an interval bound, count x in [L,R] modulo the prime satisfying the cubic over that representative range."
+ },
+ {
+  "name": "generalized_bottleneck_assignment",
+  "desc": "given a rectangular cost matrix transformed by per-column additive weights, return the maximum guaranteed minimum matched weight under two assignment-like constraints."
+ },
+ {
+  "name": "binary_trie_nearest_vector_prefix",
+  "desc": "given vectors and query vectors over GF(2), answer the smallest Hamming distance from each query to the set of inserted vectors."
+ },
+ {
+  "name": "persistent_fenwick_range_dynamic_queries",
+  "desc": "given updates to a Fenwick tree and queries about prefix counts after reversible updates, return the requested rank at each time."
+ },
+ {
+  "name": "weighted_difference_array_interval_queries",
+  "desc": "given value-weighted intervals with priority and color constraints, return the minimum priority interval covering a point in each of many query regions."
+ },
+ {
+  "name": "tree_xor_cover_by_paths",
+  "desc": "given a tree and colored node labels, choose a minimum number of node removals so no path constraint is violated."
+ },
+ {
+  "name": "incremental_knapsack_item_scoring",
+  "desc": "given item sizes, costs, and values and a target capacity, process items in adversarial order offline and return the optimal value with tie-free lexicographic reconstruction."
+ },
+ {
+  "name": "bounded_k_path_with_branching",
+  "desc": "given a rooted tree, node counters, and a budget of one remaining branching choice, count root-to-leaf paths satisfying per-level xor conditions."
+ },
+ {
+  "name": "subtractive_gcd_chain_feasibility",
+  "desc": "given a value list and sorted query operations, decide whether every subtraction can be maintained by changing chosen terms without changing sorted equality classes."
+ },
+ {
+  "name": "grid_dominance_constant_xor",
+  "desc": "given points on a 2D grid and a target xor value, count coprime corner-dominated dominated pairs according to strict dominance and xor equality."
+ },
+ {
+  "name": "folding_line_reflection_assignment",
+  "desc": "given points and reflection lines on a line, assign each point a matched anchor so the transformed distances minimize max sum while preserving pairing compatibility."
+ },
+ {
+  "name": "prefix_transform_segment_search",
+  "desc": "given values and constraints involving prefix sums and suffix transforms, binary search the minimum threshold k such that all prefix or suffix predicates are simultaneously true."
+ },
+ {
+  "name": "minimum_xor_subset_within_sum_budget",
+  "desc": "return the minimum xor attainable by any nonempty subset of the given integers whose sum does not exceed the budget, or -1 when none exists"
+ },
+ {
+  "name": "range_mode_queries_static",
+  "desc": "report the most frequent value and its frequency in each static interval query using subquadratic offline methods"
+ },
+ {
+  "name": "maximum_bottleneck_path_length",
+  "desc": "determine the maximum possible value of the minimum edge weight along an s-t path in a weighted graph"
+ },
+ {
+  "name": "deterministic_digit_automaton_count_le_limit",
+  "desc": "count positive integers at most a supplied decimal limit that are accepted by a deterministic digit automaton described by transitions"
+ },
+ {
+  "name": "minimum_tardiness_job_scheduling",
+  "desc": "minimize maximum lateness or tardiness over job schedules with processing times, deadlines,"
+ },
+ {
+  "name": "de_bruijn_cycle_linearization_from_observations",
+  "desc": "reconstruct a valid de Bruijn-style linear progression from noisy overlapping length-k observations."
+ },
+ {
+  "name": "linear_recurrence_term_index_mod_prime",
+  "desc": "compute the index-th term of a mod-prime linear recurrence with fast doubling."
+ },
+ {
+  "name": "balanced_bracket_min_edit_script",
+  "desc": "find the minimum insertions or substitutions making an expression string balanced under nested rules."
+ },
+ {
+  "name": "suffix_function_prefix_xor_states",
+  "desc": "process pattern queries using prefix correlations to bound matching candidates."
+ },
+ {
+  "name": "offline_range_binary_rank_select",
+  "desc": "answer offline interval requests asking for the rank and parity of binary weight sums in compressed coordinates."
+ },
+ {
+  "name": "tree_path_threshold_xor_count",
+  "desc": "count edges whose removal crosses a query-specified XOR threshold along tree queries."
+ },
+ {
+  "name": "integer_partition_distinct_part_count_mod_prime",
+  "desc": "count partitions with distinct parts under congruence and size constraints using generating-function DP."
+ },
+ {
+  "name": "planar_dual_cut_lower_bound_witness",
+  "desc": "produce or refute a sparse planar cut witness from topology and integer weights."
+ },
+ {
+  "name": "basis_representation_xor_quotient_count",
+  "desc": "count pairs of vectors sharing a linear-basis XOR quotient under dimension and bit-length limits."
+ },
+ {
+  "name": "minimum_bottleneck_assignment_repair",
+  "desc": "repair an infeasible bottleneck assignment by swapping items while minimizing the resulting max edge weight."
+ },
+ {
+  "name": "root_leaf_depth_xor_equal_count",
+  "desc": "count root-to-leaf paths whose depth parity matches a target XOR value."
+ },
+ {
+  "name": "minimum_insertion_cost_lattice_ordered_strings",
+  "desc": "find the cheapest insertions enforcing ordered symbols in a string using grid dynamic programming."
+ },
+ {
+  "name": "nearest_vector_binary_trie_pruned_search",
+  "desc": "query many prefixes for weighted nearest vectors while pruning trie branches under a bounded distance."
+ },
+ {
+  "name": "online_union_find_with_rollback_queries",
+  "desc": "answer selectively rolled-back union-find queries with delayed frequency and containment constraints."
+ },
+ {
+  "name": "prefix_suffix_interval_intersection_cover",
+  "desc": "compute a minimum interval cover of positions where both prefix and suffix constraints hold on strings and grids."
+ },
+ {
+  "name": "xor_knapsack_feasible_sum_under_budget",
+  "desc": "Given nonnegative integers and a sum budget, return the maximum xor-weight subset achieving density at least the target."
+ },
+ {
+  "name": "tree_reroot_threshold_path_count",
+  "desc": "Given a rooted tree, node weights, and many threshold queries, return how many rerooted root-to-leaf paths stay strictly below each threshold."
+ },
+ {
+  "name": "rolling_product_window_violation",
+  "desc": "Given an array over a prime field and a threshold window count, return the minimal window length whose product avoids the excluded prime residue class."
+ },
+ {
+  "name": "bitonic_permutation_profile_count",
+  "desc": "Given a permutation length and profile constraints, return how many permutations have exactly the specified bitonic segment counts."
+ },
+ {
+  "name": "balanced_prefix_xor_candidate_count",
+  "desc": "Given a binary string and integer k, return how many prefixes have xor-weight at most k relative to a target mask."
+ },
+ {
+  "name": "grid_bottleneck_monotone_path_max",
+  "desc": "Given a grid of edge costs, find the maximum bottleneck value of a monotone path from source to sink."
+ },
+ {
+  "name": "suffix_automaton_prefix_frequency_query",
+  "desc": "Given a string and pattern-frequency queries, return for each pattern the count of occurrences that start at positions satisfying a parity filter."
+ },
+ {
+  "name": "alien_word_order_witness_gap",
+  "desc": "Given inconsistent ordering constraints between received and canonical strings, return the minimal edit gap needed to make the order acyclic."
+ },
+ {
+  "name": "online_union_find_rollback_interval_split",
+  "desc": "Given operations with rollback, submit split/merge interval queries and answer whether two points are ever separated."
+ },
+ {
+  "name": "fractional_interval_cover_capacity_check",
+  "desc": "Given intervals and capacities, determine whether unit of flow can pass through a bottleneck to cover demanded regions."
+ },
+ {
+  "name": "persistent_fenwick_range_add_kth_query",
+  "desc": "Given a static array and many add-compression plus rank queries, return the kth value in each dynamic range."
+ },
+ {
+  "name": "range_mode_queries_offline_wavelet",
+  "desc": "Given many range-mode queries on a static array, answer all modes with wavelet-tree divide and conquer."
+ },
+ {
+  "name": "cyclic_word_equivalence_weight_sum",
+  "desc": "Given cyclic strings under a group action, return the minimal weight representative for each rotation class directly from hashes and automaton intersections."
+ },
+ {
+  "name": "recursive_digit_substitution_div_count",
+  "desc": "Given a digit automaton and limits, count integers up to N whose repeated digit substitution lands on a reachable zero cycle."
+ },
+ {
+  "name": "knuth_optimization_interval_partition_cost",
+  "desc": "Compute the minimum cost of partitioning an interval sequence into fewest or lowest-cost blocks using divide-and-conquer optimization, assuming the optimal split has a monotone convexity property."
+ },
+ {
+  "name": "min_plus_convolution_counting_paths",
+  "desc": "Given a weighted positive grid with forbidden vertices, count the number of minimum-cost monotone paths using min-plus convolution and modular arithmetic."
+ },
+ {
+  "name": "binary_search_floating_point_root_count_interval",
+  "desc": "Given integer polynomial-like recurrence coefficients over modular prime and interval boundaries, count integer roots of transformed modular expressions efficiently via bounded verification."
+ },
+ {
+  "name": "segment_doubling_vector_min_max_query",
+  "desc": "Maintain an array for range queries returning both minimum and maximum with a balanced Cartesian segment tree, then support batch rank-selection by doubling."
+ },
+ {
+  "name": "sqrt_decomposed_fenwick_xor_range_point_query",
+  "desc": "Answer offline XOR range-xor and range-add queries on coordinates using sqrt decomposition with local Fenwick tables."
+ },
+ {
+  "name": "rolling_hash_bounds_count_equal_windows",
+  "desc": "Given two long strings, count length-k windows whose multiset hashes can match after small character substitutions using rolling hash and a sparse lookup over prefix signatures."
+ },
+ {
+  "name": "monotone_stack_island_peak_weight",
+  "desc": "Find all peaks of a noisy height function under monotone-stack pruning and return the minimum peak weight whose selected count equals the configured threshold."
+ },
+ {
+  "name": "staircase_pebbling_minimax_move",
+  "desc": "Model a staircase pebbling process with token capacities and gravity rules, returning the minimax move number to make the configuration reachable for given stacks and capacities."
+ },
+ {
+  "name": "kruskal_incremental_reach_query",
+  "desc": "Process online-offline edge queries with DSU rollback over a sequence of graph updates and query short-circuit path existence among pairs."
+ },
+ {
+  "name": "convex_hull_grid_boundary_area_count",
+  "desc": "Given union-closed convex polygons and lattice boundary constraints, compute lattice points on outer boundary edges efficiently using rational determinant cross products."
+ },
+ {
+  "name": "divide_and_conquer_gcd_sequence_count",
+  "desc": "Given two large integer sequences per merged interval, count adjacent pairs whose gcd equals a target value by recursion and gcd pruning."
+ },
+ {
+  "name": "beats_squared_one_query_min_absolute_deviation",
+  "desc": "Maintain an array under range increments and range mode queries, returning squared deviations around the current median for every query offline."
+ },
+ {
+  "name": "automaton_compatible_regex_matching_count",
+  "desc": "Given a small DFA and power-weighted suffix automata states, count strings over a small alphabet up to length n that reach all marked accepting states exactly once."
+ },
+ {
+  "name": "minimum_xor_separator_edge_weight",
+  "desc": "Given a tree whose vertices carry xor-labeled weights, select one weighted edge to replace so that the remaining two components each have identical prefix xor-sums modulo the target value, reporting the minimum replacement weight."
+ },
+ {
+  "name": "lexicographic_rank_of_constrained_permutation",
+  "desc": "Given an array with relative order constraints and a permutation bound, compute the 0-based lexicographic rank of the next valid permutation under constraints represented as forbidden inversion classes."
+ },
+ {
+  "name": "paired_subset_minimum_bottleneck",
+  "desc": "For a path graph decorated with xor labels and pair penalties, report the smallest possible bottleneck edge weight needed to pair all labeled vertices within the path while minimizing total xor distance."
+ },
+ {
+  "name": "string_prefix_xor_match_certificate_count",
+  "desc": "Count distinct prefixes of a string whose xor contribution matches a target when one character may be deleted, using deterministic finite-state matching and both forward and suffix hashes."
+ },
+ {
+  "name": "restricted_knapsack_lexicographic_query",
+  "desc": "Given item weights, profits, capacities, and a count cap, answer lexicographically smallest combinations of items within capacity whose profit vector maximizes a weighted key."
+ },
+ {
+  "name": "incremental_tree_cover_cost",
+  "desc": "Given weighted tree edges activated in a fixed insertion order, after every insertion compute the minimum cost of a connected cover of a dynamic set of marked vertices."
+ },
+ {
+  "name": "quota_tournament_minimum_rounds_xor",
+  "desc": "Given match weights, quotas, and xor pairing rules, determine the minimum number of tournament rounds in which every valid pairing can be satisfied and report the least xor of consumed weights."
+ },
+ {
+  "name": "aligned_multisequence_overlap_score",
+  "desc": "For multiple equal-length sequences over a small integer alphabet, compute the maximum weighted edit-aligned overlap score when one sequence may be inserted or delete-dropped per block."
+ },
+ {
+  "name": "streaming_closed_walk_xor_certificate",
+  "desc": "Given an online directed graph presentation and a required xor certificate, determine whether an Eulerian-like closed walk satisfying the certificate exists and eventually reconstruct one if so."
+ },
+ {
+  "name": "orthogonal_stabbing_interval_cover_value",
+  "desc": "Given intervals on a line with interval colors, choose minimum colored points so that every interval has required color multiplicity parity and report the minimum total cost."
+ },
+ {
+  "name": "binarized_sum_grouping_min_weight_feedback",
+  "desc": "Given items with values, group them into groups with parity constraints and xor labels, and minimize the feedback weight of violating nearest-neighbor xor dependencies."
+ },
+ {
+  "name": "dynamic_median_similarity_count_le_budget",
+  "desc": "Given a stream of bounded-size integer multisets generated by edits, count how many generated states have median similarity below a fixed threshold while maintaining count and rank indexes efficiently."
+ },
+ {
+  "name": "weighted_interval_clique_cover_cost",
+  "desc": "Given intervals with pairwise weight functions, find a minimum-cost clique or collection of cliques covering all intervals according to pairwise consistency rules."
+ },
+ {
+  "name": "prefix_xor_zonotope_coordinate_depth",
+  "desc": "Given vectors in GF(2)^n, determine the maximum dimension at which all prefix subsets can realize their spans, efficiently from lazy basis augmentation and offline coordinate union-find."
+ },
+ {
+  "name": "latency_via_link_capacity_probing",
+  "desc": "decide the smallest target end-to-end latency feasible under heterogeneous link capacities using binary search over latency plus a greedy reachability checker."
+ },
+ {
+  "name": "offline_next_greater_interval_query",
+  "desc": "answer many `(i, j)` queries asking for the nearest index in `[i, j]` that strictly exceeds its original value by offline divide-and-conquer sweepline."
+ },
+ {
+  "name": "count_reachable_strings_by_markov_dag_mod_prime",
+  "desc": "count length-`n` strings accepted by a finite weighted automaton DAG modulo a large prime using matrix exponentiation."
+ },
+ {
+  "name": "minimum_edit_script_for_run_length_block_transform",
+  "desc": "find the minimum-cost run-length-aware edit script that converts one string into another using DP over blocks and small alphabet masks."
+ },
+ {
+  "name": "assignment_with_capacity_and_forbidden_pairs",
+  "desc": "maximize feasible assignment weight when items have capacities, regions have capacity, and same-region item-worker pairs are forbidden."
+ },
+ {
+  "name": "minimum_weight_edge_cover_with_capacity",
+  "desc": "choose a minimum-cost edge cover such that every vertex has degree at least one and overloaded vertices/edges satisfy capacity lower bounds."
+ },
+ {
+  "name": "running_balance_window_constraints",
+  "desc": "maintain for every length-`w` window whether its weighted sum stays within limits and overlapping constraints are jointly satisfiable."
+ },
+ {
+  "name": "xor_metric_assignment_minimum_cost",
+  "desc": "minimize total xor cost of assigning vertices from two sets to minimize pairwise bit interference under capacity constraints."
+ },
+ {
+  "name": "prefix_tree_distance_constraints_satisfiability",
+  "desc": "test whether all pairwise prefix-tree distance constraints on a variable assignment can be satisfied while respecting inequality and xor bounds."
+ },
+ {
+  "name": "run_length_primitive_alignment_cost",
+  "desc": "compute the smallest number of run and block transpositions needed to align two strings given reversible block primitives."
+ },
+ {
+  "name": "sparse_matrix_batch_inner_queries",
+  "desc": "answer many `(i, j)` queries by multiplying sparse rows against dense vectors only through nonzeros using offline batching/sorting."
+ },
+ {
+  "name": "minimum_balance_cut_components",
+  "desc": "find a minimum-size cut that makes chosen graph components pairwise balanced across three regions."
+ },
+ {
+  "name": "rotating_sector_geometric_cover_count",
+  "desc": "count minimum sector cuts needed to cover all points in a circular geometric region when each sector has fixed angular radius."
+ },
+ {
+  "name": "tournament_seed_bracket_max_wins",
+  "desc": "choose seed assignments and bracket arrangement to maximize guaranteed total tournament wins under seed-loss constraints."
+ },
+ {
+  "name": "pebbling_tower_grid_minimum_moves",
+  "desc": "compute the minimum number of gravity pebbling moves needed to satisfy minimum vertical load counts on columns of a grid tower."
+ },
+ {
+  "name": "minimum_linear_width_under_layer_capacities",
+  "desc": "Given a DAG, bounded path length per level, and node weights, minimize the sum of the highest node weights across levels over all feasible topological orderings."
+ },
+ {
+  "name": "lexicographically_smallest_grid_derangement",
+  "desc": "Given a small grid with some cells prefilled and others 1-chosen per row and column, return the coordinate list of the lexicographically smallest valid placement."
+ },
+ {
+  "name": "minimum_cut_under_conflict_interval_constraints",
+  "desc": "Given conflicting path intervals on a line and a required cut schedule, output the minimum total capacity of vertex-disjoint cut segments avoiding forbidden intervals."
+ },
+ {
+  "name": "subset_xor_plus_order_preference_count",
+  "desc": "Count subsets of a bounded-size array satisfying both an XOR budget and compatibility with a given total order, using generating-function or digit DP."
+ },
+ {
+  "name": "count_subarrays_with_gcd_nonincreasing_steps",
+  "desc": "Count subarrays whose successive gcd changes are monotone after normalization."
+ },
+ {
+  "name": "minimum_weight_path_with_slope_constraint",
+  "desc": "In a DAG, return the min-cost path whose successive edge slopes remain nonincreasing."
+ },
+ {
+  "name": "nearest_prefix_xor_with_same_zero_count",
+  "desc": "For given integers, count subarrays whose prefix-xor bit symmetry equals the number of zero positions."
+ },
+ {
+  "name": "count_binary_mask_paths_avoiding_conflict_patterns",
+  "desc": "Count paths through binary mask states in a finite grid that never produce forbidden local mask patterns."
+ },
+ {
+  "name": "minimum_xor_prefix_teleport_selection",
+  "desc": "Choose indices to teleport so prefix xor targets can be hit with minimal XOR budget."
+ },
+ {
+  "name": "minimum_reordering_to_satisfy_adjacent_gcd_budget",
+  "desc": "Reorder a list to make every adjacent pair satisfy a strict gcd and parity budget with minimal cost movement."
+ },
+ {
+  "name": "minimum_weight_subtree_matching_under_capacity",
+  "desc": "In a rooted tree, match values across subtrees within local capacity and minimize total weight."
+ },
+ {
+  "name": "minimum_nonoverlap_partition_with_equal_sums",
+  "desc": "Split a sequence into minimum number of nonempty contiguous parts with equal sums."
+ },
+ {
+  "name": "kth_element_from_weighted_merged_streams",
+  "desc": "Merge several sorted streams according to multiplicative weights and return the kth selected element by weighted order."
+ },
+ {
+  "name": "maximum_flow_with_node_capacity_sharing",
+  "desc": "Return the max s-t flow when unit vertex throughput shares capacity among incident edges."
+ },
+ {
+  "name": "minimum_weight_node_visit_order_prefix_query",
+  "desc": "Order nodes to minimize sum of adjacent numeric weights under a prefix ordering constraint."
+ },
+ {
+  "name": "count_bitonic_subsequences_within_turn_limit",
+  "desc": "Count subsequences of allowed length formed by one increase followed by one decrease plus at most k extra turns."
+ },
+ {
+  "name": "minimum_nonconstant_xor_pair_count_under_sum_budget",
+  "desc": "Count unordered pairs i<j with nonzero xor and a hard sum constraint in the allowed range."
+ },
+ {
+  "name": "minimum_root_leaf_max_path_cost_in_tree",
+  "desc": "Find the tree root that minimizes the maximum root-to-leaf path weight given edge costs and unlabeled leaves."
+ },
+ {
+  "name": "bounded_branching_k_shortest_paths_with_queue",
+  "desc": "Return the first k simple paths from source to sink in a degree-constrained DAG according to a custom congestion cost."
+ },
+ {
+  "name": "bipartite_doubly_stochastic_integral_rounding_check",
+  "desc": "Decide whether a dense doubly stochastic matrix can be rounded to an integral assignment matrix while preserving row and column sums."
+ },
+ {
+  "name": "batch_optimal_angle_from_convex_hull_points",
+  "desc": "Given many point queries and a static convex polygon, answer in near-logarithmic time which hull vertex tangent maximizes an angle for each query."
+ },
+ {
+  "name": "weighted_interval_greedy_with_rejection_penalty",
+  "desc": "Choose max-weight non-overlapping intervals where any rejected overlapping interval incurs a local penalty."
+ },
+ {
+  "name": "offline_range_majority_vote_with_lazy_xor",
+  "desc": "Answer fixed-size window queries asking for the XOR of most frequently occurring residues under offline modifiers."
+ },
+ {
+  "name": "fractional_knapsack_with_submodular_items",
+  "desc": "Maximize a submodular value function under fractional item capacities using greedy and oracle-efficient rounding."
+ },
+ {
+  "name": "rolling_hash_window_all_unique_plus_budget",
+  "desc": "Using rolling hashes and two pointers, count length-W windows from a cyclic string whose multiset size meets a budget."
+ },
+ {
+  "name": "tree_centroid_min_path_with_forbidden_digit",
+  "desc": "Given a string tree and allowed chunks, compute root-to-leaf insertion cost with digit constraints using centroid decomposition."
+ },
+ {
+  "name": "sliding_window_median_insert_merge_sort_trees",
+  "desc": "Maintain, over a mutable array of fixed rolling-window length, the median and count of elements below the median."
+ },
+ {
+  "name": "nearest_triangle_point_in_fixed_lifting_map",
+  "desc": "In a lifting-map representation of a point set, answer closest-point queries under Euclidean constraints without convex enumeration."
+ },
+ {
+  "name": "offline_binary_search_tree_order_statistics_query",
+  "desc": "Process interleaved insertion-query events on a balanced search tree and answer static order-statistics rank queries efficiently."
+ },
+ {
+  "name": "stack_based_run_compress_insert_cost_closure",
+  "desc": "Minimize the final run-length encoding size when inserting a fixed sequence of changes into runs under adjacent equal-merging rules."
+ },
+ {
+  "name": "subarray_xor_divisible_by_d_count",
+  "desc": "Count subarrays whose bitwise XOR is 0 modulo D using residue-state frequency compression rather than enumerating all subarrays."
+ },
+ {
+  "name": "congestion_aware_task_scheduler_min_cost",
+  "desc": "Given weighted tasks with intervals and a limited congestion budget, choose minimum-cost nonconflicting tasks using interval-tree optimization and segment-tree range DP."
+ },
+ {
+  "name": "line_cost_min_at_query_points",
+  "desc": "Answer minimum y among many parametric lines at many x query points using Li Chao segment tree with integer division-safety."
+ },
+ {
+  "name": "lexicographic_witness_reachable_string_count",
+  "desc": "In a directed automaton over alphabet A, count reachable strings up to length L that are lexicographically smaller than a bound, using automaton-guided DP."
+ },
+ {
+  "name": "minimum_path_xor_constraint_grid",
+  "desc": "In a grid with cell XOR weights, find minimum number of moves to a target avoiding cells whose prefix XOR enters a forbidden set, using BFS over residue classes."
+ },
+ {
+  "name": "weighted_slot_matching_for_deadline_products",
+  "desc": "Match jobs to rooms/slots with different costs and job-specific forbidden intervals, minimizing total cost using assignment DP on compressed endpoints."
+ },
+ {
+  "name": "persistence_binary_search_fenwick_range_kth",
+  "desc": "Support offline range updates and kth-order statistics queries over integers using persistent Fenwick trees."
+ },
+ {
+  "name": "periodic_automaton_count_le_limit",
+  "desc": "Count strings length n accepted by a fixed automaton that are lexicographically at most a bound, using automaton DP plus Lucas theorem mod p."
+ },
+ {
+  "name": "minimum_weight_tree_cover_by_xor_paths",
+  "desc": "Given a tree with path XOR offer weights, select paths covering marked nodes minimizing total offered weight using rerooting DP and parity bits."
+ },
+ {
+  "name": "fractional_interval_cover_with_mandatory_endpoints",
+  "desc": "Choose intervals covering specified anchor points fractionally with minimum weight, using augmenting paths on compression graphs."
+ },
+ {
+  "name": "kth_order_statistic_over_weighted_streams",
+  "desc": "Merge k sorted weighted streams by weights and report the kth weighted element using a heap plus Fenwick counts."
+ },
+ {
+  "name": "minimum_edits_with_run_length_block_edits",
+  "desc": "Edit a string using block substitution, run-length merging, or splitting operations and count the minimum edit count with automaton DP."
+ },
+ {
+  "name": "modulo_recurrence_jump_dag",
+  "desc": "Evaluate order-m linear recurrence modulo p at a huge index using Kitamasa power by binary splitting."
+ },
+ {
+  "name": "count_grid_paths_with_bounded_xor_runs",
+  "desc": "Count monotone paths from origin to destination whose coordinate parity sequence has at most R runs of equal parity, using DAG DP with DP state (row, col, last_parity, runs)."
+ },
+ {
+  "name": "tournament_bracket_min_reruns_by_defeat_budget",
+  "desc": "A knockout has budgets on how often an item may be disqualified; describe minimal reruns and placements preserving a fixed seeding lexicographically."
+ },
+ {
+  "name": "minimum_detour_cost_with_forbidden_zone",
+  "desc": "find the least-cost walk between two terminals in a directed graph where some vertices are forbidden and costs grow by depth."
+ },
+ {
+  "name": "lexicographic_minimal_balanced_zero_sequence",
+  "desc": "return the lexicographically smallest finite binary word whose every prefix has even parity."
+ },
+ {
+  "name": "maximum_area_staircase_under_forbidden_step",
+  "desc": "choose step heights on disjoint intervals to maximize area while forbidding a given interval width from occurring at any adjacent boundaries."
+ },
+ {
+  "name": "count_noncrossing_partitions_by_boundary_parity",
+  "desc": "count noncrossing partitions of ordered items whose block-boundary parity matches a target XOR mask."
+ },
+ {
+  "name": "maximum_weight_closure_with_positive_conflict_costs",
+  "desc": "choose a subset of nodes minimizing conflict weight while satisfying directed implication constraints."
+ },
+ {
+  "name": "minimum_edits_to_make_runs_strictly_increasing",
+  "desc": "transform a run-length encoded string so consecutive run lengths strictly increase in the minimum number of edit operations."
+ },
+ {
+  "name": "longest_weighted_chain_in_shifted_interval_graph",
+  "desc": "pick a maximum-weight subset of intervals whose shifted copy ranges form a compatible chain."
+ },
+ {
+  "name": "ceil_division_minimizing_pairing_loss",
+  "desc": "assign given integers to pairs and ceilings to minimize total pairing loss under each pair having the same parity class."
+ },
+ {
+  "name": "minimum_weighted_tree_cover_by_prefix_segments",
+  "desc": "choose minimal-weight tree path segments whose union covers all root-to-leaf prefixes."
+ },
+ {
+  "name": "zero_xor_weight_connectivity_cost",
+  "desc": "return the minimum xor-weighted cost to connect all vertices of a weighted undirected graph where edges may be selected at xor weight."
+ },
+ {
+  "name": "count_digit_limited_substrings_with_budget",
+  "desc": "given a long digit-encoded string and budget b, count how many substrings have digit sum at most b."
+ },
+ {
+  "name": "range_mode_query_under_range_chmin",
+  "desc": "support offline queries asking for the majority frequency of values in ranges while attributes are changed by chmin operations."
+ },
+ {
+  "name": "binary_string_automaton_count_by_state",
+  "desc": "given a deterministic automaton for forbidden binary substrings and n, count accepted length-n strings."
+ },
+ {
+  "name": "kth_order_statistic_mutable_points_offline",
+  "desc": "process a list of point, update, and kth-order-statistic queries on a value universe of size n."
+ },
+ {
+  "name": "prefix_xor_median_query_batch",
+  "desc": "answer many range queries asking for the parity and popcount of the XOR median prefix of each range."
+ },
+ {
+  "name": "minimum_weight_k_nonoverlap_intervals_deadline",
+  "desc": "find minimum-weight partition into k non-overlapping intervals on a compatible interval graph with value rewards."
+ },
+ {
+  "name": "offline_distinct_count_by_interval_length_bucket",
+  "desc": "answer many (l, r, L) queries asking for distinct values in positions of length L? Actually count distinct elements in unions of aligned L-blocks."
+ },
+ {
+  "name": "tree_reroot_path_xor_threshold_count",
+  "desc": "given root tree with node xor weights and threshold T, compute at each node the number of descendants whose path xor is below T."
+ },
+ {
+  "name": "bottleneck_path_value_with_forbidden_pairs",
+  "desc": "find the minimum bottleneck edge value path between pairs of nodes forbidden to traverse pairs simultaneously."
+ },
+ {
+  "name": "offline_range_mode_at_time_budget",
+  "desc": "answer range majority queries online-made-offline with an additional time constraint prefix subset restriction."
+ },
+ {
+  "name": "minimum_recoloring_to_xor_zero",
+  "desc": "given a tree and red/blue node colors, recolor minimum nodes so every path-xor is zero."
+ },
+ {
+  "name": "maximum_common_subsequence_prefix_xor",
+  "desc": "given two long sequences, maximize total prefix-xor of common subsequence with length threshold."
+ },
+ {
+  "name": "count_grid_monotone_paths_with_forbidden_parity",
+  "desc": "count monotone paths from corner to corner avoiding forbidden parity of step counts on cells."
+ },
+ {
+  "name": "sqrt_decomposed_fenwick_xor_point_query_batch",
+  "desc": "answer batch range-xor plus point-xor queries efficiently over array of n size."
+ },
+ {
+  "name": "weighted_merge_kth_rank",
+  "desc": "Given several sorted sequences with associated duplicate multiplicities, return the k-th smallest value and its multiplicity stream count efficiently."
+ },
+ {
+  "name": "adjacent_gcd_constant_blocks",
+  "desc": "Partition an array into minimum blocks so every block's adjacent gcd pattern satisfies a given modular constraint."
+ },
+ {
+  "name": "binary_trie_closest_neighbor_kth",
+  "desc": "Find the kth nearest binary string to a query by Hamming distance while pruning by trie boundary mismatch."
+ },
+ {
+  "name": "restricted_convex_region_farthest_pair",
+  "desc": "Choose two points from a set lying on or inside a restricted convex region to maximize distance under angular restriction."
+ },
+ {
+  "name": "degree_split_min_cover",
+  "desc": "Determine the minimum number of edges covering all vertices in a bipartite graph when vertices carry restricted degree budget classes."
+ },
+ {
+  "name": "nth_root_residue_count_intervals",
+  "desc": "Count, for many interval-query boundaries, how many integers below a bound have exactly n distinct prime-power residues."
+ },
+ {
+  "name": "alternating_run_length_count_mod_prime",
+  "desc": "Count binary strings of a given length whose run-length sequence alternates between two required parities, modulo a prime."
+ },
+ {
+  "name": "ordered_stack_run_compaction",
+  "desc": "Model adjacent stack runs with a reversible cost rule and output the smallest sequence obtainable by allowed pop-compress operations."
+ },
+ {
+  "name": "edge_weight_xor_min_cut_landscape",
+  "desc": "Build a graph whose cut cost is the xor of included edge weights, and compute the minimum xor cut across a source-sink split."
+ },
+ {
+  "name": "online_weighted_quantile_merge",
+  "desc": "Maintain weighted elements under insertion and deletion so range-bounded quantiles and running weighted medians are answerable."
+ },
+ {
+  "name": "binary_matrix_xor_constantity_submatrix",
+  "desc": "Find the largest submatrix whose XOR of bits equals a prescribed value under row-column frequency limits."
+ },
+ {
+  "name": "tree_diameter_under_degree_constraint",
+  "desc": "Compute the maximum possible tree distance when each node's usable child count is capped by local level budgets."
+ },
+ {
+  "name": "subset_xor_exact_cover_packing",
+  "desc": "Partition a multiset into subsets whose xor sums exactly meet prescribed targets with minimal subset count."
+ },
+ {
+  "name": "potential_function_grid_move_count",
+  "desc": "Count paths from origin to target in a grid with directed moves and a potential whose increase must satisfy a local budget."
+ },
+ {
+  "name": "incremental_cycle_break_cost",
+  "desc": "Add edges incrementally to a graph and maintain the cheapest edge set that keeps all cycles above a target xor or weight rank."
+ },
+ {
+  "name": "constrained_color_dijkstra",
+  "desc": "given a directed graph with nonnegative edge weights, vertex colors, a start, an end, and banned colors, return the cheapest path weight using only allowed vertices."
+ },
+ {
+  "name": "eulerian_circuit_count_fixed_start",
+  "desc": "given a directed multigraph, a fixed starting vertex, a fixed first edge, and a modulus, count Eulerian circuits modulo that modulus."
+ },
+ {
+  "name": "strips_tilings_by_corner_state",
+  "desc": "given a strip width and a list of allowed local tile patterns, return the number of ways to tile a length-n strip modulo a prime."
+ },
+ {
+  "name": "signed_staircase_window_minimum",
+  "desc": "given a signed array, choose a cyclic shift or window alignment that makes every windowed sum even, and return the minimal absolute value of the best achievable imbalance."
+ },
+ {
+  "name": "minimum_edge_color_rebuild_cost",
+  "desc": "given an undirected graph and a restricted adjacent-label rebuild tool, return the minimum number of rebuild operations needed to make every edge color distinct along a chosen Hamiltonian path."
+ },
+ {
+  "name": "linear_code_syndrome_decoding",
+  "desc": "given a generator matrix, a noise budget, and a syndrome vector, return the lowest-weight codeword coset error or indicate infeasibility."
+ },
+ {
+  "name": "maximum_volume_with_exclusive_capacity",
+  "desc": "given items with size, weight, and exclusive capacity groups, compute the maximum satisfiable value under a capacity vector exactly."
+ },
+ {
+  "name": "minimum_leaf_weighted_path_cover",
+  "desc": "given a tree and item requirements on vertices, choose a minimum-weight set of paths whose union covers all required vertices without isolated unmerged leftover components."
+ },
+ {
+  "name": "count_canonical_cyclic_identities",
+  "desc": "given a finite semigroup table, count cyclic subsequences of semigroup elements whose product follows a required identity class."
+ },
+ {
+  "name": "minimum_nonoverlapping_interval_weight_budget",
+  "desc": "given intervals with profits and a total runtime budget, return the maximum profit packing feasible under the budget."
+ },
+ {
+  "name": "shortest_bandwidth_packing_query",
+  "desc": "maybe invalid prefix? no leading space. final lines must clean."
+ },
+ {
+  "name": "minimum_weight_hitting_set_under_conflict_graph",
+  "desc": "given weighted interval-hyperedge constraints and unavoidable conflict pairs, choose a minimum-weight hitting set and return its total cost."
+ },
+ {
+  "name": "balanced_group_partition_with_quota_and_cost_matrix",
+  "desc": "partition items among quota-limited groups to minimize imbalance and interaction cost, returning the least possible cost."
+ },
+ {
+  "name": "widest_path_through_grid_with_cell_forbidden_states",
+  "desc": "find the maximum possible bottleneck value of an s-t path in a grid whose usable cells depend on finite state masks, returning that bottleneck value."
+ },
+ {
+  "name": "subsequence_xor_order_statistic_query_batch",
+  "desc": "maintain a sequence online and answer interval queries for the k-th minimum XOR-order statistic of chosen subsequences, returning the query answers."
+ },
+ {
+  "name": "minimum_recoloring_to_break_ordered_xor_cycles",
+  "desc": "given colored vertices of a directed graph, recolor as few vertices as needed forbidding any ordered XOR cycle satisfying length restrictions, returning the minimum recoloring count."
+ },
+ {
+  "name": "convex_hull_query_batch_for_static_points",
+  "desc": "given static points and many moving or binary queries, answer support-point or hitting statistics in near-logarithmic time each, returning all query results."
+ },
+ {
+  "name": "xor_median_selection_over_prefix_masks",
+  "desc": "given an array, answer queries for the median XOR value under prefix-mask projections for many disjoint index intervals, returning the query answers without materializing masks."
+ },
+ {
+  "name": "minimum_union_cost_of_noncrossing_heavy_links",
+  "desc": "choose heavy noncrossing links between nested paired objects minimizing total added cost under inter-object forbidden orders and capacities, returning the minimum union cost."
+ },
+ {
+  "name": "bisect_and_pack_weighted_jobs",
+  "desc": "Given jobs with start/end times, weights, and daily load capacity, return the smallest integer capacity that can host all jobs without violating capacity or incompatibility."
+ },
+ {
+  "name": "min_slack_parameter_for_nested_window_intervals",
+  "desc": "Given nested interval cliques with required overlapping depth constraints, find the minimal slack value preserving all inclusion inequalities."
+ },
+ {
+  "name": "xor_prefix_conflict_threshold_count",
+  "desc": "Given a binary array and integer thresholds, count subarray endpoints whose prefix xor does not belong to a precomputed forbidden bitmask set."
+ },
+ {
+  "name": "heap_like_weight_threshold_batch_query",
+  "desc": "Given a stream of interval weights and threshold queries, return minimum additional total weight needed to push chosen intervals above their query thresholds."
+ },
+ {
+  "name": "recursive_gcd_quotient_minimum_depth",
+  "desc": "Given integers in a tree where each child number divides its parent, compute the minimum number of quotient reductions to reduce the largest leaf depth to root feasibility."
+ },
+ {
+  "name": "fractional_packing_with_submodular_bundle_costs",
+  "desc": "Given submodular bundle costs over item subsets, return the scaled fractional packing that maximizes covered weight under the weight budget."
+ },
+ {
+  "name": "bottleneck_greedy_matching_coverage_maximizer",
+  "desc": "Given weighted edges with capacities and paired constraints, maximize weighted matching coverage while keeping every matched edge above user-specified bottleneck thresholds."
+ },
+ {
+  "name": "reroot_path_xor_count_under_root_cap",
+  "desc": "Given a rooted tree, integer node values, and a cap K, answer for each node the count of path nodes reachable from it whose xor includes node v xor root xor <= K."
+ },
+ {
+  "name": "offline_nearest_xor_prefix_witness_exists_count",
+  "desc": "Given prefix xor states and query pairs (l,r), count queries whose left endpoint has the same neighbor state as right endpoint under xor after specified bit pruning."
+ },
+ {
+  "name": "online_union_rollback_interval_split_count",
+  "desc": "Given dynamic interval split/merge operations, report the minimum number of node splits required to restore invariant neighbor equality everywhere."
+ },
+ {
+  "name": "weighted_interval_clique_covering_weight",
+  "desc": "Given weighted intervals and clique weights, return the minimum weight set of intervals touching every interval clique."
+ },
+ {
+  "name": "min_insertion_cost_for_strictly_increasing_subarray",
+  "desc": "Given a permutation, return the least number of adjacent swaps needed to make at least one length-k subarray strictly increasing."
+ },
+ {
+  "name": "tree_dependent_width_schedule_feasibility",
+  "desc": "Given rooted weighted trees with node colors and times, determine minimum global time needed for every tree node to become ready while respecting dependency intervals."
+ },
+ {
+  "name": "slope_trick_min_cost_prefix_thresholds",
+  "desc": "Given weights, thresholds and a convex penalty per prefix sum, minimize total penalty after choosing an ordering that satisfies the ordering constraints."
+ },
+ {
+  "name": "persistent_fenwick_range_xor_prefix_count",
+  "desc": "Build persistent Fenwick trees for the prefix-xor parity at every length of an array and answer queries counting prefix positions whose parity matches a target bit inside [l, r]."
+ },
+ {
+  "name": "segment_tree_beats_range_chmin_query",
+  "desc": "Maintain an array and process operations that decrease every element in [l, r] until the segment becomes nearly uniform, returning the array sum after all operations."
+ },
+ {
+  "name": "lowbit_countdown_fenwick_query",
+  "desc": "Given an array of positive integers, answer online queries asking how many elements in [l, r] have a specified power-of-two lowbit value."
+ },
+ {
+  "name": "suffix_array_lcp_prefix_xor_query",
+  "desc": "Given a string, precompute suffix array and LCP-sensitive ranks, then answer queries asking whether the XOR of lengths of matched prefixes between two suffixes lies below a limit."
+ },
+ {
+  "name": "staircase_pebbling_minmax_frontier",
+  "desc": "Given a staircase grid of stacks with initial pile heights, find the limiting maximum pile height under optimal pebbling and a mandatory move count."
+ },
+ {
+  "name": "balanced_bracket_min_edit_counter_state",
+  "desc": "Given a rectangle grid of reachable paren balance states, minimize edits needed so every row has strictly increasing balance by at least one step."
+ },
+ {
+  "name": "carry_lookahead_automaton_count_paths",
+  "desc": "Given a DFA over decimal digits whose transition updates a bounded carry register, count accepted paths of fixed length whose carry never exceeds a bound."
+ },
+ {
+  "name": "lexicographic_rank_constrained_karyotype",
+  "desc": "Given a constrained permutation oracle generated by pairwise precedence constraints and bucket sizes, compute the lexicographic rank of"
+ },
+ {
+  "name": "binary_trie_nearest_with_popcount_budget",
+  "desc": "Given many binary query vectors and a budget on popcount-weighted distance, return the nearest stored vector's index or the minimum such distance using pruning over the binary trie and a DP state."
+ },
+ {
+  "name": "xor_knapsack_max_value_under_complement_budget",
+  "desc": "Given items, a target xor budget, and subset-xor knapsack values, find the maximum achievable weight subject to xor and budget constraints, using compressed trie-DP-style enumeration."
+ },
+ {
+  "name": "count_strings_avoiding_automaton_lex_limit",
+  "desc": "Count length-n strings over a small alphabet that avoid forbidden substrings while staying lexicographically below a given limit, computed with automaton DP and enumeration."
+ },
+ {
+  "name": "quantile_selection_over_streaming_batch",
+  "desc": "Given offline insertion/deletion/query operations on multiset intervals, answer batch quantile or rank queries efficiently using balanced structures and divide-and-conquer over time."
+ },
+ {
+  "name": "interval_locked_cover_min_weight",
+  "desc": "Find a minimum-cost set of points or intervals that covers a family of intervals exactly once at protected points, honoring locked interval precedence and forbidden overlap constraints."
+ },
+ {
+  "name": "online_convex_hull_batch_with_deletes",
+  "desc": "Process batches of point insertion/deletion and argmax or min-supporting-line queries while maintaining a convex hull under deletions and batch bulk updates."
+ },
+ {
+  "name": "minimum_cost_required_connect_closed_walk",
+  "desc": "Given a weighted graph, required nodes to visit, and allowed edges, find the minimum-cost closed walk visiting all required nodes and otherwise minimizing repeated-edge cost."
+ },
+ {
+  "name": "count_grid_paths_with_xor_color_budget",
+  "desc": "Count monotone paths from one grid corner to another such that edge xor colors under a budget form an allowed multiset or satisfy a coloring parity constraint."
+ },
+ {
+  "name": "count_run_length_words_with_length_discount",
+  "desc": "Count strings generated by run-length encoding rules under length and discount constraints, where shortening or substitution costs alter the number of feasible outputs."
+ },
+ {
+  "name": "assignment_with_capacity_forbidden_intervals",
+  "desc": "Assign items to slots under capacities and interval-compatibility conflicts, maximizing or minimizing a linear assignment cost in near-linear or strongly subcubic time."
+ },
+ {
+  "name": "tree_reroot_min_xor_depth_cap_path",
+  "desc": "For each possible root in a tree, maintain paths with depth at most k and xor outside a forbidden set, and report the minimum path xor or count under a depth cap."
+ },
+ {
+  "name": "order_statistic_two_sorted_stream_deletes",
+  "desc": "Given two sorted stream snapshots, batch delete operations, and kth-smallest queries, answer online queries efficiently with rank-selection structures and offline reconciliation."
+ },
+ {
+  "name": "rolling_gcd_window_min_d",
+  "desc": "For a cyclic array and window length k, find the smallest positive integer d such that every length-k window has at least one element divisible by d."
+ },
+ {
+  "name": "vertex_cut_with_conflict_interval_grid",
+  "desc": "In a grid or interval-structured graph, find a minimum-weight vertex cut separating two regions while violating a forbidden conflict graph and interval adjacency constraints."
+ },
+ {
+  "name": "weighted_feedback_arc_interval_rank",
+  "desc": "Given interval vertices with weights and interval-rank conflicts or partial-order constraints between intervals, find the minimum weight set of conflict arcs whose removal makes the rank graph acyclic or"
+ },
+ {
+  "name": "min_cost_make_bracket_nesting_balanced",
+  "desc": "Given a string of six paired bracket characters, per-character substitution costs, and a target bracket balance rule that may force nested pairs in a fixed precedence order, return the minimum total cost to turn the string into a perfectly balanced nested string."
+ },
+ {
+  "name": "count_binary_grid_paths_with_bounded_one_runs",
+  "desc": "Given an m by n binary grid, target XOR, and maximum consecutive-1 run length, count monotone paths from the top-left cell to the bottom-right cell satisfying both constraints."
+ },
+ {
+  "name": "prefix_most_common_exceeds_threshold_count",
+  "desc": "Given a sequence of symbols and a stream of thresholds, return, for each threshold, the number of prefixes whose most frequent symbol appears at least that many times."
+ },
+ {
+  "name": "count_integers_with_all_prime_gaps_covered",
+  "desc": "Given a bound n and a sparse set of allowed prime-gap values, count positive integers <= n such that every gap between consecutive primes in some explicit generated list is covered by that sparse set."
+ },
+ {
+  "name": "count_digit_graph_orbits_by_periods",
+  "desc": "Given a finite deterministic digit transducer encoded by adjacency lists, count reachable starting symbols whose orbit length modulo a chosen modulus equals a given residue."
+ },
+ {
+  "name": "min_cost_perfect_array_pairing_by_circular_shifts",
+  "desc": "Given an array and a shift range, repeatedly pair elements at circular shift 1 only when they satisfy a cost predicate; return the minimum total pairing cost to pair all elements or report infeasible."
+ },
+ {
+  "name": "count_noncrossing_matchings_by_run_color",
+  "desc": "Given a colored sequence, count noncrossing matchings of adjacent runs of equal colors into pairs, treating matching two same-colored runs as possible only when their run weights sum to at least a threshold."
+ },
+ {
+  "name": "min_max_path_cost_with_cell_forbidden_parity",
+  "desc": "Given a grid where moving to low or high parity cells changes a cost potential, and each cell has a forbidden parity bit, return the minimum achievable maximum cell cost over paths from source to sink."
+ },
+ {
+  "name": "count_integer_points_in_l1_annulus_by_symmetries",
+  "desc": "Given radii r and R and integer offsets for two lattice axes, count lattice points on that two-dimensional lattice lying in an L1 annulus after a fixed lattice rotation and axis swap."
+ },
+ {
+  "name": "linear_recurrence_modular_term_find_index",
+  "desc": "Given a fixed-order linear recurrence over a prime modulus and a target residue, find the smallest index <= limit of the recurrence whose value equals the target residue, using doubling for linear recurrenct modulo the prime."
+ },
+ {
+  "name": "min_max_assignment_under_matching_conflicts",
+  "desc": "Given left and right sets, cost matrices, and conflict constraints naming incompatible ordered pairs, return the minimum possible bottleneck bottleneck assignment cost, or report no feasible perfect assignment."
+ },
+ {
+  "name": "count_string_reindexings_preserving_sort_order",
+  "desc": "Given a word and a permutation-like reindexing alphabet, count reindexings that preserve the relative order of all equal characters and strictly increasing subsequence patterns."
+ },
+ {
+  "name": "min_tree_edge_weight_cover_with_xor_budgets",
+  "desc": "Given a rooted tree, integer xor budgets on vertices, and requirement that the xor of tree edges on the root-to-descendant path never exceeds the endpoint budget, return the minimum total number of unit edge weights needed to satisfy those constraints."
+ },
+ {
+  "name": "balanced_automaton_budgeted_string_count",
+  "desc": "Count length-n strings over a small alphabet accepted by a fixed automaton while each forbidden word occurs at most a supplied budget."
+ },
+ {
+  "name": "xor_subset_lower_bound_greedy_conflict",
+  "desc": "Given n numbers, a target mask, and conflict weights between pairs of chosen indices, choose a subset whose running xor stays above a threshold and maximize total weight."
+ },
+ {
+  "name": "offline_xor_spectrum_cutoff_count",
+  "desc": "Given an array and m queries (l, r, v), count pairs p_i xor p_j within [l, r] for i < j and update results across all queries using divide and conquer on index space."
+ },
+ {
+  "name": "binary_trie_popcount_lower_bound_kth",
+  "desc": "From a root-set trie and queries (mask, k), find the kth lexicographic string at depth d whose popcount is at least hamming_distance(mask, 0)."
+ },
+ {
+  "name": "rolling_bottleneck_flow_min_cut",
+  "desc": "Given a directed graph with capacities and forbidden color pairs, return the maximum possible bottleneck value of a feasible s-t flow after deleting edges whose colors conflict."
+ },
+ {
+  "name": "min_plus_convolution_vector_prefix_count",
+  "desc": "Given two arrays of functions f_i(x)=w_i*x+c_i, evaluate the vector result of min-plus convolution over a large range after clamping x to query points."
+ },
+ {
+  "name": "segment_tree_beats_range_chmin_range_increment",
+  "desc": "Process up to 2e5 range-chmin and range-increment queries on an array and answer range-maximum queries efficiently."
+ },
+ {
+  "name": "fractional_knapsack_submodular_item_rounding",
+  "desc": "Given items whose marginal reward decreases with count and weights indivisible, maximize value rounded up at each item ordinal."
+ },
+ {
+  "name": "offline_next_unsettled_interval_query",
+  "desc": "Given interval insertion events and per-event queries, report for each query the number of already-inserted intervals whose xor-weighted disjoint union still overlaps the new interval's overlap set."
+ },
+ {
+  "name": "tree_reroot_xor_threshold_count_with_cap",
+  "desc": "Given a tree, per-edge xor values, and cap k, compute for every node the number of root-to-leaf path xor counts not exceeding k when the desired root may change."
+ },
+ {
+  "name": "karatsuba_like_integer_prefix_product_mod_prime",
+  "desc": "Given huge integer prefixes encoded in base 10 and prime p, compute for n prefix array the sum of products of pairwise digit-wise prefix hash values modulo p."
+ },
+ {
+  "name": "valid_paren_path_with_xor_budget_count",
+  "desc": "Count monotonic paths from (0,0) to (n,n) using '(' and ')' steps such that the xor of depths taken by opening parentheses has weight at least given xor."
+ },
+ {
+  "name": "online_rollback_union_find_xor_interval_split",
+  "desc": "Support insertions, deletions, and xor-interval count queries online using union-find rollback with persistent labels."
+ },
+ {
+  "name": "bitonic_permutation_profile_prefix_sum",
+  "desc": "Count permutations of [n] whose successive left-to-right maxima profile has bitonic parity constraints and whose prefix rmd-r xor remains above supplied value."
+ },
+ {
+  "name": "weighted_interval_kth_cover_at_most_budget",
+  "desc": "Given weighted intervals and integer K, among minimum-weight K-interval covers find the lexicographically smallest essential point set after pruning intervals fully dominated by heavier same-kind intervals."
+ },
+ {
+  "name": "minimum_color_budget_path_weight_grid",
+  "desc": "Given grid cell weights and a small integer usage budget per cell color, find the minimum-cost path from start to finish respecting those budgets."
+ },
+ {
+  "name": "shortest_xor_balance_window",
+  "desc": "Find the shortest contiguous window whose even-position xor equals the odd-position xor within a bounded residue constraint."
+ },
+ {
+  "name": "run_merge_to_xor_target",
+  "desc": "Given runs of equal run-length-coded symbols, merge adjacent runs to minimize total merge cost while reaching a target xor of the merged string."
+ },
+ {
+  "name": "convex_hull_guard_query_batch",
+  "desc": "Preprocess slope-enabled queries offline so a batch of line-addition and point-value queries returns each asked intersection with slope order."
+ },
+ {
+  "name": "minimum_flip_cover_for_run_constraints",
+  "desc": "Given binary interval constraints and one flip cost per bit, compute the minimum cost to make all required adjacent runs satisfy forbidden xor and boundary parity rules."
+ },
+ {
+  "name": "maximum_slope_polyline_area",
+  "desc": "Given lattice points, choose nondecreasing slopes to maximize area under the resulting staircase polyline with endpoint fixed at the target level."
+ },
+ {
+  "name": "weighted_boundary_xor_pair_count",
+  "desc": "Count weighted pairs of nonadjacent sub-rectangles whose XOR of boundary edge IDs is zero under a maximum allowed weight."
+ },
+ {
+  "name": "bipartite_matching_forbidden_row_cost",
+  "desc": "Find the minimum-cost maximum matching in a dense bipartite graph where a row may cover each candidate item at most its capacity."
+ },
+ {
+  "name": "subarray_xor_depth_limit_window",
+  "desc": "Given an array and a bit-length budget B, return the largest number of disjoint subarrays whose xor fits within B bits."
+ },
+ {
+  "name": "bracket_depth_minmax_dp",
+  "desc": "Given a parenthesized string forest, minimize the maximum depth of every nested group subject to a minimum token cost for closing each depth."
+ },
+ {
+  "name": "xor_matching_with_capacity_penalty",
+  "desc": "Given pairs constrained to xor zero, select a maximum set of allowed XOR-paired items minimizing penalty weights under per-side capacities."
+ },
+ {
+  "name": "sum_of_staircase_minima",
+  "desc": "Given repeated increments of indices and queries, compute the minimum selected index value under a staircase comparison rule for every query batch."
+ },
+ {
+  "name": "rolling_run_xor_cursor_query",
+  "desc": "Maintain a circular binary string with cursor positions and answer whether each window has even xor and odd boundary count."
+ },
+ {
+  "name": "edge_cover_conflict_graph_weight",
+  "desc": "Given overlapping closed intervals with forbidden color conflicts, find the minimum-weight edge cover of all conflicting endpoints respecting parity."
+ },
+ {
+  "name": "minimum_colorful_connector_cost_for_circular_runs",
+  "desc": "Given circular binary-colorable intervals, return the minimum number of added connectors needed to keep every color-marked run connected on the circle under a connector budget."
+ },
+ {
+  "name": "maximum_weight_matching_in_interval_overlap_graph",
+  "desc": "Find a maximum-weight matching in an interval-overlap graph while preventing matched conflict edges selected by xor compatibility, and return the best achievable weight."
+ },
+ {
+  "name": "lexicographic_reset_string_under_prefix_xor_budget",
+  "desc": "Construct a lexicographically smallest binary string whose prefix xors avoid a forbidden residue class and keep a bounded reset counter, returning"
+ },
+ {
+  "name": "circular_substring_gcd_residue_count",
+  "desc": "count substrings of a cyclic integer sequence whose gcd is 1 and whose length is at most k, using prefix remainders and number-theory bucketing."
+ },
+ {
+  "name": "online_job_acceptance_with_overflow_limit",
+  "desc": "decide online whether to accept incoming deadline jobs with per-job weight into k capacity buckets to maximize accepted weight while keeping overflow cost below budget."
+ },
+ {
+  "name": "exact_two_hit_interval_cover",
+  "desc": "choose minimum points so every query interval contains an odd number of selected points and every point belongs to at most two intervals."
+ },
+ {
+  "name": "rooted_tree_paren_sign_matrix_min_cost",
+  "desc": "compute the minimum cost of parenthesizing a product/XOR expression on an ordered leaves-tree while obeying prefix parity constraints."
+ },
+ {
+  "name": "window_kth_under_point_swaps",
+  "desc": "support point updates in a sliding array and answer kth-smallest queries in the window using balanced sorted containers."
+ },
+ {
+  "name": "automaton_xor_hash_count_match",
+  "desc": "count length-n strings accepted by an automaton whose xor of position hashes equals a target residue modulo a prime."
+ },
+ {
+  "name": "capacitated_path_cover_min_weighted_length",
+  "desc": "find a path cover of a DAG minimizing total weighted path length where each node can carry capacity one and edges can be chosen only under track budgets."
+ },
+ {
+  "name": "cyclic_transfer_matrix_color_count",
+  "desc": "count valid colorings of a weighted cycle graph with local pairwise-xor compatibility rules and a global color-count bound."
+ },
+ {
+  "name": "degree_exact_hypergraph_cover",
+  "desc": "select unweighted cliques of a 3-uniform hypergraph minimizing selected cliques while making each vertex degree exactly r modulo m."
+ },
+ {
+  "name": "deque_sort_gcd_zero_stack_count",
+  "desc": "find the minimum number of adjacent swaps needed so that labeled gcd-zero pairs in a sequence become non-crossing under a stack-ordered rule."
+ },
+ {
+  "name": "threshold_game_winning_interval_count",
+  "desc": "given interval-threshold moves, count which threshold values guarantee a winning move for the player to move in a finite adversarial game."
+ },
+ {
+  "name": "range_chmin_beats_tree_query_batch",
+  "desc": "process online range-chmin updates and point queries on a dynamic array of values and report point minimums at query times."
+ },
+ {
+  "name": "li_chao_active_frontier_count",
+  "desc": "maintain line segments with slope/intercept updates and count active points whose max operation dominates all others under integer bounds."
+ },
+ {
+  "name": "suffix_trie_distinct_xor_bound_count",
+  "desc": "maintain a dynamic set of inserted strings and count how many have suffix ranks lying inside xor-filtered buckets."
+ },
+ {
+  "name": "min_cost_closure_with_correlated_edge_choices",
+  "desc": "choose a minimum-weight set of forced choices in a dependency graph so that correlated edge decisions are aligned while quota and conflict constraints are met."
+ },
+ {
+  "name": "count_xor_balanced_windows_with_at_most_t_changes",
+  "desc": "count substrings whose prefix-xor parity stays balanced while allowing at most t bit flips relative to a target mask."
+ },
+ {
+  "name": "minimum_convex_polygon_after_integer_projection",
+  "desc": "select a minimal set of lattice vertices whose projection covers all integer points inside a monotone lifted lens region."
+ },
+ {
+  "name": "weighted_circular_assignment_with_angular_capacity",
+  "desc": "assign items to circular slots under angular-window compatibility and quotas to minimize sum costs or overflow when infeasible."
+ },
+ {
+  "name": "minimum_work_to_make_slope_sequence_monotone",
+  "desc": "move items along an integer slope axis to make adjacent slopes nondecreasing after allowing carries."
+ },
+ {
+  "name": "weighted_interval_coloring_conflict_closure",
+  "desc": "color overlapping intervals so conflicting colors cannot appear together and total weight satisfies two bounds on a circle."
+ },
+ {
+  "name": "offline_kth_prefix_xor_with_sparse_preservation",
+  "desc": "answer many prefix-rank or kth queries over xor-sorted stream transformations using offline compression."
+ },
+ {
+  "name": "minimum_window_replacing_xor_histogram_to_zero",
+  "desc": "find minimal net edit operations to make the xor-histogram of sliding windows zero after updates."
+ },
+ {
+  "name": "minimum_time_knapsack_with_conflict_products",
+  "desc": "choose deliveries under product conflicts and capacity to minimize makespan, with dependent item pairs and release times."
+ },
+ {
+  "name": "count_monotone_paths_with_lexical_xor_bound",
+  "desc": "count lattice paths subject to forbidden lexicographic xor constraints on coordinates and one budget."
+ },
+ {
+  "name": "minimum_threshold_for_distinct_prefix_counts",
+  "desc": "determine the smallest integer threshold under which every prefix of a circular binary word has a requested distinct-count condition."
+ },
+ {
+  "name": "offline_nearest_equal_xor_prefix_witness_batch",
+  "desc": "for query-driven positions, find nearest prefix with equal xor under distance constraints and batch-verify existence counts."
+ },
+ {
+  "name": "reroot_chmin_query_on_rooted_suffix_profile",
+  "desc": "preprocess a tree so each queried rooted suffix receives range chmin updates from node requirements and nearest-child distances are answered online."
+ },
+ {
+  "name": "online_weighted_quantile_merge_over_sliding_buffer",
+  "desc": "maintain exact weighted quantile answers after insert and delete operations on a sliding array with stable ranks and amortized constant work."
+ },
+ {
+  "name": "bounded_noncrossing_partition_count_by_parity",
+  "desc": "count noncrossing partitions of labeled blocks according to block parity invariants while enforcing boundary-sum restrictions."
+ },
+ {
+  "name": "minimum_lex_xor_assignment_satisfying_xor_budget",
+  "desc": "choose values from provided disjoint sets to minimize lexicographic cost subject to all pairwise and triple xor budgets."
+ },
+ {
+  "name": "maximum_flow_with_nested_windows_and_node_prices",
+  "desc": "find maximum flow on a directed graph where edges are available only inside nested time windows and nodes charge with interval-dependent cost."
+ },
+ {
+  "name": "tree_diameter_under_prunable_degree_profiles",
+  "desc": "choose a root and prune edges at least once budget-limited so the resulting dominating path tree has minimal weighted diameter."
+ },
+ {
+  "name": "min_cost_flattening_of_nested_closure_constraints",
+  "desc": "minimize changes to a closure system after adding forbidden tuple pairs, emitting a certificate of the next minimal edit."
+ },
+ {
+  "name": "lower_ideal_selection_for_poset_under_xor_hints",
+  "desc": "choose a minimal ideal of a partially ordered set with forbidden generators that also minimizes XOR of the chosen generator weights."
+ },
+ {
+  "name": "greedy_interval_covering_with_divisible_weights",
+  "desc": "select intervals to cover points while each chosen interval has cost equal to smallest divisible weight tolerance under bucket constraints."
+ },
+ {
+  "name": "automaton_complement_minimizing_distinguishing_word",
+  "desc": "given two small DFAs, return the lexicographically shortest word whose images in the product differ by at most k and reject unlabeled positions."
+ },
+ {
+  "name": "prefix_length_lcm_residue_covering_set",
+  "desc": "select shortest prefixes of an integer sequence whose pairwise lcm residues cover a prescribed residue set with minimal total weight."
+ },
+ {
+  "name": "kth_priority_intersection_value_in_interval_overlap",
+  "desc": "given weighted intervals and a query point, return the kth order statistic of total available weights at overlap layers."
+ },
+ {
+  "name": "window_sliding_median_sum",
+  "desc": "Given an array and window length k, return the sum of the medians of every contiguous length-k window efficiently."
+ },
+ {
+  "name": "dynamic_median_balance_after_insert",
+  "desc": "Maintain a stream of weighted elements and answer, after each insertion, whether the weighted median equaled the inserted element."
+ },
+ {
+  "name": "xor_chain_longest_oblivious_sequence",
+  "desc": "Given elements with costs, find the longest chain whose projected XOR equals the common projection of every pair queried."
+ },
+ {
+  "name": "majority_array_reconstruction",
+  "desc": "Reconstruct or count possible arrays consistent with range-majority query answers for pairwise equalities."
+ },
+ {
+  "name": "adjacent_swap_min_frequency_flatten",
+  "desc": "Remove one element per color or balance frequency up to a quota using minimum adjacent swaps."
+ },
+ {
+  "name": "geometric_ratio_subsequence_distance",
+  "desc": "Count longest subsequences whose successive ratios stay in a given exponent range."
+ },
+ {
+  "name": "overlap_xor_superstring_order",
+  "desc": "Order strings in a family to minimize the maximum XOR overhead while keeping repeated fragments overlap-compatible."
+ },
+ {
+  "name": "circular_binary_plateau_distance",
+  "desc": "Find the minimum rotation distance between equivalent circular binary strings with constrained plateaus."
+ },
+ {
+  "name": "xor_cut_line_feasibility",
+  "desc": "Determine the minimum adjacent cut weight such that every resulting XOR-zero path constraint remains feasible."
+ },
+ {
+  "name": "interval_frequency_assignment",
+  "desc": "Assign interval lengths to indices with frequency bounds to minimize the number of changed median ranks."
+ },
+ {
+  "name": "two_color_path_min_bottleneck",
+  "desc": "In a grid with colored obstacles, find the minimax bottleneck path avoiding banned adjacent color pairs."
+ },
+ {
+  "name": "rolling_gcd_least_multiple_query",
+  "desc": "For every rolling window return the lexicographically smallest positive integer divisible by the rolling gcd."
+ },
+ {
+  "name": "signed_staircase_max_subrange_sum",
+  "desc": "Find the maximum sum of a contiguous signed-slope sequence while avoiding repeated level crossings."
+ },
+ {
+  "name": "stable_stack_prefix_depth",
+  "desc": "Process an online token stream and, after each step, report the depth of the minimum-height stable stack prefix."
+ },
+ {
+  "name": "bitmask_component_frontier_minimax",
+  "desc": "Given bitmask components and conflict penalties, find the minimum bottleneck weight cleanly partitioning the components."
+ },
+ {
+  "name": "query_interval_majority_value_batch",
+  "desc": "Given an integer array up to 200000 and many [l,r] intervals, return the unique value occurring in more than half the chosen interval elements, or -1."
+ },
+ {
+  "name": "range_pair_xor_frequency_count",
+  "desc": "Given array a and many pairs [l,r,x], count pairs (i,j) inside each window such that a[i] xor a[j] equals x."
+ },
+ {
+  "name": "min_chain_in_shifted_interval_graph",
+  "desc": "Given weighted intervals, find the heaviest set of pairwise non-nesting intervals under the shifted order relation and return its total weight."
+ },
+ {
+  "name": "range_chmin_then_range_sum_queries",
+  "desc": "Support indexed range chmin updates and subsequent range sum queries over a length-200000 array."
+ },
+ {
+  "name": "bipartite_matching_with_token_bandwidth",
+  "desc": "Given two sides, edges, token budgets on matched edges, and capacities, find whether a perfect assignment exists and return its min max token cost."
+ },
+ {
+  "name": "automaton_bounded_lex_minimum_string",
+  "desc": "Given a finite automaton by local rules, a bound on string length and alphabet size, and a forbidden rank limit, return the lexicographically smallest automaton string within the bound."
+ },
+ {
+  "name": "automaton_budget_state_count_mod_prime",
+  "desc": "Given an automaton, transition counts by budget, and prime p, count accepted strings of length n up to a budget modulo p."
+ },
+ {
+  "name": "minimum_feedback_arc_in_interval_dag",
+  "desc": "Given a DAG induced by interval containment and containment-compatible equality constraints, delete the minimum arcs so every feasible cycle is broken, and count deleted arcs only after returning feasibility."
+ },
+ {
+  "name": "prefix_xor_le_query_batch",
+  "desc": "Given an array and many [l,r,x] windows, count indices from l to r whose prefix xor in that window is less than x."
+ },
+ {
+  "name": "weighted_interval_dp_with_segment_selection",
+  "desc": "Given interval weights and value, maximize selected weight with one-interval covering choices, using lazy segment state propagation."
+ },
+ {
+  "name": "dijkstra_with_vertex_parity_state",
+  "desc": "Given directed weighted graph and start, find min cost to each vertex using two states parity equals whether an odd number of costly forbidden toggles happened."
+ },
+ {
+  "name": "min_cost_flow_with_capacitated_forbidden_edges",
+  "desc": "Given directed capacitated graph with forbidden pairs on directed edges and supplies/demands, find min cost feasible flow or -1."
+ },
+ {
+  "name": "recursive_gcd_min_depth_classification",
+  "desc": "Given a list of integers, repeatedly replace pairs with gcd-like quotient nodes until one remains, then classify each original leaf by minimal resulting tree depth."
+ },
+ {
+  "name": "minimum_block_xor_segment_cover",
+  "desc": "Given an integer array, find the minimum-cost partition of it into consecutive nonempty blocks whose XORs are zero and whose lengths have fixed parity."
+ },
+ {
+  "name": "range_chmin_segment_tree_threshold_batch",
+  "desc": "Maintain an array under range chmin, point update, and range-min query operations and output the final values for a large offline batch of operations."
+ },
+ {
+  "name": "kth_index_over_zipped_xor_fenwick_stream",
+  "desc": "Given several xor-ordered integer streams with weights, offline-merge them to answer weighted kth-count queries over sliding index ranges."
+ },
+ {
+  "name": "trie_kth_popcount_closest_rank",
+  "desc": "Build a fixed trie over b-bit masks and answer queries asking for the rank of the r-th mask, under a shared popcount bound, closest to a query mask."
+ },
+ {
+  "name": "convex_upper_hull_count_domination_cells",
+  "desc": "Count integer lattice cells in a query rectangle, excluding corner cells, that lie below the upper hull of a static family of lines given by endpoints."
+ },
+ {
+  "name": "gcd_period_divisor_sum_count",
+  "desc": "Count digit strings whose minimal period has minimal sum of divisor-like weights, and report how many strings attain each period."
+ },
+ {
+  "name": "submodular_fractional_knapsack_integral_certificate",
+  "desc": "Decide whether a fractional solution to a submodular cap-knapsack instance can be rounded to an integral feasible cover and return such a cover when one exists."
+ },
+ {
+  "name": "switch_cost_dijkstra_over_counterfeit_edges",
+  "desc": "Find a source-target path whose cost is the number of times flow switches colors plus ordinary edge weights, with some edges forbidden by a cut parity rule."
+ },
+ {
+  "name": "bitset_xor_subgroup_cover_check",
+  "desc": "For n at most 24, determine whether each column vector is reachable by small XOR combinations inside a fixed generator set, and output reconstructions."
+ },
+ {
+  "name": "rolling_hash_xor_distinct_plus_budget",
+  "desc": "Count windows of fixed length in a sequence whose window has at least t distinct residues and xor equal to a target, while allowing a fixed budget of duplicate hashes."
+ },
+ {
+  "name": "divide_and_conquer_dp_interval_cover",
+  "desc": "Partition a list of intervals and run optimal partitioning DP over interval midpoints to minimize maximum cut cost while respecting interval containment constraints."
+ },
+ {
+  "name": "reroot_path_xor_cut_count",
+  "desc": "For a tree, root at an arbitrary node and count, for every node, the number of ways to choose one cut such that the resulting xor parity of the cut set equals that node's requested value."
+ },
+ {
+  "name": "count_automatic_words_with_bounded_stack_height",
+  "desc": "count short words accepted by a stack automaton while the stack depth never exceeds a given limit."
+ },
+ {
+  "name": "minimum_max_latency_bipartite_cover",
+  "desc": "choose pairings between two sides so the maximum assigned latency is minimized."
+ },
+ {
+  "name": "minimum_pivot_under_convex_hull_upper_envelope",
+  "desc": "determine the cheapest slope pivot for an optimizing query over integer line updates."
+ },
+ {
+  "name": "maximum_plateau_after_circular_swaps_with_budget",
+  "desc": "maximize the length of a consistently sorted circular plateau after a limited number of swaps."
+ },
+ {
+  "name": "minimum_imbalance_for_prefix_xor_balanced_blocks",
+  "desc": "partition a sequence into prefix blocks so their XORs stay mutually balanced at minimal imbalance."
+ },
+ {
+  "name": "arborescence_weighted_path_min_xor",
+  "desc": "Given a tree with edge xor labels, compute the minimum value attainable by xor of a centroid-connected path from a marked root to any target node."
+ },
+ {
+  "name": "count_alternating_peak_subarrays_mod_odd_prime",
+  "desc": "Count integer subsequences of a circular array that alternately rise and fall at every internal position and have prescribed residue modulo an odd prime."
+ },
+ {
+  "name": "lattice_commitment_k_paths_one_bottleneck",
+  "desc": "Given a monotone grid DAG with one critical cell whose capacity may be violated at cost C, output the minimum total path cost over all supply-demand pairs."
+ },
+ {
+  "name": "linear_recurrence_order_find_witness",
+  "desc": "From observations of terms of a degree-d linear recurrence over a finite field, give the minimal term index at which a prescribed xor residue appears if one is consistent with all observations."
+ },
+ {
+  "name": "permutation_cycle_consecutive_residues",
+  "desc": "Count permutations of n labeled items whose disjoint cycles cover consecutive residue classes modulo m with no cycle crossing an forbidden cut."
+ },
+ {
+  "name": "min_tardiness_forbidden_assignment_threshold",
+  "desc": "Assign jobs to identical machines where each pair forbids certain assignment and each job has release, due, and weight, and return the minimum threshold T that makes every weighted job tardiness demand satisfiable."
+ },
+ {
+  "name": "modular_gcd_descent_chain_enumerator",
+  "desc": "Count strictly descending positive integer tuples length k whose adjacent gcds are strictly decreasing and whose residues mod p enumerate all roots of a prescribed degree-r polynomial."
+ },
+ {
+  "name": "path_game_xor_winner_region",
+  "desc": "Count winning vertices in an impartial subtraction game on acyclic digraphs defined by a local next-state function on a finite state set."
+ },
+ {
+  "name": "minimum_circumference_convex_hull_excluded",
+  "desc": "Given points, an excluded circular forbidden region, and a candidate center must minimize the radius of a disk containing all points while excurring and not excurring? Excluded: min radius disk whose exclusion disk avoids a query point and encloses all terminals."
+ },
+ {
+  "name": "ternary_nonoverlapping_integer_codes",
+  "desc": "Maximize the number of length-3 ternary integer codewords selected from n bins so pairwise Hamming distances are at least d and a linear clock constraint holds modulo m."
+ },
+ {
+  "name": "vector_majorization_arms_selector",
+  "desc": "Given m vectors in nonnegative coordinates, separate them into two groups minimizing the maximal arm load and lexicographically compare resulting load vectors after ordering rounds."
+ },
+ {
+  "name": "minimum_interval_cover_feedback_graph",
+  "desc": "Given red and blue points on a line and a directed graph of possible blockers, find the minimum vertex cover whose deletion makes the red-blue cut avoidable while preserving order."
+ },
+ {
+  "name": "sparse_set_rank_lookup_under_xor_budget",
+  "desc": "Given k at most sparse bitmasks over n coordinates and queries asking rank of a new xor mask among selected ones after budget-bounded insertion, output ranks online."
+ },
+ {
+  "name": "digit_carry_limit_counting_digit_dp",
+  "desc": "Hard number theory count of n-bit binary strings whose decimal conversion preserves a given digit-carry pattern prefix and ends with prescribed carry 0."
+ },
+ {
+  "name": "scheduled_interval_routing_tournament",
+  "desc": "Given jobs on closed routes with deadlines and mandatory routing lanes, determine feasibility and return the lexicographically smallest route assignment that minimizes makespan."
+ },
+ {
+  "name": "monotone_queue_sliding_xor_lex_min",
+  "desc": "Given an integer array, a window size, and a prefix-xor oracle, return the lexicographically smallest (position, xor, sum) triple across all length-k windows satisfying a threshold decoded by the oracle."
+ },
+ {
+  "name": "layered_dag_min_cut_with_node_prices",
+  "desc": "Given a layered DAG with capacities, node rejection costs, and source/sink budgets, choose a min-cost cut and node substitutions minimizing cut capacity plus node prices while keeping all root-to-sink paths satisfying a parity constraint."
+ },
+ {
+  "name": "bitmask_conflict_assignment_dp",
+  "desc": "Given up to 18 jobs with interval conflicts and per-conflict penalties, choose a subset to assign each machine minimizing maximum machine load plus conflict cost subject to each selected job being nonoverlapping."
+ },
+ {
+  "name": "count_substring_xor_paths_budgeted",
+  "desc": "Given a string over a small alphabet, count its substrings whose minimal automaton traversal length and integer xor can both be reduced to a budgeted terminal state."
+ },
+ {
+  "name": "interval_hitting_weight_with_conflict",
+  "desc": "Given weighted intervals and a conflict graph between intervals, find the minimum-weight set of integer points stabbing all intervals while no two selected points from distinct conflicts exceed capacity."
+ },
+ {
+  "name": "xor_prefix_descent_min_value",
+  "desc": "Given integers x_i and a function f(prefix_xor(i)) producing a lower bound, move i to j>i only when f improves, and choose the largest number of hops you can make minimizing the total descents."
+ },
+ {
+  "name": "sliding_mode_frequency_update",
+  "desc": "Given a stream, window size, and a list of update requests of the forms add value x, remove x, and query the value with largest frequency when ties break by smaller value."
+ },
+ {
+  "name": "tree_reroot_mask_path_sum",
+  "desc": "Given a tree with edge weights and a mask of allowed edge-color transitions, evaluate every root by dynamic programming and output each rerooted vertex once its best child path satisfies a mask-controlled parity rule."
+ },
+ {
+  "name": "ceil_division_pack_cover_query",
+  "desc": "Given items with divisible costs c_i = a_i * length and pack capacities, decide if a decided threshold T partitions items into capacity-valid groups with minimum sum of ceil divisions."
+ },
+ {
+  "name": "circular_substring_gcd_min_weight",
+  "desc": "Given a circular array, choose the smallest number of cut points so each resulting segment's gcd equals a target while minimizing the total weighted cut cost implied by side endpoint parities."
+ },
+ {
+  "name": "bitset_dnfs_rank_suffix_update",
+  "desc": "Given a binary trie of words and count vectors, process updates that increment words whose bit representations have odd popcount, and answer kth-by-rank queries on updated counts."
+ },
+ {
+  "name": "rolling_gcd_difference_threshold_count",
+  "desc": "Given an integer array and integer T, count ordered pairs (i,j), i<j, such that gcd of the cyclic segment between i and j has difference from gcd(i) under rolling membership threshold T."
+ },
+ {
+  "name": "monotone_stack_2d_dominance",
+  "desc": "Given points (x,y), report for each index the leftmost x-dominated and the rightmost y-dominated point according to strict inequalities, using linear worst-case space."
+ },
+ {
+  "name": "noncrossing_weight_partition_on_cyclic_seq",
+  "desc": "Given weighted items on a circle, partition them cyclically into noncrossing pairs or blocks minimizing pair weight with at most b selected blocks and a mandatory cross-block xor relation."
+ },
+ {
+  "name": "suffix_array_lcp_xor_min_query",
+  "desc": "Given a string and a suffix array, answer batch queries asking for among suffixes whose LCP equals v, the lexicographically smallest suffix index whose suffix-xor prefix equals target."
+ },
+ {
+  "name": "digit_sum_eq_product_orbit_count",
+  "desc": "Count length-n strings over digits 0-9 whose digit sum equals the digit product modulo a given prime, rejecting any string containing a digit whose product overflows by another exact bound and returning the count."
+ },
+ {
+  "name": "forbidden_edge_min_cost_transport",
+  "desc": "Route bounded demand through a layered graph with lower bounds on arcs, forbidden source-target pairs, and convex non-negative arc costs, returning the minimum feasible total flow cost or -1."
+ },
+ {
+  "name": "persistent_xor_assign_frontier",
+  "desc": "Build a persistent segment tree over an array where k updates range-toggle values and then answer q queries reporting how many prefix minima exist under the toggled comparator, returning the requested aggregate."
+ },
+ {
+  "name": "xor_linear_basis_min_generated_weight",
+  "desc": "From a list of integer vectors and a target bitmask over GF(2), determine whether the vectors span the target and return the minimum number of vectors whose XOR equals that target, or -1."
+ },
+ {
+  "name": "grid_cell_parity_gate_min_cost",
+  "desc": "Find the minimum nonnegative cost path from one fixed grid corner to another through cells annotated with allow/toggle gates, forbidding specified states and requiring the parity of toggled gates to match a requested bit."
+ },
+ {
+  "name": "weighted_interval_clique_partition_budget",
+  "desc": "Given interval weights and a clique-coloring constraint graph, choose minimum total weight so that every clique's intervals receive pairwise distinct colors while matching can cross only along specified compatibility edges."
+ },
+ {
+  "name": "convex_hull_trick_offline_extrema",
+  "desc": "Preprocess N lines into an offline lower-envelope problem where M query points are processed grouped by slope order under a monotone guard, returning minima at the query points."
+ },
+ {
+  "name": "linear_feedback_modular_term_find_index",
+  "desc": "Given a finite-field linear recurrence modulo a prime, depth-limited state, and a requested residue, return the least positive index whose term satisfies the residue among sampled state classes."
+ },
+ {
+  "name": "prefix_suffix_lex_xor_rank_query_batch",
+  "desc": "Build a rank structure over prefix XORs where each query (l, r, x) asks how many positions p in [l, r] have prefix-xor of p be minimal lexicographically and a later query output includes hash of remaining positions; return the count vector."
+ },
+ {
+  "name": "modular_gcd_scaling_tree_descent_cost",
+  "desc": "Given a rooted tree, numeric edge weights, and depth-limited multiplicative scaling rules, return minimum total cost of descending the tree while maintaining gcd state transitions from each node to its parent through valid scale edges."
+ },
+ {
+  "name": "difference_array_path_bottleneck_cover",
+  "desc": "Given arrays a and b, partition an index interval sequence into segments such that each segment's pairwise leaf difference matches a linear predicate, minimizing the maximum segment cost and returning that minimum bottleneck."
+ },
+ {
+  "name": "rolling_set_xor_sample_balance_cutoff",
+  "desc": "Given a circular array of words represented by integer IDs, find an index rotated view whose window samples minimize xor dispersion subject to at most t mismatched sample counts and report the rotated cutoff value."
+ },
+ {
+  "name": "strided_trie_popcount_guard_kth",
+  "desc": "Build a binary trie with popcount-limited children and, for many queries (prefix, k, budget), return the kth reachable node under XOR-distance guards within popcount budget, or -1."
+ },
+ {
+  "name": "greedy_closure_violations_matching_weight",
+  "desc": "Given directed interval precedence arcs and an involution matching between allowed overlaps, choose maximum weight noncrossing matching that keeps every greedy closure clique feasible, returning the minimum removable weight to restore consistency."
+ },
+ {
+  "name": "nested_interval_priority_eta_budget",
+  "desc": "Given nested intervals with priority scores, costs, and group budgets, choose a minimum-weight set of disjoint intervals that covers every high-priority interval above a rotating eta threshold, optimizing with a priority queue and tree aggregation."
+ },
+ {
+  "name": "minimum_lexicographic_pivot_sweep",
+  "desc": "Given an array of strings over a finite ordered alphabet, return the minimum number of unit prefix increments needed so every element becomes strictly increasing by the specified cyclic weight function."
+ },
+ {
+  "name": "count_order_preserving_mesh_subpermutations",
+  "desc": "Given a permutation of n distinct items and a set of forbidden adjacent-value swaps, count the number of subsequences that are increasing while keeping the assigned labels acyclic."
+ },
+ {
+  "name": "signed_prefix_xor_balance_region_partition",
+  "desc": "Given an integer array and threshold T, find the minimum number of disjoint subarray cuts required so every resulting segment has prefix-xor balance at most T."
+ },
+ {
+  "name": "minimum_weight_separator_for_bounded_run_length",
+  "desc": "Given a string and integers (L, B), find the minimum weight set of adjacent character replacements so no resulting run exceeds L and total inserted XOR remains at most B."
+ },
+ {
+  "name": "count_kth_neighbors_under_column_order_and_xor",
+  "desc": "Given a matrix of integers and k, count the number of pairs of entries at L\u221e distance k whose XOR lies inside a given forbidden set."
+ },
+ {
+  "name": "stable_marriage_capacity_rank_minimization",
+  "desc": "Given quota-capacitated agents with strict preference orders, output a stable matching of minimum total preference rank under generalized Gale-Shapley rules."
+ },
+ {
+  "name": "constrained_prefix_code_weighted_external_path",
+  "desc": "Given symbol weights, depth caps, and forbidden codewords, choose a feasible prefix-free code minimizing weighted external path length."
+ },
+ {
+  "name": "minimum_color_span_interval_conflict_bigraph",
+  "desc": "Given interval conflict structure on two sequence positions, assign minimum-span colors so equal-colored conflicts never overlap according to online color"
+ },
+ {
+  "name": "stubborn_interval_stabbing_relabel_count",
+  "desc": "Given many value-labeled intervals and a query procedure, assign minimal relabel cost so each query interval has a strictly minimal-labeled point."
+ },
+ {
+  "name": "nested_capacity_flow_forbidden_aisle_min_cost",
+  "desc": "Model a feed-forward network with per-aisle capacities and one forbidden counterflow edge, then find minimum cost to satisfy all demanded commodities at partial capacity."
+ },
+ {
+  "name": "game_region_partition_under_gcd_budgets",
+  "desc": "Compute the threshold gcd budget at which one player gains winning from a deterministic path-selection game on a rooted tree with turn-dependent parity."
+ },
+ {
+  "name": "ternary_carry_digit_grid_count_paths",
+  "desc": "Count lattice paths from (0,0) to (n,m) over three digit steps, where carry overflows at each column produce a forbidden color state."
+ },
+ {
+  "name": "rolling_lcp_xor_length_kth",
+  "desc": "Using suffix arrays and prefix XORs, find lexicographically kth substring pair with LCP at least minimum length between rolling windows."
+ },
+ {
+  "name": "interval_nesting_matching_minimum_loss",
+  "desc": "Maximize matched weight in an interval-overlap graph after forbidding matches across crossing pair intervals."
+ },
+ {
+  "name": "modular_square_root_descent_witnesses",
+  "desc": "Given residue modulus chain and interval list, output smallest root witness per block countunder strict congruence constraints."
+ },
+ {
+  "name": "circular_shift_balanced_cost_assignment",
+  "desc": "Assign cost c(i,i+k mod n) on a cycle so each row/column shift increases total balanced mismatch cost, then minimize it."
+ },
+ {
+  "name": "context_free_ambiguity_min_cost_parse",
+  "desc": "Min-cost parse a binary string with two context-free grammar choices where cost depends on backtracking depth."
+ },
+ {
+  "name": "bitset_lower_bound_for_lex_kth_integer",
+  "desc": "Given k and bitset mask array, distinguish kth feasible integer in a nontrivial regular set using digit DP plus counting witnesses."
+ },
+ {
+  "name": "shortest_bottleneck_walk_under_conflicting_colors",
+  "desc": "In a weighted undirected graph with conflicting edge-color pairs, find walk from s to t maximizing minimum compatible color."
+ },
+ {
+  "name": "suffix_automaton_count_distinct_min_k",
+  "desc": "Count distinct min-k occurrence-array records present under small alphabet and bounded rollback."
+ },
+ {
+  "name": "minimum_collision_coloring_on_line_graphs",
+  "desc": "Color elements so adjacent conflicts have distinct colors while circular wrap interactions may match equal-distance labels."
+ },
+ {
+  "name": "sorting_by_shift_cost_min_swaps",
+  "desc": "Produce min number of block shifts to make a permuted list nondecreasing with a secondary xor tiebreak rule."
+ },
+ {
+  "name": "nearest_xor_basis_offline_batch",
+  "desc": "Given a growing array of integers and offline range queries (l, r, x), return a value in the range whose xor difference from x is minimal and whose index is closest to the query asking position."
+ },
+ {
+  "name": "binary_trie_popcount_prefix_count",
+  "desc": "Given a set of prefix counts and batch updates that increment a xor basis vector, count how many trie prefixes have popcount at most each threshold."
+ },
+ {
+  "name": "slope_trick_prefix_cap_plan",
+  "desc": "Given convex lower bound functions, choose nondecreasing integer caps for each index while honoring alternating capacity budgets to minimize summed area."
+ },
+ {
+  "name": "linked_prefix_xor_segment_cover",
+  "desc": "Given an array, color minimal cost to make every fixed-length xor block even while preserving positions from a conflict graph."
+ },
+ {
+  "name": "offline_constant_ratio_gcd_threshold",
+  "desc": "Given integers and threshold queries, decide whether a subset can be formed whose pairwise gcds are all at least a given value and minimize selected count."
+ },
+ {
+  "name": "range_chmin_segment_tree_sum_query_batch",
+  "desc": "Given an array and many range chmin and range sum operations in offline order, return each sum after its corresponding chmin reaches stable values."
+ },
+ {
+  "name": "nearest_equal_adjacent_xor_window_recolor",
+  "desc": "Given binary array and updates that remove windows with equal neighboring bits, restore alternation for minimum segment flips."
+ },
+ {
+  "name": "min_cost_cover_with_circular_capacity",
+  "desc": "Given circular arcs on a ring with capacities, select minimum total weight of arcs to minimize uncovered gap while keeping every point within capacity."
+ },
+ {
+  "name": "knapsack_like_xor_basis_assignment_budget",
+  "desc": "Given vectors and capacities, choose at most k vectors with minimum xor basis size while covering a target xor."
+ },
+ {
+  "name": "bottom_up_path_min_bottleneck_forbidden_parity",
+  "desc": "Given a grid graph with parity-forbidden states and weights, compute for each cell the minimum bottleneck cost to reach it."
+ },
+ {
+  "name": "tree_reroot_xor_count_under_query_root_cap",
+  "desc": "Given a rooted tree with xor-labeled edges and many rooted-query asks, count paths satisfying xor constraints while the root path cost stays below cap."
+ },
+ {
+  "name": "offline_prefix_xor_nearest_neighbor_batch",
+  "desc": "Given array values, answer nearest-xor-neighbor queries among a dynamic sequence under sqrt-decomposition and xor tries."
+ },
+ {
+  "name": "interval_covering_with_forbidden_pair_weight",
+  "desc": "Given weighted intervals and forbidden pair weights, return the minimum weight set covering set bits under clash constraints."
+ },
+ {
+  "name": "level_broom_peak_minimum_flip",
+  "desc": "Given oscillating integer values, find minimum flips to make local extrema monotone subject to modulo periodicity."
+ },
+ {
+  "name": "polynomial_hash_prefix_minimum_distance_batch",
+  "desc": "Given strings and hash-based verification predicates, report whether two substring endpoints are equivalent at every query batch while minimizing rewrite cost."
+ },
+ {
+  "name": "powerset_automaton_count_words_le_limit",
+  "desc": "count the length-bounded words over a fixed alphabet accepted by a nondeterministic finite automaton specified by transitions and accepting states."
+ },
+ {
+  "name": "offline_kth_endpoint_weight_nested_intervals",
+  "desc": "answer offline kth-weight queries selecting nested intervals by a weight function."
+ },
+ {
+  "name": "balanced_xor_prefix_block_cuts",
+  "desc": "count partitions of a sequence into consecutive blocks whose block xor equals a prescribed prefix-xor pattern."
+ },
+ {
+  "name": "tilted_rectangle_domino_packing_min_weight",
+  "desc": "find min-weight placement of dominoes covering a polyomino with forbidden tile areas."
+ },
+ {
+  "name": "convex_layers_separating_points_count",
+  "desc": "count pairs of separated convex layers in a points-and-polygons query structure."
+ },
+ {
+  "name": "weighted_colex_lexicographic_next_subset",
+  "desc": "generate next subset in weighted colex order by prescribed weights and prefix constraints."
+ },
+ {
+  "name": "mod_prime_horner_automata_count_even_runs",
+  "desc": "count automata-generated words remaining divisible by a given modulus after Horner evaluation."
+ },
+ {
+  "name": "two_row_scheduling_greedy_with_conflict_groups",
+  "desc": "schedule jobs on two machines minimizing weighted completion time with mandatory job-group conflicts."
+ },
+ {
+  "name": "xor_bounded_weighted_knapsack_pack",
+  "desc": "maximize value of a subset whose xor lies in a prescribed range and capacity is respected."
+ },
+ {
+  "name": "prefix_depth_vertex_cut_min_polynomial_matrix_count",
+  "desc": "choose minimum vertex cuts so every query pair has equal depth on a static weighted tree."
+ },
+ {
+  "name": "costly_toggle_knapsack_checkpoint_rounds",
+  "desc": "minimize fixed round costs for toggles in a dynamic checkpoint walk over tree states."
+ },
+ {
+  "name": "binary_affine_codeword_nearest_cover_weight",
+  "desc": "find minimum-weight generator matrix columns covering a target binary syndrome under affine constraints."
+ },
+ {
+  "name": "modular_count_for_nearest_below_search",
+  "desc": "count digit DP witnesses at each counting prefix for search boundary constraints."
+ },
+ {
+  "name": "matrix_heron_weighted_union_find_edge_labels",
+  "desc": "assign fewest labels to complete bipartite edges under edge weights while keeping union query answers invariant."
+ },
+ {
+  "name": "staircase_energy_lexicographic_cover_count",
+  "desc": "count covers of a staircase budget by an optimal leaf subset under lexicographic minimality."
+ },
+ {
+  "name": "minimum_vertical_bottleneck_path_in_guarded_torus",
+  "desc": "Given an undirected unweighted grid with a subset of guard cells that add latency, find the minimum bottleneck value for routing one unit from the source to the target and return it."
+ },
+ {
+  "name": "digit_dynamic_programming_for_balanced_carry_count",
+  "desc": "Count the number of length-n decimal strings whose column carry sum equals a target value, modulo a given prime, supporting several prime modulus queries."
+ },
+ {
+  "name": "kth_smallest_subset_rank_on_sparse_hints",
+  "desc": "Given sparse hint labels on subsets and a budget of allowed popcount, output the kth-smallest realizable prefix sum under an explicit adjacency relation."
+ },
+ {
+  "name": "path_cover_with_weighted_cuts_at_bands",
+  "desc": "Given a weighted directed DAG whose vertices are ordered into bands, choose minimum total vertex cost so every path from a source to a sink crosses at most a specified number of bad bands."
+ },
+ {
+  "name": "rollback_union_find_interval_order",
+  "desc": "Given a dynamic interval scheduling version: support increment, decrement, and range-add-subtract operations while answering the size of the largest merge-connected interval containing each query index."
+ },
+ {
+  "name": "ternary_search_for_convex_cost_submatrix_partition",
+  "desc": "Partition matrix entries within monotone rectangles into as few costly blocks as possible where block cost is the maximum entry, minimize block count, and report lexicographically minimal partition boundaries."
+ },
+ {
+  "name": "minimum_bottleneck_route_between_ordered_portals",
+  "desc": "Given portal pairs sorted on a circular layout and distances between portals, find a route visiting all portal pairs with minimum bottleneck and return its secondary cost."
+ },
+ {
+  "name": "bitset_trie_range_min_popcount_after_next_clears",
+  "desc": "Given a bitset encoding for many integers and a sequence of range clear-operation requests, answer prefix kth-set queries over surviving positions."
+ },
+ {
+  "name": "weighted_lws_routing_for_interval_overlap_graph",
+  "desc": "Given interval weights over overlapping open intervals, build minimum-total-weight routing that selects exactly one interval per demand index and obeys pairwise incompatibility rules."
+ },
+ {
+  "name": "rolling_minimum_window_with_value_range_update",
+  "desc": "Process range chmin-increment and range add operations on an array, answering point queries for the current kth smallest element in every query window."
+ },
+ {
+  "name": "modular_power_frequency_rank_under_digit_product",
+  "desc": "Given a base modulo prime, count the number of residue frequencies at which powers cycle, and find the smallest exponent t such that the multiset of digit-product witnesses has rank at least r in fixed digit blocks."
+ },
+ {
+  "name": "minimum_weighted_coloring_under_xor_labels",
+  "desc": "Given a graph whose vertices are labeled by xor-canceling coloring demands and whose edges conflict when endpoint labels differ, find the minimum palette cost needed after rounding labels to a canonical repeated signature."
+ },
+ {
+  "name": "digit_automaton_bounded_energy_count",
+  "desc": "count base-b strings of bounded length accepted by a fixed finite automaton while respecting an energy budget."
+ },
+ {
+  "name": "cdq_offline_range_dominance_count",
+  "desc": "answer many offline 2D dominance-count queries on intervals in O((n+q) log n) time."
+ },
+ {
+  "name": "slope_trick_dynamic_prefix_cap_schedule",
+  "desc": "maintain a supporting lower envelope under range chmin updates and answer range-sum queries."
+ },
+ {
+  "name": "binary_pebbling_cold_start_winning_depth",
+  "desc": "determine the minimum pebbling moves to reach forced winning positions in a parameterized binary pebbling graph."
+ },
+ {
+  "name": "conflict_flow_assignment_path_cost",
+  "desc": "assign items to capacity-limited slots to minimize xor of route costs across pairs."
+ },
+ {
+  "name": "geometric_arc_stabbing_demand_cover_min_weight",
+  "desc": "choose minimum-weight arcs so a set of query points are covered under weighted conflict constraints."
+ },
+ {
+  "name": "hidden_markov_dag_weight_path_mod_prime",
+  "desc": "count weighted paths in a DAG with modular transition probabilities and budgeted path value."
+ },
+ {
+  "name": "polyline_intersection_counting_prefix_queries",
+  "desc": "count intersections and inversions among prefix polylines as sliding window endpoints change."
+ },
+ {
+  "name": "xor_sparse_prefix_order_preserving_selection",
+  "desc": "select k keys preserving order and matching encoded xor constraints with bounded prefix cost."
+ },
+ {
+  "name": "incremental_conflict_graph_recoloring_threshold",
+  "desc": "greedily maintain a valid coloring as vertices and conflicts arrive and report the threshold change."
+ },
+ {
+  "name": "weighted_interval_clique_delete_cover",
+  "desc": "maintain minimum total weight of clique covers after interval insertions and deletions in an interval overlap graph."
+ },
+ {
+  "name": "binary_trie_meet_in_middle_xor_k_subsets",
+  "desc": "count k-subsets of weighted items whose xor of selected values is zero or lies near a target prefix."
+ },
+ {
+  "name": "graphical_rotation_degree_forbidden_coloring",
+  "desc": "decide whether a sequence of edge rotations preserves a graphical degree sequence under forbidden color assignments."
+ },
+ {
+  "name": "lowbit_progressive_fenwick_sparse_search",
+  "desc": "answer prefix xor-rank or kth-one-like queries under point updates in a compressed dynamic universe."
+ },
+ {
+  "name": "bottleneck_greedy_matching_deadline_cover",
+  "desc": "find a minimum-cardinality minimum-bottleneck set of intervals that covers all deadlines exactly at least once."
+ },
+ {
+  "name": "alias_shadow_circular_cover_min_weight",
+  "desc": "Given weighted circular interval candidates and forced points, return the minimum-weight interval cover after allowing at most one wrap."
+ },
+ {
+  "name": "nested_window_capacity_penalty_flow",
+  "desc": "Given nested windows with nested precedence demands and skip penalties, compute the minimum-cost feasible flow obeying nested capacities."
+ },
+ {
+  "name": "digit_carry_quota_counting_digits_dp",
+  "desc": "Given digit bounds and a carry quota, count integers whose digit-reversed addition produces at most that quota of carries."
+ },
+ {
+  "name": "active_frontier_weighted_cover_minimum",
+  "desc": "Given points on a line and an active weight envelope, choose the smallest union of adjacent weighted cover segments satisfying the bottom-frontier weight constraints."
+ },
+ {
+  "name": "least_weight_cycle_cover_comparability_graph",
+  "desc": "Given a constrained DAG with weighted precedence, add the fewest weighted edges to make a cycle cover while respecting forced order and cost limits."
+ },
+ {
+  "name": "minimum_separator_for_balanced_runs_budget",
+  "desc": "Given binary sequences with target run balance and flip limits, find the minimum-cost separator set splitting sequences into valid balanced-run blocks."
+ },
+ {
+  "name": "window_mode_kth_rank_extremes",
+  "desc": "Given sliding windows, point color swaps, and ranked extremes queries, maintain and report the kth-mode/count extremes under updates."
+ },
+ {
+  "name": "forbidden_color_clique_cover_circular_sum_budget",
+  "desc": "Given conflicting weighted circular intervals, choose a small color budget minimizing palette assignment costs over all runs."
+ },
+ {
+  "name": "minimum_linear_closure_with_distance_constraints",
+  "desc": "Given directional order costs and pairwise constraints, add minimum weight so all pairwise distance/order consequences hold."
+ },
+ {
+  "name": "maximum_slope_polyline_touch_budget",
+  "desc": "Given convex lower-envelope constraints and optional touch flags, construct the lexicographically maximal monotone-slope sequence in budget."
+ },
+ {
+  "name": "kth_alternation_under_order_lex_swaps",
+  "desc": "Given a bounded-adjacent-swap permutation problem with ordering constraints, return the kth feasible final ordering or its rank."
+ },
+ {
+  "name": "rolling_xor_lcp_window_recolor",
+  "desc": "Given a circular hashed window and recolor operations, maintain recolor cost, xor rank, and lcp-like prefix matches for window queries."
+ },
+ {
+  "name": "minimum_threshold_distinct_prefix_rank_v3",
+  "desc": "Given prefix-defined ranks under budget and forbidden collisions, return the minimal threshold yielding requested distinct prefix counts."
+ },
+ {
+  "name": "count_xor_linear_window_rank_mod_odd_prime",
+  "desc": "Given modulo-prime goals and bounded xor-window parity/count constraints, count feasible length-k windows for the specified threshold."
+ },
+ {
+  "name": "sparse_set_rank_lookup_xor_budget_query",
+  "desc": "Given sparse bitmask/powerset diagrams, answer kth rank and budget-limited xor lookups for interval queries."
+ },
+ {
+  "name": "min_xor_weight_set_cover_by_chain_compatible_ranges",
+  "desc": "Given weighted intervals, choose a minimum total-weight set of disjoint or chain-compatible ranges so every position is covered at least once."
+ },
+ {
+  "name": "lex_min_subsequence_matching_xor_prefix_depth",
+  "desc": "Given a sequence of integers and a target xor profile for prefixes, produce the lexicographically smallest subsequence whose prefix-xor depth vector equals the target."
+ },
+ {
+  "name": "max_polyomino_count_with_staircase_xor_coloring",
+  "desc": "Count polyomino tilings of a polyomino grid region such that adjacent cells receive xor-friendly color classes satisfying staircase boundary constraints."
+ },
+ {
+  "name": "min_weighted_xor_basis_augmentation_to_hit_target",
+  "desc": "Given a xor basis over GF(2) limbs, add indices with weights until the span includes a given query vector, minimizing added weight."
+ },
+ {
+  "name": "largest_common_subsequence_by_min_xor_window_cost",
+  "desc": "Given two arrays, find a subsequence common to both that has maximum length, then among those maximizes the minimum pairwise xor window distance."
+ },
+ {
+  "name": "count_paths_in_2d_lattice_with_forbidden_gcd_cells",
+  "desc": "Count lattice paths from origin to target where no lattice cell has coordinate gcd equal to forbidden values."
+ },
+ {
+  "name": "greedy_merge_interval_cover_with_xor_binding",
+  "desc": "Given sorted intervals with one-sided xor labels, choose a minimal number of them covering a target interval window without paying for overlapping xor conflicts."
+ },
+ {
+  "name": "lex_minimize_kth_integer_under_digit_weight_budget",
+  "desc": "Return the lexicographically smallest positive integer with digit weight at most b whose kth digit rank satisfies the xor parity condition."
+ },
+ {
+  "name": "rolling_gcd_floor_distance_query",
+  "desc": "maintain a mutable array under value updates and answer floor-gcd requests for arbitrary index ranges."
+ },
+ {
+  "name": "minimum_vertex_coloring_interval_constraints",
+  "desc": "color weighted overlap intervals with the minimum number of colors while respecting endpoint-forbidden constraints."
+ },
+ {
+  "name": "longest_xor_descending_suffix_count",
+  "desc": "count long binary-string suffixes whose xor against a hidden mask descends in a prescribed order."
+ },
+ {
+  "name": "automaton_matching_count_under_budget",
+  "desc": "count paths through a deterministic automaton that satisfy a digit-operation budget and accept markers."
+ },
+ {
+  "name": "minimum_feedback_cost_interval_schedule",
+  "desc": "choose the min-cost interval schedule that maximizes accepted reward while respecting allotment caps."
+ },
+ {
+  "name": "online_undo_prefix_threshold_query",
+  "desc": "support range increments and threshold validity queries on the resulting prefix sums."
+ },
+ {
+  "name": "sparse_table_range_min_xor_query",
+  "desc": "answer static offline queries requiring range minima and xor values over long arrays."
+ },
+ {
+  "name": "offline_kth_prefix_rank_batch",
+  "desc": "process many batches and report the kth value among offline prefix-key candidates efficiently."
+ },
+ {
+  "name": "minimum_login_time_schedule",
+  "desc": "schedule jobs on capacitated temporal windows to keep weighted lateness minimal."
+ },
+ {
+  "name": "digit_carry_automaton_count_bounded_length",
+  "desc": "count base-B numbers up to a limit with specified carry and automaton-state constraints."
+ },
+ {
+  "name": "nearest_octagon_covering_radius",
+  "desc": "find the smallest radius for a lattice-feasible polygon that covers many grid points."
+ },
+ {
+  "name": "bitset_rotation_orbit_count",
+  "desc": "count distinct nontrivial rotational orbits of fixed-width bitmasks satisfying residue tests."
+ },
+ {
+  "name": "walk_count_on_suffix_automaton_with_xor_mask",
+  "desc": "count short strings accepted by a suffix automaton while keeping their xor mask within bounds."
+ },
+ {
+  "name": "range_next_smaller_digit_batch_query",
+  "desc": "answer offline next-smaller queries over digit windows in sublinear logarithmic time."
+ },
+ {
+  "name": "weighted_interval_partition_with_forbidden_pairs",
+  "desc": "maximize chosen weight among interval jobs avoiding pairwise incompatibility graph constraints."
+ },
+ {
+  "name": "kth_merge_without_heap",
+  "desc": "Given m sorted lists and q, return the q-th smallest element using rank queries rather than constructing the merged sequence."
+ },
+ {
+  "name": "cyclically_reduced_binary_boundary_count",
+  "desc": "Count binary strings of length n over a cyclic alphabet under forbidden adjacent patterns and a parity-weighted carry constraint, modulo a given odd prime."
+ },
+ {
+  "name": "lexicographic_carry_mask_sequence",
+  "desc": "Find the lexicographically smallest binary digit string whose right-to-left addition over the carry window produces a prescribed carry-pattern vector."
+ },
+ {
+  "name": "weighted_interval_point_cover_repeat",
+  "desc": "Choose minimum-cost points, each covering an interval of prescribed weight and capacity limits, so that every weighted demand interval is met at least once."
+ },
+ {
+  "name": "sparse_xor_pair_rank_reduction",
+  "desc": "Given vectors over GF(2) with integer labels, delete at most k vectors while minimizing the rank of the remaining labeled span, followed by the minimum XOR-label representative."
+ },
+ {
+  "name": "staircase_inversion_budget_split",
+  "desc": "Given an array, choose fewest runs so that each run is increasing and the total number of inter-run inversions stays within a budget, returning the minimum number of runs."
+ },
+ {
+  "name": "threshold_bottleneck_monotone_assignment",
+  "desc": "Given a threshold-parameterized bipartite graph derived from nested intervals, return the minimal bottleneck value for a perfect monotone assignment."
+ },
+ {
+  "name": "persistent_xor_prefix_count_query",
+  "desc": "Support range bit-flip updates on an array of length n and many queries that ask how many prefix XORs have a prescribed low-bit weight."
+ },
+ {
+  "name": "circular_assignment_max_gap",
+  "desc": "Pair n points on a circle so that the maximum gap between paired counterparts is minimized, returning that minimax gap and the valid pairing."
+ },
+ {
+  "name": "path_prefix_xor_budget_select",
+  "desc": "In a tree, choose a subset of vertices with minimum total weight so that every root-to-leaf XOR prefix avoids one excluded residue class."
+ },
+ {
+  "name": "odd_prime_regular_language_word_count",
+  "desc": "Count length-n words over a small ranked alphabet whose transition automaton remains below a bounded stack height and whose final states lie in a prescribed regular language, modulo p."
+ },
+ {
+  "name": "convex_staircase_index_separator",
+  "desc": "Given a convex piecewise-linear array, select indices such that every suffix minimum jump occurs at a selected boundary and the sum of selected separators and weighted penalties is minimized."
+ },
+ {
+  "name": "offline_domination_interval_counting",
+  "desc": "Given many weighted intervals, preprocess them offline to answer how many intervals dominate a large batch of weighted probe intervals under both left ordering and weight bound."
+ },
+ {
+  "name": "kth_order_statistics_edge_colored_graph",
+  "desc": "Maintain a dynamic graph with red, green, and blue intervals and answer, for many queries, the k-th smallest color frequency among interval endpoints."
+ },
+ {
+  "name": "signed_prefix_balanced_block_cuts",
+  "desc": "Partition an array into consecutive blocks at positions where the signed prefix-XOR value returns to zero, minimizing a nonlinear penalty over block sizes."
+ },
+ {
+  "name": "minimum_token_bisection_cover_on_interval_graph",
+  "desc": "Given weighted intervals that must all be stabbed at least once, per-point stab capacities, and mandatory overlap constraints, return the minimum total weight set of points covering all intervals."
+ },
+ {
+  "name": "prefix_suffix_xor_window_rank_batch",
+  "desc": "Given a binary array and many queries asking for the r-th smallest xor between possible prefix-suffix pairs inside a sliding window, answer all queries offline using persistent prefix structures and Fenwick trees."
+ },
+ {
+  "name": "minimum_cost_k_fold_cover_of_circles_on_a_ring",
+  "desc": "Given weighted arcs on a circle, a coverage requirement k for every point, and forbidden points or forbidden arcs, choose minimum-weight arcs achieving the required coverage."
+ },
+ {
+  "name": "minimum_max_latency_flow_with_graded_priority_edges",
+  "desc": "Given a directed network, source-sink demand, edge latency functions that increase with flow level, and priority levels for flow packets, route the demand minimizing the maximum latency of the highest-priority packet."
+ },
+ {
+  "name": "minimum_xor_diameter_discrepancy_set",
+  "desc": "Given a multiset of vectors over GF(2), choose the smallest subset whose internal xor-diameters have minimal maximum xor distance subject to at least two vectors per residue class."
+ },
+ {
+  "name": "minimum_threshold_for_zero_balance_xor_cuts",
+  "desc": "Given a binary string, find the minimum number of cuts so every resulting block has even number of ones and parity of length equal to a query-specified value, for many queries."
+ },
+ {
+  "name": "branch_and_bound_alpha_beta_winning_score_dp",
+  "desc": "Given a combinatorial game state as small vectors and moves with branching factor bounded by a constant, return the optimal integer payoff and winning strategy value for k nested decision rounds."
+ },
+ {
+  "name": "online_quantile_merge_with_delayed_window_acks",
+  "desc": "Given bounded positive and negative deltas arriving over a sliding buffer and delayed acknowledgment of removals, return the current median query results once all updates are synchronized."
+ },
+ {
+  "name": "minimum_bottleneck_under_conflict_colored_matching",
+  "desc": "Given points with conflict colors and bipartite pair weights, find a matching between two point sets minimizing the maximum pair weight after conflicts are avoided when colors forbid pairing."
+ },
+ {
+  "name": "balanced_tournament_reorder_min_swaps",
+  "desc": "Given a fixed bracket order and invalid placement constraints, return the minimum number of swaps to make every referenced pair adjacent in the bracket."
+ },
+ {
+  "name": "convex_knapsack_monotone_queue_min_cut",
+  "desc": "Given convex piecewise-linear costs defined by integer breakpoints, compute the minimum cut positions under resource capacity."
+ },
+ {
+  "name": "divisor_prefix_xor_unimodal_window",
+  "desc": "Given an integer array, count elements that are non-unimodal under prefix xor updates and satisfy divisor congruences."
+ },
+ {
+  "name": "threshold_coloring_conflict_queue_count",
+  "desc": "Given interval conflict graphs with unit thresholds, return the maximum number of mutually nonconflicting intervals with distinct weights."
+ },
+ {
+  "name": "lattice_min_path_lexicographic_budget",
+  "desc": "Given a grid graph with integer edge labels and a lexicographic edge bound, count minimal-label paths that stay within budget."
+ },
+ {
+  "name": "stack_eligible_adjacent_xor_count",
+  "desc": "Given a list of positive integers, count index pairs whose values can validate as an adjacent xor pair in every monotone stack reduction."
+ },
+ {
+  "name": "kth_digit_radix_window_rank",
+  "desc": "Given integer arrays, compute for each window the kth smallest digit-value rank while updates arrive online."
+ },
+ {
+  "name": "mask_compatible_bitonic_partition_count",
+  "desc": "Given Boolean bitmasks and a turn budget, count partitions of the array into alternating runs under bit conflict constraints."
+ },
+ {
+  "name": "circular_shift_lexicographic_certificate_count",
+  "desc": "Given a cyclic integer array, count row shifts whose first mismatch certificate occurs before a fixed prefix index."
+ },
+ {
+  "name": "two_color_boundary_max_flow_bottleneck",
+  "desc": "Given integer-labeled maximum-flow boundaries, return the smallest number of edge cells that must change color to eliminate all cut bottlenecks."
+ },
+ {
+  "name": "weighted_greedy_rejection_limit_count",
+  "desc": "Given weighted jobs and a conflict matrix, count accepted subsets whose total rejection penalty exceeds the optimum baseline."
+ },
+ {
+  "name": "rolling_prefix_rank_window_minimum",
+  "desc": "Given values and a rank target, return the minimum possible value in a window after applying suffix cyclic rank changes."
+ },
+ {
+  "name": "tree_knapsack_sigma_select_count",
+  "desc": "Given a rooted tree weights and one sigma predicate, count nodes whose subtree sum can be selected as representatives without conflicts."
+ },
+ {
+  "name": "error_tolerant_radix_sequence_matching_count",
+  "desc": "Given a sliding error-tolerant pattern and a radix-valued stream, count matches after capping adjacent xor mismatches."
+ },
+ {
+  "name": "integer_lattice_geometric_hitting_min_point",
+  "desc": "Given polyomino forbidden cells around integer points, return the cheapest lattice cell that hits all intervals with minimal Euclidean squared distance."
+ },
+ {
+  "name": "minimum_weight_interval_cover_with_xor_labels",
+  "desc": "Given weighted intervals on a line and an XOR label range, return the minimum-weight subcover that makes every covered position congruent modulo a modulus determined by the labels."
+ },
+ {
+  "name": "shortest_dependency_cycle_under_interval_precedence",
+  "desc": "Given interval-precedence constraints between events, return the size and consecutive event list of a shortest cycle in the implied comparability graph."
+ },
+ {
+  "name": "minimum_cost_assignment_with_bit_flip_budget",
+  "desc": "Given two sorted arrays of integer vectors and a global bit-flip budget, assign one vector to each target with compatible dimension and minimize the weighted XOR voting cost."
+ },
+ {
+  "name": "count_words_with_lcm_stack_height_and_xor_prefix",
+  "desc": "Given length bound, stack limit, and prefix XOR target, count the number of binary words whose stack height never exceeds the limit, whose prefix LOCM stays within bounds, and whose final prefix XOR equals the target."
+ },
+ {
+  "name": "range_next_equal_xor_batch_witness",
+  "desc": "Batch queries ask for nearest earlier index with equal prefix XOR in a dynamic array after point assignments; answer all queries online-offline using a deterministic algorithm."
+ },
+ {
+  "name": "minimum_k_median_with_adjacent_xor_smoothness",
+  "desc": "Choose k spoke points on a line to minimize sum of order statistics plus a penalty for adjacent squared XOR differences between chosen points."
+ },
+ {
+  "name": "count_monotone_triangulations_with_allowed_slopes",
+  "desc": "Given a convex polygon and forbidden slope labels per edge, count monotone triangulations whose internal diagonals use only allowed slope labels."
+ },
+ {
+  "name": "weighted_interval_kth_color_under_xor_labels",
+  "desc": "Given weighted intervals and a fixed color budget, assign colors so that the kth-smallest weighted vertex-connectivity class is minimized under XOR label parity costs."
+ },
+ {
+  "name": "minimum_rank_update_under_sliding_xor_threshold",
+  "desc": "Given a streaming array and sliding windows with XOR threshold updates, maintain the minimum incremental rank cost needed after each window update."
+ },
+ {
+  "name": "min_xor_prefix_window_zero_cover",
+  "desc": "Given an integer array A and window size k, return the minimum number of values you may change so that every length-k consecutive subarray has xor zero."
+ },
+ {
+  "name": "forbidden_interval_stabbing_dp",
+  "desc": "Given weighted intervals and a set of forbidden points, return the minimum-weight set of non-forbidden points that stabs at least one endpoint-threshold weighted interval count per query zone."
+ },
+ {
+  "name": "bounded_xor_diameter_variable_complement",
+  "desc": "Given a complete binary decision tree with per-branch xor costs, decide and minimize the xor diameter of leaves under a prefix-xor constraint."
+ },
+ {
+  "name": "batch_kth_window_xor_rank_lookup",
+  "desc": "Given an integer array, window size k, and a list of query indices, return, for each query, the kth smallest xor of windows starting at positions moving upward from that index."
+ },
+ {
+  "name": "nested_interval_priority_count_flow",
+  "desc": "Given nested weighted weighted intervals and capacities on nesting levels, return the maximum number of weighted demands that can be assigned to distinct intervals without exceeding capacity."
+ },
+ {
+  "name": "xor_basis_greedy_choice_proof_construct",
+  "desc": "Given weighted integers and a target xor budget, construct an xor basis of minimum weight or report that no weight-feasible basis exists."
+ },
+ {
+  "name": "circular_shift_balanced_xor_cuts",
+  "desc": "Given a circular binary sequence and a bit budget, find the minimum cut length needed to make all cyclic length-l intervals have even parity."
+ },
+ {
+  "name": "tree_reroot_boundary_xor_minimax",
+  "desc": "Given a weighted tree and xor labels on edges, choose one root edge whose removal minimizes maximum xor on one side."
+ },
+ {
+  "name": "convex_hull_wavefront_assignment",
+  "desc": "Given points with convex-order query costs and a subset-sum budget, find assignment minimizing sum of wavefront costs and report the first violating breakpoint."
+ },
+ {
+  "name": "prefix_suffix_lex_xor_rank_select",
+  "desc": "Given two integer arrays and a target xor threshold, return lexicographically smallest pair whose symmetric xor difference is below the threshold."
+ },
+ {
+  "name": "min_xor_union_with_nested_cuts",
+  "desc": "Given nested integer intervals, count minimum cuts whose removal yields xor-balanced segments and return total cut weight."
+ },
+ {
+  "name": "offline_domination_count_under_xor_budget",
+  "desc": "Given weighted points in 2D ordering, for each query point return count of points dominating it with xor-free coordinate product within a budget."
+ },
+ {
+  "name": "binary_affine_nearest_xor_cover",
+  "desc": "Given affine constraints modulo powers of two and a set of observed candidate keys, find minimum-weight key matching all constraints under one bit mismatch."
+ },
+ {
+  "name": "segment_tree_range_xor_prefix_jump_batch",
+  "desc": "Given point-updated xor array and a batch of (left, right, offset) queries, return the leftmost position in the range whose prefix-xor prefix equals the query offset."
+ },
+ {
+  "name": "rolling_zero_balanced_window_recolor_count",
+  "desc": "Given a circular array and allowed recolor operations under xor-evenness, return minimum operations to make all length-k windows even and all length-(k+1) disjoint windows separated by odd counts."
+ },
+ {
+  "name": "range_chmin_segment_tree_order_statistic_batch",
+  "desc": "Answer many range chmin queries interleaved with kth-order statistic queries using a lazy segment tree with monotonic values."
+ },
+ {
+  "name": "xor_state_layered_graph_farthest_escape_time",
+  "desc": "On a DAG layered by time with budgeted XOR-state transitions, compute the minimum escape time under a bit budget."
+ },
+ {
+  "name": "lex_kth_valid_string_under_carry_limit_budget",
+  "desc": "Construct the kth lexicographic string satisfying local carry limits, forbidden blocks, and a digit weight budget."
+ },
+ {
+  "name": "shortest_path_with_forbidden_parity_and_turn_budget",
+  "desc": "Find the shortest directed route from source to destination using binary edge-state cost, parity bans, and a limited number of left turns."
+ },
+ {
+  "name": "set_cover_by_rank_ordered_intersecting_bitsets",
+  "desc": "Cover a universe with chosen bitsets in given rank priority order minimizing set-cover cost plus overlap penalties."
+ },
+ {
+  "name": "circular_binary_cover_under_rotation_window",
+  "desc": "choose the minimum number of contiguous arcs so that every cyclic length-w window of a binary string contains an odd number of chosen positions."
+ },
+ {
+  "name": "integer_pile_swap_inverse_cost_count",
+  "desc": "given an array of distinct integers, compute the minimum number of adjacent swaps needed to make it weakly increasing while forbidding any inversion whose cost exceeds a user-supplied threshold."
+ },
+ {
+  "name": "laminar_boolean_automaton_path_cost",
+  "desc": "given a layered acyclic graph of boolean tests, compute the least-cost path from the root to any accepting layer where each vertex passes exactly if its input bit matches a supplied mask."
+ },
+ {
+  "name": "median_broadcast_intervals_cover",
+  "desc": "given weighted time slots on a circular day, find the minimum number of broadcast intervals that hit every requested user-slot interval."
+ },
+ {
+  "name": "forbidden_edge_bipartite_min_weight_assign",
+  "desc": "match items to workers on a complete bipartite graph, reject any edge in a forbidden matrix, and return the minimum total feasible matching cost."
+ },
+ {
+  "name": "rolling_hash_lcp_window_minority_count",
+  "desc": "given strings and queries asking how many suffixes share a prefix of length k with the current text, process them online using suffix information."
+ },
+ {
+  "name": "game_of_zones_boundary_merge_cost",
+  "desc": "color cells of a polyomino so adjacent different zones are never merged, and merging cost equals the number of shared edges times a local price."
+ },
+ {
+  "name": "min_max_depth_edge_labeled_tree_elect",
+  "desc": "assign edge lengths on a tree so the height of every root-to-leaf path is minimized under length-dependent child ordering constraints."
+ },
+ {
+  "name": "nonincreasing_queries_with_gap_bonus",
+  "desc": "process upward queries on a sorted array using a segment tree and report the number of elements adjacent to every inserted value gap."
+ },
+ {
+  "name": "batch_kth_neighbor_under_region_order",
+  "desc": "answer offline queries asking for the kth ordered neighbor of x within a constrained region under lexicographic region priority."
+ },
+ {
+  "name": "pigeonhole_band_discrepancy_selection",
+  "desc": "choose numbers from several disjoint bins so the absolute difference between selected sums remains below a threshold and a score is maximized."
+ },
+ {
+  "name": "stable_capacitated_matching_rank_cost",
+  "desc": "assign job applicants to jobs under capacity limits, forbidden ranks, and lexicographic preference, minimizing the weighted rank penalty."
+ },
+ {
+  "name": "line_graphs_conflict_coloring_with_kth_bucket",
+  "desc": "color vertices of a line graph so adjacent edges clash or require different tile labels, minimizing repeats in k frequency buckets."
+ },
+ {
+  "name": "convex_layers_separation_count_for_halfplanes",
+  "desc": "given many halfplanes, count points that separate at least k described convex layers while keeping total samples below a budget."
+ },
+ {
+  "name": "low_rank_xor_nearest_batch_lookup",
+  "desc": "answer batch queries asking for the closest codeword in XOR distance to each input using an offline basis and trie traversal."
+ },
+ {
+  "name": "minimum_reindex_cost_under_modulo_jump_constraints",
+  "desc": "given a sequence where each index may jump to a residue class reachable by modular addition, find the minimum total reindex cost to make every value nondecreasing."
+ },
+ {
+  "name": "bounded_k_spanning_tree_bottleneck_count",
+  "desc": "count spanning trees in a weighted directed graph whose maximum edge bottleneck is at most k, or report the minimum such k when k is absent."
+ },
+ {
+  "name": "interval_stabbing_minimax_with_cycle_capacity",
+  "desc": "choose minimum-weight stabbing points for intervals such that every circular constraint cycle remains feasible under capacity limits."
+ },
+ {
+  "name": "xor_union_weighted_forest_payoff",
+  "desc": "partition items into cycles or forests maximizing xor-gain when merging groups pays xor of their weights plus fixed pairwise weights."
+ },
+ {
+  "name": "regular_automaton_minimum_string_with_budget",
+  "desc": "among strings accepted by a given DFA and within Levenshtein budget of a target pattern, find the lexicographically minimal accepted string."
+ },
+ {
+  "name": "two_queue_sliding_quantiles_challenge",
+  "desc": "maintain all window quantiles under sliding insertions and deletions with limited slack and output the number of windows whose median crosses a threshold."
+ },
+ {
+  "name": "tree_reroot_min_xor_path_delay",
+  "desc": "for every root assignment on an unrooted tree, compute the minimum xor depth from the root to any heavy marked vertex and report the minimizing root cost."
+ },
+ {
+  "name": "bitset_dynamic_rank_under_suffix_clears",
+  "desc": "maintain a bitset over universe positions under suffix-clear operations and answer rank queries about the remaining pattern order."
+ },
+ {
+  "name": "minimum_crossings_path_cover_in_grid_cells",
+  "desc": "find a minimum-weight monotone path cover of marked binary grid cells that crosses no adjacent marked cell pair more than allowed."
+ },
+ {
+  "name": "suffix_array_query_with_value_budget",
+  "desc": "answer range-minimum queries on suffix values under LCP-like constraints with an internal integer budget that limits accepted edits."
+ },
+ {
+  "name": "weighted_color_assignment_no_cycles",
+  "desc": "assign colors to directed weighted structures so that bounded-cost assignments create no directed monochromatic cycle beyond a threshold."
+ },
+ {
+  "name": "gcd_window_minimum_window_partition_cost",
+  "desc": "partition a circular gcd-smooth window into consecutive blocks minimizing block count plus weighted sum of their gcd values."
+ },
+ {
+  "name": "nonconsecutive_subset_max_gain_gcd_sum",
+  "desc": "choose a maximum-gain subset of a circular sequence so no position is chosen together with its gcd-neighbor and gain must not exceed a budget."
+ },
+ {
+  "name": "offline_swap_prefix_sum_rank_query",
+  "desc": "under many pair swaps of elements and prefix-sum rank questions, restore ranks using a sqrt-decomposition or similar structure."
+ },
+ {
+  "name": "min_edit_distance_avoiding_banned_bigrams",
+  "desc": "return the minimum insertion, deletion, or substitution cost to transform s into t when no banned bigram may be introduced or retained by the edit script."
+ },
+ {
+  "name": "streaming_kth_query_after_inserts",
+  "desc": "given an online integer stream and interleaved k-th smallest queries, maintain the running multiset and return the answers without storing and re-sorting from scratch."
+ },
+ {
+  "name": "minimum_partition_weight_by_gcd_class",
+  "desc": "partition a large integer list into contiguous groups minimizing total group gcd weight plus penalties when a group contains values from more than c residue classes."
+ },
+ {
+  "name": "max_xor_subsequence_with_prefix_weight_budget",
+  "desc": "find a subsequence of array a maximizing its XOR when every chosen prefix sum is constrained by an additional nonlinear budget."
+ },
+ {
+  "name": "suffix_automaton_kth_pattern_lexicographic",
+  "desc": "count returned indices according to the kth lexicographic suffix-automaton path value generated by a pattern trie query."
+ },
+ {
+  "name": "min_plus_automaton_power_count_paths",
+  "desc": "compute the value after large iteration counts of a min-plus weighted finite automaton on successor-label constraints under a hard budget."
+ },
+ {
+  "name": "cyclic_convex_knapsack_min_assignment",
+  "desc": "choose one unused integer location per person on a circle to minimize all pair cost under a cyclically convex cost function with forbidden adjacent choices."
+ },
+ {
+  "name": "persistent_fenwick_rank_batch_queries",
+  "desc": "answer offline queries giving, for prefix-restricted element arrays, the number of array entries whose rank under a query key falls inside k intervals."
+ },
+ {
+  "name": "dnf_weight_budget_satisfy_count",
+  "desc": "count assignments satisfying a small DNF formula whose OR clauses carry parity-like constraints, evaluated coefficientwise under an XOR-weighted Hamming budget."
+ },
+ {
+  "name": "biconvex_convex_hull_interval_cover",
+  "desc": "partition a line into intervals such that convex penalties around interval midpoints are minimized while enforcing that each color class is a convex subset."
+ },
+ {
+  "name": "ternary_minimax_monotone_assignment",
+  "desc": "assign tasks to machines minimizing makespan when speed depends on a convex threshold function and tasks have ordered list-scheduling precedence constraints."
+ },
+ {
+  "name": "biconnected_block_weight_path_cover",
+  "desc": "on a tree-like directed graph with feedback forbidden on a set of colors, return the minimum weight set of tree edges to remove so remaining strongly connected components have path covers under forbidden color pairs."
+ },
+ {
+  "name": "lca_binary_lifting_xor_kth_batch",
+  "desc": "answer batches over tree vertices asking for the kth smallest xor value of edge weights along root-to-vertex paths after batch-local updates."
+ },
+ {
+  "name": "rooted_dag_min_cut_lex_tuple",
+  "desc": "for a DAG with node splitting forbidden by weights, return the lexicographically smallest color-labeled cut among all minimum-weight cuts separating two terminals."
+ },
+ {
+  "name": "persistent_trie_range_clear_lazy_batch",
+  "desc": "maintain a dynamic persistent trie where adjacent nodes share prefix nodes and queries update one suffix to absence while asking whether a query key survives."
+ },
+ {
+  "name": "noncrossing_partition_generating_product_mod_prime",
+  "desc": "count all noncrossing perfect partitions respecting block costs and cyclic boundary parity modulo a given prime under repeated self-similarity queries."
+ },
+ {
+  "name": "weighted_interval_stabbing_bouquet_min_cover",
+  "desc": "choose interval test points of minimum weight so that every candidate interval contains at least two tests with bounded parity, and return optimal lexicographic coverage."
+ },
+ {
+  "name": "widest_symmetric_path_multi_label",
+  "desc": "given a complete graph with pairs of labels per edge and a resource sum, return the smallest threshold that allows a path visiting all requested label pairs."
+ },
+ {
+  "name": "kth_empty_boundary_tree_reroot",
+  "desc": "for trees with prefix maxima and adjacent minima, answer kth queries asking for the first distance where a rerooted boundary first becomes a super-majorizing tree node."
+ },
+ {
+  "name": "fenwick_xor_lcp_threshold_bisect",
+  "desc": "given many query prefixes and repeated xor-prefix coloring, decide without constructing all prefixes whether k cut boundaries remain after deleting cut vertices by a data-dependent threshold test."
+ },
+ {
+  "name": "bottleneck_reach_threshold_in_monotone_grid",
+  "desc": "Find the smallest possible bottleneck cell weight on a path from the bottom-left to top-right of a monotone obstacle grid."
+ },
+ {
+  "name": "cyclic_shift_pairing_min_crossing_cost",
+  "desc": "Choose a cyclic rotation of one row relative to another to minimize total crossing weight under fixed cyclic order."
+ },
+ {
+  "name": "range_chmin_delta_query_fenwick",
+  "desc": "Maintain an array supporting range minimum updates and point-value/sum queries under many delta changes."
+ },
+ {
+  "name": "online_kth_order_statistics_removal",
+  "desc": "Support insert/delete in an online list and answer kth-order statistics quickly for large streams."
+ },
+ {
+  "name": "suffix_link_count_minmax_suffix_hashes",
+  "desc": "Count how many suffixes have distinct minimum-cost hashes after canonical link updates on a suffix tree."
+ },
+ {
+  "name": "minimum_cut_under_fractional_knapsack_constraint",
+  "desc": "Find the minimum weighted cut given a side constraint on the total weight of chosen source-side vertices."
+ },
+ {
+  "name": "lowbit_tree_prefix_dominance_offline",
+  "desc": "Answer offline dominance queries over sparse 2D points using lowbit-augmented prefix counts and divide-and-conquer activation."
+ },
+ {
+  "name": "rolling_quantile_window_bounded_update",
+  "desc": "Maintain a sliding window under bounded updates and answer current kth smallest or quantile-like statistics after every step."
+ },
+ {
+  "name": "lexicographic_kth_odometer_under_digit_budget",
+  "desc": "According to digit weights and bounds, return the lexicographically kth valid number under a digit budget."
+ },
+ {
+  "name": "noncrossing_matching_max_weight_cycle_braid",
+  "desc": "Given points on a cycle, choose a noncrossing perfect matching maximizing weight with local braid crossing penalties."
+ },
+ {
+  "name": "tolerance_bipartite_perfect_matching_min_weight",
+  "desc": "Find a perfect matching in a tolerance bipartite graph with per-edge tolerance windows minimizing total weight."
+ },
+ {
+  "name": "segment_tree_2_dominance_count_after_swaps",
+  "desc": "Count dominance pairs in n points after point swaps under offline range-swap queries."
+ },
+ {
+  "name": "time_expanded_cfg_min_cost_path_limited_switches",
+  "desc": "In a time-expanded configuration graph with expensive discrete mode switches, find minimum-cost path for weekly mode transitions."
+ },
+ {
+  "name": "prefix_suffix_balancing_array_min_cost_relabel",
+  "desc": "Given equally balanced prefix and suffix multisets, relabel minimum elements to make every prefix frequency-balanced."
+ },
+ {
+  "name": "polynomial_hash_equal_window_breaks_count",
+  "desc": "Count distinct equal-window break positions between two de Bruijn-like strings using polynomial"
+ },
+ {
+  "name": "segment_tree_beats_range_chmin_prefix_count",
+  "desc": "Given an integer array, range-chmin operations, point updates, and prefix-sum queries, compute all query outputs with logarithmic work per operation for large n and q."
+ },
+ {
+  "name": "small_to_large_xor_frequency_tree_count",
+  "desc": "Given a rooted tree, node-color additions, and asks for parity or XOR-rank of each color appearing in every root-to-node subtree, answer all targets in near-linear time using split-and-merge frequency maps without rebuilding per node."
+ },
+ {
+  "name": "monotone_deque_convex_dp_boolean_count",
+  "desc": "Given layered boolean DP weights and query indices, compute minimum or maximum path cost under monotone Monge constraints using convex-hull or deque-based range DP rather than recomputing all transitions at every state."
+ },
+ {
+  "name": "rollback_union_find_range_order_reachability",
+  "desc": "Given a dynamic tree or graph and online union-find-like events with time ranges, determine reachability or label equality at query endpoints using rollback union-find plus DSU snapshots."
+ },
+ {
+  "name": "order_statistic_fenwick_prefix_chmin_batch",
+  "desc": "Given prefix-restricted kth-order statistics queries interleaved with range chmin range updates and point assignments, output the kth value in each prefix for accepted queries without scanning elements."
+ },
+ {
+  "name": "suffix_automaton_bounded_delete_count",
+  "desc": "Given a single string, a family of bounded-edit windows, and DP transition costs, count or classify matching dash patterns or minimizer deletions needed to make every window match a fixed regular pattern."
+ },
+ {
+  "name": "circular_interval_minimum_depth_cover_weight",
+  "desc": "Given circular colored intervals on a ring, choose minimum cardinality cover or depth-constrained assignment that tiles every arc at least the prescribed multiplicity while respecting forbidden pairs."
+ },
+ {
+  "name": "d_offline_range_sum_prefix_rank_query",
+  "desc": "Given 2D dominance points and offline range-count queries mixed with inserts by time order, answer each query in near-linear total time using coordinate compression, Fenwick trees, and divide-and-conquer merging with ranks."
+ },
+ {
+  "name": "minimum_bottleneck_labeling_span_tree_count",
+  "desc": "Given a weighted graph and a candidate cut value for edge labels, test whether a bottleneck-compatible minimum span labeling exists and return the minimum feasible label value with constructions, not just yes or no."
+ },
+ {
+  "name": "bitset_sparse_queries_xor_frequency_rank",
+  "desc": "Given a sparse sequence of positions, queries for next greater xor-neighbor rank, range popcount, and cumulative frequency in bounded windows, answer batch ranks using bitset jump pointers and rank dictionaries."
+ },
+ {
+  "name": "greedy_forbidden_pair_interval_partition",
+  "desc": "Given weighted intervals, weights, and forbidden co-assignment pairs, compute minimum number of machines in a circular interval partition or certificate a minimum linear partition exists when forbidden pairs cross at most one point."
+ },
+ {
+  "name": "minimum_weight_bracket_rank_deterministic",
+  "desc": "Given a bracket string over three bracket types and range queries for minimum deletions to make every queried substring balanced, answer with sparse segment or segment-tree RMQ decomposition and persistent prefix structures."
+ },
+ {
+  "name": "online_quantile_batch_insert_removal",
+  "desc": "Given a stream of inserts and deletes, maintain kth-smallest estimates or exact quantiles for window queries with deterministic online bounds and output batched kth rank results."
+ },
+ {
+  "name": "digit_dp_column_sum_frequency_less_than",
+  "desc": "Given bounded upper limit digits, digit capacities, and equality or less-than restrictions across columns, count strings avoiding banned digit columns and restricted carry patterns efficiently."
+ },
+ {
+  "name": "grid_dag_reroot_mimimum_xor_path_query",
+  "desc": "Given a rooted Directed Acyclic Graph DAG with XOR weights, edge colors, and root moves, answer reroot-style queries for minimum XOR distance or cut to child subtrees for many single-edge recolorings."
+ },
+ {
+  "name": "min_time_path_with_forbidden_parity_and_speed_cap",
+  "desc": "Given a directed weighted grid where some cells are parity-forbidden and edges have maximum traversal speed, return the minimum time to reach the target from the source,"
+ },
+ {
+  "name": "subset_xor_target_prefix_count",
+  "desc": "count subsets of the first n integer labels whose xor equals a given target value under parity-of-prefix constraints."
+ },
+ {
+  "name": "grid_color_change_mincut",
+  "desc": "find the minimum number of adjacent edge-color changes on a minimum s-t cut in a labeled planar grid graph."
+ },
+ {
+  "name": "automaton_edit_script_count",
+  "desc": "count minimum-cost edit scripts from a fixed source string into the language recognized by a deterministic finite automaton."
+ },
+ {
+  "name": "monotone_dominance_chain_count",
+  "desc": "count maximal increasing chains of 2D points that dominate each other by both coordinates with tie-breaking by coordinate order."
+ },
+ {
+  "name": "window_majority_lex_tiebreak_count",
+  "desc": "count length-w windows of an integer array whose majority element count meets a threshold and is selected as the lexicographically smallest valid majority."
+ },
+ {
+  "name": "interval_weight_conflict_coloring_min_excess",
+  "desc": "assign conflict weights to overlapping interval items minimizing the smallest number of items that must be rejected."
+ },
+ {
+  "name": "linear_arrangement_dag_feedback_min_swaps",
+  "desc": "minimum swaps to linearize a DAG conflict relation so every pairwise constraint is preserved."
+ },
+ {
+  "name": "two_row_conflict_frequency_limit",
+  "desc": "count sequences avoiding conflict frequencies on the same position across the two rows of a grid schedule."
+ },
+ {
+  "name": "convex_hull_wave_dominance_cells",
+  "desc": "count grid cells dominated by the upper convex hull of points under x-coordinate sweep and y-order priorities."
+ },
+ {
+  "name": "bounded_deficit_prefix_smoothing",
+  "desc": "minimize the maximum absolute prefix imbalance penalty after allowing each prefix to choose a deficit within limits."
+ },
+ {
+  "name": "bitset_rotation_necklace_xor_count",
+  "desc": "count binary necklaces of fixed length whose rotation images all contain a specified xor-prefix marker under a cardinality bound."
+ },
+ {
+  "name": "modular_power_digit_residue_count",
+  "desc": "count exponent pairs producing residues in multiple moduli along digit-prefixed target sets."
+ },
+ {
+  "name": "anisotropic_rotation_cover_min_weight",
+  "desc": "cover points by translated rotated rectangles minimizing sum of widths times heights under overlap budget."
+ },
+ {
+  "name": "shortest_path_with_forbidden_cost_pattern",
+  "desc": "find minimum-cost path in a weighted grid that cannot contain a forbidden repeat of two cost labels on adjacent edges."
+ },
+ {
+  "name": "leaf_interval_stabbing_conflict_coloring",
+  "desc": "color leaves of an interval overlap tree minimizing colors subject to stabbing conflicts at slider positions."
+ },
+ {
+  "name": "online_k_median_add_minimum",
+  "desc": "Given online points arriving over a bounded coordinate grid, maintain median cost under 1-server additions and return the minimal added capacity to satisfy k query points at checkpoint counts."
+ },
+ {
+  "name": "weighted_stabbing_offline_cover",
+  "desc": "Given weighted intervals and queries asking for the minimum weight of a hitting set over a subset, return costs after each query is processed offline in groups."
+ },
+ {
+  "name": "interval_conflict_delete_order",
+  "desc": "Given interval jobs and capacity per time slot, return the minimum number of jobs to drop so every surviving overlapping set fits capacity."
+ },
+ {
+  "name": "cyclic_shift_lex_min_cut_cost",
+  "desc": "Given a circular binary string and k shifts, find the smallest shift whose 1-prefix boundary count is lexicographically minimal."
+ },
+ {
+  "name": "convex_queue_beat_prefix_maintenance",
+  "desc": "Given a tree of intervals with pair-specific costs, support weighted updates by maintaining a min convex queue and reporting kth expensive prefix sums."
+ },
+ {
+  "name": "heavy_interval_rank_batch",
+  "desc": "Given many interval queries weighted by length, answer per query the rank of the maximum k values in polynomial time."
+ },
+ {
+  "name": "suffix_treed_lex_min_tag",
+  "desc": "Given a list of short strings plus a lex predecessor oracle, return lex-smallest tag reachable by one prefix update for each query."
+ },
+ {
+  "name": "staircase_cover_by_convex_arcs",
+  "desc": "Given a staircase polygon and weighted 1-cell steps, select minimum weighted arcs covering every exposed stair tread exactly or at most once."
+ },
+ {
+  "name": "order_first_index_gap_query",
+  "desc": "Given a permutation and ranges, answer for each range the paired order statistics gap between first and second occurrences of the same color in O(log n) each."
+ },
+ {
+  "name": "kth_order_min_xor_cover_chained",
+  "desc": "Given sorted set chains and xors, return minimum cardinality chain cover covering each requested xorn target."
+ },
+ {
+  "name": "modulo_fence_shortest_gap",
+  "desc": "Given circular capacities c_i and supply p sum, find minimum hour gap between supply production and demand arrival satisfying forbidden skipped cells."
+ },
+ {
+  "name": "bipartite_assignment_low_latency",
+  "desc": "Given bipartite latency matrix and leftover service budgets, return minimum bottleneck-critical assignment cost using threshold DP."
+ },
+ {
+  "name": "persistent_fenwick_rank_replace",
+  "desc": "Given mutable points with range floors and ceils, answer after updates for each point its rank under a sliding order statistic among active items."
+ },
+ {
+  "name": "noncrossing_cycle_color_score",
+  "desc": "Given noncrossing partition constraints and node colors, return minimum recolor cost making adjacent conflicting colors unique."
+ },
+ {
+  "name": "geometric_skyline_count_for_queries",
+  "desc": "Given point clouds and query points, compute number of skyline counts transitioning under radius queries after range additions using event sweep."
+ },
+ {
+  "name": "lagging_sliding_median_under_removals",
+  "desc": "Given a sliding window over items with insert/remove queries, maintain and output the exact weighted median or optimal alternate representative fast enough for many queries."
+ },
+ {
+  "name": "interval_deadline_bouquet_max_weight_select",
+  "desc": "Given weighted intervals with deadlines and anchor points, choose a feasible bouquet with maximum weight rather than minimizing number of intervals."
+ },
+ {
+  "name": "lattice_gcd_triple_count_le_limit",
+  "desc": "Count ordered triples under a digit-dependent gcd condition and a bound, using carry structure instead of iterating triples."
+ },
+ {
+  "name": "adversarial_turn_penalty_grid_linearization",
+  "desc": "Count linearizations of a partially ordered grid that minimize the maximum adjacent-turn penalty or satisfy a bounded number of large-turn prohibitions."
+ },
+ {
+  "name": "quantile_after_rolling_window_deletions",
+  "desc": "Maintain approximate-exact quantile-like statistics under deletions from a sliding stream with tight per-query budget and prove which two-heap invariant survives."
+ },
+ {
+  "name": "min_weight_clique_cover_on_difference_graph",
+  "desc": "Cover the vertices of a graph whose adjacency is defined by forbidden differences with minimum total weight cliques or pairwise compatibility constraints."
+ },
+ {
+  "name": "online_isoperimetric_area_under_constraint",
+  "desc": "Given blocked cells and a particle moving under constraints, compute the minimum reachable area or maximal achievable enclosed region by a path."
+ },
+ {
+  "name": "merge_sorted_runs_with_compatibility_matrix",
+  "desc": "Merge sorted blocks using a compatibility graph between blocks and minimize incompatibility/cost, generalizing interval scheduling."
+ },
+ {
+  "name": "metric_digit_constraint_window_count",
+  "desc": "Count substrings/integers with bounded numeric metrics and digit-set constraints by automaton and DP/matrix exponentiation."
+ },
+ {
+  "name": "minimum_fair_chunk_count_for_ordered_groups",
+  "desc": "Partition an ordered sequence into ordered-group chunks to minimize imbalance between group sums under swap restrictions."
+ },
+ {
+  "name": "hard_instance_chmin_queue_scheduling_min_cost_delay",
+  "desc": "Schedule constrained jobs to minimize a cost function that is convex in completion time using queue-based chmin rather than O(n log n) comparisons per state."
+ },
+ {
+  "name": "subtree_overload_cut_cost_rooted_tree",
+  "desc": "On a rooted tree with node loads and allowed cutting edges, choose minimum cost to reduce every overloaded subtree to its allowed bound."
+ },
+ {
+  "name": "exact_median_window_with_weighted_items",
+  "desc": "Maintain a weighted median exactly over dynamic windows with frequency updates and deletes, including ties and zero-weight cases."
+ },
+ {
+  "name": "threshold_dependent_weighted_matching_cost",
+  "desc": "Find maximum-weight matching between consecutive threshold groups where edge weight changes based on final knapsack capacity."
+ },
+ {
+  "name": "convex_hull_query_min_plus_convolution",
+  "desc": "Given n convex-line candidate functions and m numeric queries, answer the minimum value of q*a_i+b_i for each query using Li Chao segment tree or convex hull optimization."
+ },
+ {
+  "name": "rollback_union_find_order_statistics",
+  "desc": "Given a tree, queries of the form get-components-with-color-xor-rank and insert/delete edge operations online offline, answer all queries using a rollback DSU with augmentation."
+ },
+ {
+  "name": "segment_tree_beats_range_chmin_range_min_count",
+  "desc": "Given an array and many range chmin assignments and range minimum queries, compute final answers using lazy propagation with value-cnt structures."
+ },
+ {
+  "name": "rerooting_dp_circular_interval_diameter",
+  "desc": "Given a weighted tree and interval costs on edges, compute for every candidate root the minimum and maximum child intervals under a specified comparison rule using rerooting DP."
+ },
+ {
+  "name": "monge_concavity_monotone_dp_score",
+  "desc": "Given length-bounded interval DP recurrences satisfying Monge/quadrangle inequality, compute optimal partition score in near-linear time with SMAWK or divide-and-conquer optimization."
+ },
+ {
+  "name": "offline_parallel_binary_search_window_xor",
+  "desc": "Given an array, k queries each asking whether any window of width w has xor below t, answer all window thresholds together with parallel binary search and sliding xor sums."
+ },
+ {
+  "name": "suffix_automaton_kth_residue_lex_offset",
+  "desc": "Given a pattern, multiple binary strings, and a residue bound r, count length-k lexicographically kth substrings whose length residue mod r condition holds using automaton links and sorted output order."
+ },
+ {
+  "name": "min_cost_flow_capacity_window_scheduling",
+  "desc": "Given intervals on a line with capacities, profits, and forbidden overlap graph edges, select max-profit flow of flow value F respecting interval capacities and forbidden-edge caps."
+ },
+ {
+  "name": "rolling_hash_suffix_border_window_minmax",
+  "desc": "Given a string and window bounds, for many left points find the rightmost position whose substring has minimum rolling hash frequency in a dynamic histogram window."
+ },
+ {
+  "name": "treap_augmentation_rank_select_after_splices",
+  "desc": "fix name? no, valid lower snake."
+ },
+ {
+  "name": "conflict_distance_interval_selection_max_weight",
+  "desc": "Given weighted intervals and a set of forbidden pairwise lags, return the maximum total weight of an interval subset with no pair separated by a forbidden lag."
+ },
+ {
+  "name": "sequencing_with_setup_tradeoff_min_makespan",
+  "desc": "Given jobs with durations, dependencies, and setup costs depending on adjacent jobs, return the minimum achievable makespan for the optimal induced sequencing."
+ },
+ {
+  "name": "circular_arc_minimum_weight_cover_on_ring",
+  "desc": "Min-weight subset of circular arcs that covers every integer point on a length-n circle."
+ },
+ {
+  "name": "batch_median_rank_on_subtree_aux_queries",
+  "desc": "Answer offline kth-order statistic queries over rooted tree path labels with dynamic label updates."
+ },
+ {
+  "name": "lex_kth_string_from_automaton_under_length_budget",
+  "desc": "Return the lexicographically kth length-limited string accepted by a small deterministic automaton."
+ },
+ {
+  "name": "weighted_xor_suffix_automaton_update_count",
+  "desc": "Count online suffix-automaton states where inserting a string creates new trie edges and xor-basis ranks before deletions occur."
+ },
+ {
+  "name": "sparse_xor_basis_offline_rank_batch",
+  "desc": "Handle interleaved rank queries, label flips, and insertion-only xor basis conflicts offline with near-linear total time."
+ },
+ {
+  "name": "interval_stabbing_min_cover_with_xor_labels",
+  "desc": "Choose min intervals to pierce every forbidden point while keeping xor-labeled forbidden sets conflict-free."
+ },
+ {
+  "name": "alternating_depth_first_match_weight_track",
+  "desc": "Min-weight set of perfect-ish matchings under alternating tree constraints and xor parity budgets."
+ },
+ {
+  "name": "geometric_skyline_count_under_threshold_shift",
+  "desc": "Count contested peaks in weighted skyline queries after batch range updates to segment heights."
+ },
+ {
+  "name": "lagging_window_quantile_removal_budget",
+  "desc": "Maintain rolling quantiles under window slides with batch removals and min update cost."
+ },
+ {
+  "name": "dynamic_xor_linear_basis_rank_after_deletes",
+  "desc": "maintain a maximal XOR basis under dynamic insertion and deletion and answer, for each query, the span rank and whether a given bitvector lies in the span."
+ },
+ {
+  "name": "range_chmax_plus_prefix_sum_suffix_max_query",
+  "desc": "process assign-max range updates followed by range maxima queries on an array, requiring sublinear updates at scale."
+ },
+ {
+  "name": "grid_count_paths_with_nonincreasing_run_states",
+  "desc": "count monotone grid paths whose consecutive-run parity state stays in an allowed subset and whose coordinate sum parity follows a given digit condition."
+ },
+ {
+  "name": "offline_kth_max_xor_prefix_difference_groups",
+  "desc": "given sorted-mask prefixes and offline query ranges, find the requested order statistics of XOR differences without enumerating pairs."
+ },
+ {
+  "name": "weighted_matching_rounds_with_arrival_weights",
+  "desc": "max weight assignment that must preserve arrival times and use a cascade coupling MST-like interval overlap structure."
+ },
+ {
+  "name": "suffix_automaton_kth_lex_tag_with_depth_limit",
+  "desc": "on a suffix automaton value array return the kth lexicographic tag among tags with depth at most L."
+ },
+ {
+  "name": "tree_reroot_costly_xor_path_count_under_depth_order",
+  "desc": "count ordered root-to-node paths whose subtree XOR contribution equals a target and whose root-side depth parity matches a bit pattern."
+ },
+ {
+  "name": "convex_minimax_query_in_scalar_lamprey_matrix",
+  "desc": "given a small matrix of midpoint values compute answers for many range minima and sums of convex piecewise-linear costs."
+ },
+ {
+  "name": "edge_coloring_min_cost_to_meet_list_capacity",
+  "desc": "assign colors to edges in a graph/multigraph such that each color class satisfies list capacities and minimize weighted congestion."
+ },
+ {
+  "name": "dynamic_xor_nearest_neighbor_batch",
+  "desc": "process interleaved insertions/removals of integer keys and queries for the kth nearest XOR distance from a query value."
+ },
+ {
+  "name": "online_xor_basis_rank_query",
+  "desc": "insert integers into an XOR basis online and answer each step with the basis rank and whether a fixed target lies in its span."
+ },
+ {
+  "name": "min_xor_diameter_fixed_size",
+  "desc": "choose k vectors from a large GF(2) index set to minimize the maximum XOR distance among selected pairs."
+ },
+ {
+  "name": "kth_frequency_range_quantile_batch",
+  "desc": "answer many range queries asking for the kth smallest rank among requested items inside a suffix interval."
+ },
+ {
+  "name": "left_boundary_xor_parent_query",
+  "desc": "given a persistent binadelaye? no."
+ },
+ {
+  "name": "minimum_xor_partition_cost_path",
+  "desc": "on a weighted directed acyclic xor DAG find a path from source to sink minimizing the xor prefix balance plus a per-edge cut cost."
+ },
+ {
+  "name": "upper_lower_bitset_rank_difference",
+  "desc": "maintain several integer bitsets and answer batched queries for rank difference of candidates under interval masking."
+ },
+ {
+  "name": "sliding_window_min_xor_balanced_substring",
+  "desc": "report the minimum number of adjacent characters to keep inside a window so the xor of their xor-depths is zero."
+ },
+ {
+  "name": "min_xor_prefix_matching_vertices",
+  "desc": "given a rooted tree and prefix xor labels on vertices, choose as many rooted-path label pairs as possible with xor zero."
+ },
+ {
+  "name": "minimum_cost_k_subsegment_xor_zero",
+  "desc": "partition the sequence into k consecutive subsegments minimizing the number of subsegments whose xor is nonzero plus costs."
+ },
+ {
+  "name": "xor_label_convex_layer_count",
+  "desc": "given points weighted by xor labels on an allowed slope graph, count pointwise-optimal lower/upper convex layers."
+ },
+ {
+  "name": "bitwise_priority_queue_disjoint_intervals",
+  "desc": "schedule disjoint weighted intervals under xor compatibility weights using priority/segment-tree machinery."
+ },
+ {
+  "name": "heavy_xor_tree_minimax_cover_query",
+  "desc": "answer batched range-cover queries asking for the minimum omitted xor-cut weight covering all heavy labeled paths."
+ },
+ {
+  "name": "cyclic_xor_shift_min_cut_balance",
+  "desc": "around a duplicated cyclic array find the cut point minimizing imbalance after xoring every cyclic xor shift."
+ },
+ {
+  "name": "alternating_subtraction_count_mod_prime",
+  "desc": "Count how many positive integers below a large limit have an alternating decimal signed sum divisible by a given prime."
+ },
+ {
+  "name": "bitset_zeta_prefix_smaller_count",
+  "desc": "For a given set of bit positions, count how many earlier numbers can be paired with them so the XOR of paired prefixes has at most k set bits."
+ },
+ {
+  "name": "convex_hull_trick_offline_dominance_count",
+  "desc": "Given many line-slope dominance queries offline, count unordered pairs whose later labels are dominated exactly once under the hull geometry."
+ },
+ {
+  "name": "tree_aware_kahn_topological_repair_min_cost",
+  "desc": "Determine the minimum number of edge insertions needed to make a directed rooted forest\u2019s pruning DAG a valid bounded-degree schedule."
+ },
+ {
+  "name": "noncrossing_matching_min_xor_path",
+  "desc": "Count noncrossing matchings on bracketed items whose parallel path XOR equals a target."
+ },
+ {
+  "name": "online_matching_adversarial_arrivals",
+  "desc": "Compute the maximum settled matching size over all adversarial arrival orders for online unit-interval acceptance with rejection costs."
+ },
+ {
+  "name": "min_max_threshold_room_capacity",
+  "desc": "Decide whether interval-room capacities can satisfy every job with threshold compatibility using a feasibility circulation formulation."
+ },
+ {
+  "name": "sliding_automaton_lcp_hard_count",
+  "desc": "Given a bit stream and a finite automaton state graph, count windows ending at each position whose automaton transition sequence has no rejected pair."
+ },
+ {
+  "name": "perfect_binary_tree_xor_certificate_count",
+  "desc": "Count labelings of leaves of a given perfect binary tree such that every internal node\u2019s XOR equals the corresponding subtree\u2019s target constraint."
+ },
+ {
+  "name": "digital_clock_timeout_xor_count",
+  "desc": "Count valid clock face assignments whose hour-minute direction codes have parity XOR equal to a query value over a strict certificate budget."
+ },
+ {
+  "name": "sorted_merge_sign_change_count",
+  "desc": "Count merges of two sorted positive arrays into one array with a prescribed number of strict sign changes relative to ranks."
+ },
+ {
+  "name": "arbor_star_feedback_weight_budget",
+  "desc": "Find whether a tree can be assigned labels so every selected root-to-leaf path has signed XOR weight within a budget, minimizing forbidden-label replacements."
+ },
+ {
+  "name": "tree_chain_cover_cost_min_latency",
+  "desc": "Partition tree vertices into minimum path chains minimizing maximum root-leaf traversal latency under inherited weights."
+ },
+ {
+  "name": "binomial_mask_paths_avoiding_conflict_tail_distinct",
+  "desc": "Count monotone paths on a restricted width-w grid avoiding multiple simultaneously shifted forbidden patterns."
+ }
+]

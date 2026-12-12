@@ -1,0 +1,440 @@
+{
+ "keep": [
+  "inv-huffman_tree_build_trace",
+  "inv-free_list_allocator_trace",
+  "inv-rational_bareiss_determinant",
+  "inv-fenwick_delta_propagation_trace",
+  "inv-process_fork_exec_trace",
+  "inv-radix_partition_sort_trace",
+  "inv-interval_scheduling_greedy",
+  "inv-stable_marriage_proposal_trace",
+  "inv-merge_sort_inversion_trace",
+  "inv-bisection_phase_descent_trace",
+  "inv-weighted_interval_median_sweep",
+  "inv-binary_carry_propagator",
+  "inv-odd_even_pairing_trace",
+  "inv-automaton_playback",
+  "inv-monotonic_queue_window_trace",
+  "inv-delta_log_replay_trace",
+  "inv-matrix_transform_trace",
+  "inv-kd_tree_nearest_pair_trace",
+  "inv-bit_mask_enumerator",
+  "inv-mark_sweep_gc_trace",
+  "inv-open_addressing_probe_trace",
+  "inv-perfect_hashing_seed_trace",
+  "inv-rooted_forest_serialization",
+  "inv-delta_stream_decoder_trace",
+  "inv-generating_function_coefficient",
+  "inv-bit_reversal_index_transposition_trace",
+  "inv-finite_automaton_minimizer",
+  "inv-fixed_point_block_filter_trace",
+  "inv-noncrossing_matching_count_trace",
+  "inv-grid_staircase_count",
+  "inv-segment_tree_lazy_assignment_trace",
+  "inv-permutation_action_orbits",
+  "inv-binary_search_boundary_trap",
+  "inv-csr_sparse_matrix_builder",
+  "inv-linear_recurrence_nth",
+  "inv-hand_carry_circuit_underflow_probe",
+  "inv-mixed_radix_string_converter",
+  "inv-picks_theorem_lattice_count_trace"
+ ],
+ "unseen": [
+  "inv-bisection_phase_descent_trace",
+  "inv-delta_log_replay_trace",
+  "inv-fixed_point_block_filter_trace",
+  "inv-hand_carry_circuit_underflow_probe",
+  "inv-linear_recurrence_nth",
+  "inv-mixed_radix_string_converter",
+  "inv-open_addressing_probe_trace",
+  "inv-process_fork_exec_trace",
+  "inv-segment_tree_lazy_assignment_trace"
+ ],
+ "table": [
+  {
+   "fam": "inv-huffman_tree_build_trace",
+   "d1": 0.1,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-free_list_allocator_trace",
+   "d1": 0.0,
+   "d3": 0.9
+  },
+  {
+   "fam": "inv-rational_bareiss_determinant",
+   "d1": 0.1,
+   "d3": 0.95
+  },
+  {
+   "fam": "inv-fenwick_delta_propagation_trace",
+   "d1": 0.2,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-process_fork_exec_trace",
+   "d1": 0.15,
+   "d3": 0.95
+  },
+  {
+   "fam": "inv-radix_partition_sort_trace",
+   "d1": 0.2,
+   "d3": 0.95
+  },
+  {
+   "fam": "inv-interval_scheduling_greedy",
+   "d1": 0.35,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-stable_marriage_proposal_trace",
+   "d1": 0.1,
+   "d3": 0.75
+  },
+  {
+   "fam": "inv-merge_sort_inversion_trace",
+   "d1": 0.2,
+   "d3": 0.85
+  },
+  {
+   "fam": "inv-bisection_phase_descent_trace",
+   "d1": 0.4,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-weighted_interval_median_sweep",
+   "d1": 0.35,
+   "d3": 0.95
+  },
+  {
+   "fam": "inv-binary_carry_propagator",
+   "d1": 0.45,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-odd_even_pairing_trace",
+   "d1": 0.45,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-automaton_playback",
+   "d1": 0.15,
+   "d3": 0.7
+  },
+  {
+   "fam": "inv-monotonic_queue_window_trace",
+   "d1": 0.05,
+   "d3": 0.6
+  },
+  {
+   "fam": "inv-cellular_automaton_boundary_update",
+   "d1": 0.0,
+   "d3": 0.45
+  },
+  {
+   "fam": "inv-delta_log_replay_trace",
+   "d1": 0.5,
+   "d3": 0.95
+  },
+  {
+   "fam": "inv-matrix_transform_trace",
+   "d1": 0.55,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-kd_tree_nearest_pair_trace",
+   "d1": 0.35,
+   "d3": 0.75
+  },
+  {
+   "fam": "inv-bit_mask_enumerator",
+   "d1": 0.5,
+   "d3": 0.9
+  },
+  {
+   "fam": "inv-mark_sweep_gc_trace",
+   "d1": 0.6,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-open_addressing_probe_trace",
+   "d1": 0.6,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-perfect_hashing_seed_trace",
+   "d1": 0.25,
+   "d3": 0.65
+  },
+  {
+   "fam": "inv-rooted_forest_serialization",
+   "d1": 0.5,
+   "d3": 0.9
+  },
+  {
+   "fam": "inv-delta_stream_decoder_trace",
+   "d1": 0.65,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-finite_field_iteration_cycle_trace",
+   "d1": 0.15,
+   "d3": 0.5
+  },
+  {
+   "fam": "inv-generating_function_coefficient",
+   "d1": 0.35,
+   "d3": 0.7
+  },
+  {
+   "fam": "inv-struct_padding_offset_trace",
+   "d1": 0.15,
+   "d3": 0.5
+  },
+  {
+   "fam": "inv-trie_fail_state_trace",
+   "d1": 0.0,
+   "d3": 0.35
+  },
+  {
+   "fam": "inv-generalized_josephus_count",
+   "d1": 0.0,
+   "d3": 0.3157894736842105
+  },
+  {
+   "fam": "inv-bit_reversal_index_transposition_trace",
+   "d1": 0.6842105263157895,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-finite_automaton_minimizer",
+   "d1": 0.5,
+   "d3": 0.8
+  },
+  {
+   "fam": "inv-fixed_point_block_filter_trace",
+   "d1": 0.7,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-noncrossing_matching_count_trace",
+   "d1": 0.7,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-grid_staircase_count",
+   "d1": 0.65,
+   "d3": 0.95
+  },
+  {
+   "fam": "inv-segment_tree_lazy_assignment_trace",
+   "d1": 0.75,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-permutation_action_orbits",
+   "d1": 0.75,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-binary_search_boundary_trap",
+   "d1": 0.8,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-csr_sparse_matrix_builder",
+   "d1": 0.85,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-linear_recurrence_nth",
+   "d1": 0.85,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-hand_carry_circuit_underflow_probe",
+   "d1": 0.85,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-mixed_radix_string_converter",
+   "d1": 0.85,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-picks_theorem_lattice_count_trace",
+   "d1": 0.85,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-exact_knapsack_cover_trace",
+   "d1": 0.3,
+   "d3": 0.4
+  },
+  {
+   "fam": "inv-binomial_coefficient_window_sum",
+   "d1": 0.6,
+   "d3": 0.7
+  },
+  {
+   "fam": "inv-cache_replacement_miss_count",
+   "d1": 0.9,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-permutation_cycle_parity",
+   "d1": 0.9,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-compact_range_set_decoder_trace",
+   "d1": 0.8,
+   "d3": 0.9
+  },
+  {
+   "fam": "inv-dual_lattice_point_enumerator",
+   "d1": 0.9,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-half_open_lattice_rect_count_trace",
+   "d1": 0.85,
+   "d3": 0.95
+  },
+  {
+   "fam": "inv-page_table_translation_trace",
+   "d1": 0.9,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-stack_based_postfix_path_evaluation_trace",
+   "d1": 0.9,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-sorted_array_intersection_count",
+   "d1": 0.95,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-interval_dependency_delta_trace",
+   "d1": 0.95,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-topological_order_counter",
+   "d1": 0.0,
+   "d3": 0.05
+  },
+  {
+   "fam": "inv-legendre_log_floor_trace",
+   "d1": 0.0,
+   "d3": 0.05
+  },
+  {
+   "fam": "inv-recurrence_period_over_modulus",
+   "d1": 0.0,
+   "d3": 0.05
+  },
+  {
+   "fam": "inv-comparator_network_check",
+   "d1": 0.05,
+   "d3": 0.05
+  },
+  {
+   "fam": "inv-modular_residue_solver",
+   "d1": 0.95,
+   "d3": 0.95
+  },
+  {
+   "fam": "inv-bounded_increment_matrix_trace",
+   "d1": 1.0,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-bounded_counter_range_codec_trace",
+   "d1": 0.15,
+   "d3": 0.15
+  },
+  {
+   "fam": "inv-expression_variable_renaming_preservation",
+   "d1": 1.0,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-digit_dp_count",
+   "d1": 0.0,
+   "d3": 0.0
+  },
+  {
+   "fam": "inv-gcd_lcm_gcd_lattice",
+   "d1": 0.95,
+   "d3": 0.95
+  },
+  {
+   "fam": "inv-heap_priority_greedy",
+   "d1": 0.0,
+   "d3": 0.0
+  },
+  {
+   "fam": "inv-hitting_probability_exact_solver",
+   "d1": 0.0,
+   "d3": 0.0
+  },
+  {
+   "fam": "inv-modular_polynomial_remainder_trace",
+   "d1": 0.4,
+   "d3": 0.4
+  },
+  {
+   "fam": "inv-normalized_vector_residue_check",
+   "d1": 1.0,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-random_csp_sentinel_trace",
+   "d1": 1.0,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-prefix_residue_collision_count_trace",
+   "d1": 0.85,
+   "d3": 0.85
+  },
+  {
+   "fam": "inv-shared_subexpression_circuit_trace",
+   "d1": 1.0,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-syndrome_extraction_candidate_trace",
+   "d1": 1.0,
+   "d3": 1.0
+  },
+  {
+   "fam": "inv-splay_tree_trace",
+   "d1": 0.0,
+   "d3": 0.0
+  },
+  {
+   "fam": "inv-token_bucket_admission_trace",
+   "d1": 0.0,
+   "d3": 0.0
+  },
+  {
+   "fam": "inv-suffix_automaton_substring_count",
+   "d1": 0.0,
+   "d3": 0.0
+  },
+  {
+   "fam": "inv-tournament_ranking_margin_trace",
+   "d1": 0.05,
+   "d3": 0.0
+  },
+  {
+   "fam": "inv-cache_coherence_state_trace",
+   "d1": 0.55,
+   "d3": 0.5
+  }
+ ]
+}

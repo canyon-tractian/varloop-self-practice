@@ -1,0 +1,742 @@
+[
+ {
+  "name": "modular_residue_solver",
+  "desc": "solve randomly generated small congruence systems with negative residues and compute CRT-consistent residues exactly."
+ },
+ {
+  "name": "bit_mask_enumerator",
+  "desc": "iterate randomized bitmasks to get exact popcount, XOR, AND, and OR query answers."
+ },
+ {
+  "name": "interval_covering_planner",
+  "desc": "choose minimum interval covers or transaction timestamps from randomized renewal intervals."
+ },
+ {
+  "name": "heap_priority_greedy",
+  "desc": "schedule randomized tasks by priority keys under capacity limits and compute the optimal completion set."
+ },
+ {
+  "name": "string_edit_distance",
+  "desc": "apply seeded insert, delete, and replace operations to compute minimum exact edit distance to a target."
+ },
+ {
+  "name": "automaton_playback",
+  "desc": "feed seeded random character streams through a random DFA and report per-state visit counts."
+ },
+ {
+  "name": "rational_exact_comparison",
+  "desc": "compare huge rational expressions exactly and report correct ordering without decimal rounding."
+ },
+ {
+  "name": "binary_carry_propagator",
+  "desc": "add randomized fixed-width binary arrays and report flip/carry counts and overflow under a width."
+ },
+ {
+  "name": "constraint_propagation",
+  "desc": "run singleton domain filtering on a randomized small CSP and report final domains or contradiction."
+ },
+ {
+  "name": "game_tree_memo",
+  "desc": "evaluate explicit randomized minimax game trees to compute winner and exact static scores."
+ },
+ {
+  "name": "loop_invariant_stress",
+  "desc": "execute seeded one-dimensional pointer/index loop programs and report final indices at declared checkpoints."
+ },
+ {
+  "name": "graph_bottleneck_answer",
+  "desc": "compute minimum edge/node cut parameters for randomized undirected graph instances."
+ },
+ {
+  "name": "offline_dynamic_connectivity",
+  "desc": "processes random edge-add streams with known query times using retroactive union-find to answer predecessor matching."
+ },
+ {
+  "name": "interval_scheduling_greedy",
+  "desc": "sorts random start/end intervals and computes exact earliest-finishing maximum activity sets."
+ },
+ {
+  "name": "rooted_forest_serialization",
+  "desc": "encodes random ordered rooted forests with random labels and validates exact reconstruction through traversal snapshots."
+ },
+ {
+  "name": "mixed_radix_string_converter",
+  "desc": "interprets random base-stepped digit strings and converts them to canonical encodings with carry rules."
+ },
+ {
+  "name": "gf2_linear_system_solver",
+  "desc": "solves random binary linear systems over GF(2) using exact Gaussian elimination and rank checks."
+ },
+ {
+  "name": "stack_based_expression_evaluator",
+  "desc": "parses random parenthesized arithmetic expressions with unary/binary operators and evaluates rationals exactly."
+ },
+ {
+  "name": "topological_order_counter",
+  "desc": "counts linear extensions of random DAGs using DP over state or bitmask carefully defined input."
+ },
+ {
+  "name": "permutation_cycle_parity",
+  "desc": "decomposes random permutations into cycles, cycle counts, and parity with duplicate labels avoided."
+ },
+ {
+  "name": "binary_search_boundary_trap",
+  "desc": "builds monotone boolean predicates and asks exact insertion points, failure positions, and boundary uniqueness from a random array."
+ },
+ {
+  "name": "csr_sparse_matrix_builder",
+  "desc": "accepts random COO edge lists and computes exact degree arrays, row offsets, and adjacency order under chosen sorting keys."
+ },
+ {
+  "name": "sorted_array_intersection_count",
+  "desc": "intersects two random sorted lists while preserving duplicates according to stated multiplicities exactly."
+ },
+ {
+  "name": "digit_dp_count",
+  "desc": "computes counts of valid integers/strings in bounded ranges using tight decimal digit DP."
+ },
+ {
+  "name": "matching_augmentation",
+  "desc": "finds maximum bipartite matching on small random graphs via augmenting-path search."
+ },
+ {
+  "name": "eulerization_decider",
+  "desc": "decides whether a small undirected multigraph admits an Euler trail or circuit and why not."
+ },
+ {
+  "name": "grid_staircase_count",
+  "desc": "counts obstacle-avoiding monotone grid paths by exact dynamic programming."
+ },
+ {
+  "name": "gray_code_index",
+  "desc": "converts small integers between binary labels and reflected Gray-code states exactly."
+ },
+ {
+  "name": "comparator_network_check",
+  "desc": "verifies a comparator network sorts all inputs on tiny alphabets and identifies mismatches."
+ },
+ {
+  "name": "linear_recurrence_nth",
+  "desc": "computes the nth term of an exact integer linear recurrence using fast doubling or exponentiation."
+ },
+ {
+  "name": "circular_shift_periodicity",
+  "desc": "finds minimal periods/borders of circular strings under random rotations."
+ },
+ {
+  "name": "register_accounting_sim",
+  "desc": "simulates register pressure, reuse, spilling decisions, and legality under randomized operation sequences."
+ },
+ {
+  "name": "union_find_batch_queries",
+  "desc": "runs randomized union/find/check sequences and checks answers against oracle tree state."
+ },
+ {
+  "name": "minimal_cover_by_interval_grid",
+  "desc": "tiles exact cells/regions with minimal interval/grid blocks from random constraint inputs."
+ },
+ {
+  "name": "gcd_lcm_gcd_lattice",
+  "desc": "maintains exact gcd/lcm equalities over random number tuples and discovers invariant deductions."
+ },
+ {
+  "name": "ternary_linear_system_solver",
+  "desc": "solve small over-GF(3) linear systems and report the exact solution count or representative solution."
+ },
+ {
+  "name": "generating_function_coefficient",
+  "desc": "extract a large indexed coefficient from an explicit sparse product of low-degree polynomials using bigint arithmetic."
+ },
+ {
+  "name": "open_addressing_probe_trace",
+  "desc": "apply a deterministic hash plus double-hashing or linear probing and report final slots, probes, and load factor."
+ },
+ {
+  "name": "finite_automaton_minimizer",
+  "desc": "partition-refine a small DFA until stable and report the minimized state count and color classes."
+ },
+ {
+  "name": "small_graph_independent_set_count",
+  "desc": "count independent sets in a small undirected graph exactly using memoized branch-and-skip."
+ },
+ {
+  "name": "cellular_automaton_boundary_update",
+  "desc": "apply a synchronous finite-grid cellular rule with fixed boundary semantics and print exact next state."
+ },
+ {
+  "name": "exact_orientation_predicate",
+  "desc": "decide sign of exact rational orientation predicates including near-degenerate and collinear cases."
+ },
+ {
+  "name": "radix_partition_sort_trace",
+  "desc": "run LSD radix sort over a small numeric array and report each stable bucket order."
+ },
+ {
+  "name": "binomial_coefficient_window_sum",
+  "desc": "compute an exact sum of binomial coefficients over a specified row window."
+ },
+ {
+  "name": "recursive_block_matrix_multiply",
+  "desc": "multiply small dense integer matrices recursively by block partitioning and compare exact result."
+ },
+ {
+  "name": "recurrence_period_over_modulus",
+  "desc": "find the exact period and a huge term of a small linear recurrence modulo an integer."
+ },
+ {
+  "name": "cache_replacement_miss_count",
+  "desc": "simulate a deterministic cache replacement policy and request sequence and report misses and final line validity."
+ },
+ {
+  "name": "rational_repeating_decimal_period",
+  "desc": "compute the preperiod, repeating period, and repeating cycle for a random reduced rational p/q."
+ },
+ {
+  "name": "ieee_binary32_rounding_trace",
+  "desc": "evaluate random small arithmetic expressions with binary32 rounding after every operation and report the exact rounded result."
+ },
+ {
+  "name": "ssa_constant_propagation",
+  "desc": "process a small static-single-assignment graph with phi nodes and report the exact reachable constant bindings."
+ },
+ {
+  "name": "cfg_dominator_tree",
+  "desc": "build a random small control-flow graph and output immediate dominators and dominator-tree parent links."
+ },
+ {
+  "name": "convex_hull_counterclockwise",
+  "desc": "compute a random point set\u2019s convex hull in counterclockwise order under lexicographic ordering rules."
+ },
+ {
+  "name": "permutation_action_orbits",
+  "desc": "given random generators acting on points, output the components/orbit sizes and representative labels."
+ },
+ {
+  "name": "tiny_graph_chromatic_number",
+  "desc": "determine the exact chromatic number for tiny random graphs by disciplined backtracking."
+ },
+ {
+  "name": "binary_heap_sift_trace",
+  "desc": "simulate insert or decrease-key operations and output level-order comparisons, swaps, and final layout."
+ },
+ {
+  "name": "binary_string_border_array",
+  "desc": "given a random binary string, output all border lengths and the failure-link array for pattern matching."
+ },
+ {
+  "name": "rational_continued_fraction_layout",
+  "desc": "convert a random positive rational into a continued-fraction layout under a stated reduction convention."
+ },
+ {
+  "name": "balanced_expression_paren_count",
+  "desc": "count correctly nested strings of depth at most k with exact boundary constraints."
+ },
+ {
+  "name": "gcse_available_expressions",
+  "desc": "compute available expressions at program points for a structured random imperative program and output the exact available set."
+ },
+ {
+  "name": "simplex_pivot_trace",
+  "desc": "perform a hand-sized simplex tableau pivot sequence with exact rational arithmetic and record the basis and objective change at each step."
+ },
+ {
+  "name": "line_envelope_query_trace",
+  "desc": "maintain a lower envelope of weighted lines and answer integer-query points without materializing consecutive vertices."
+ },
+ {
+  "name": "pda_parse_stack_trace",
+  "desc": "simulate a deterministic pushdown parser on nested arithmetic/bracket input and return the exact stack evolution and acceptance point."
+ },
+ {
+  "name": "kraft_code_feasibility_check",
+  "desc": "given integer code lengths decide whether a binary prefix code exists and reconstruct lengths minimizing total weighted length."
+ },
+ {
+  "name": "generalized_josephus_count",
+  "desc": "compute indexed survivors and counts for arbitrary k and n using exact recurrences."
+ },
+ {
+  "name": "hitting_probability_exact_solver",
+  "desc": "solve small absorbing finite Markov chains exactly over rationals and return absorption probabilities."
+ },
+ {
+  "name": "min_enclosing_circle_incremental",
+  "desc": "incrementally update the small exact rational minimum enclosing circle for added 2D points."
+ },
+ {
+  "name": "rational_root_candidate_trace",
+  "desc": "generate rational-root candidates for small integer polynomials and test them exactly."
+ },
+ {
+  "name": "compensated_summation_trace",
+  "desc": "compare naive and compensated floating-point summation over a fixed input and report rounded discrepancy positions."
+ },
+ {
+  "name": "sparse_polynomial_convolution_trace",
+  "desc": "multiply two sparse polynomials by index-map accumulation and report exact resulting coefficient map."
+ },
+ {
+  "name": "ballot_path_count",
+  "desc": "count exact voting paths consistent with leading candidate ratios and ballot/tie rules using rational comparisons."
+ },
+ {
+  "name": "shunting_yard_conversion_trace",
+  "desc": "convert infix expressions with precedence, associativity, parentheses, and unary minus into exact postfix order."
+ },
+ {
+  "name": "fixed_point_decimal_rounding_trace",
+  "desc": "compute exact rounded decimal arithmetic with overflow traps and configured rounding modes."
+ },
+ {
+  "name": "suffix_automaton_substring_count",
+  "desc": "build a suffix automaton and answer distinct-substring/count queries for random strings."
+ },
+ {
+  "name": "trie_fail_state_trace",
+  "desc": "construct a trie failure-link graph and trace root-to-active fallback states."
+ },
+ {
+  "name": "segment_tree_lazy_assignment_trace",
+  "desc": "apply range assign and range add operations under lazy tags, then answer queries."
+ },
+ {
+  "name": "fenwick_delta_propagation_trace",
+  "desc": "process point updates and prefix queries through Fenwick lowbit indices without stale differences."
+ },
+ {
+  "name": "sweep_line_interval_depth",
+  "desc": "sweep sorted interval endpoints and report maximum concurrency and depth changes."
+ },
+ {
+  "name": "bfs_level_enumerator",
+  "desc": "enumerate unweighted graph levels from a start state and preserve neighbor discovery order."
+ },
+ {
+  "name": "merge_sort_inversion_trace",
+  "desc": "count inversions while performing stable indexed merge passes."
+ },
+ {
+  "name": "huffman_tree_build_trace",
+  "desc": "build a Huffman tree from frequencies and emit code lengths and leaf assignments."
+ },
+ {
+  "name": "kruskal_cycle_skip_trace",
+  "desc": "process edges by weight, join components, and label admitted versus cycle-skipped edges."
+ },
+ {
+  "name": "suffix_array_lcp_trace",
+  "desc": "build a suffix array and compute LCP array values after index normalization."
+ },
+ {
+  "name": "kd_tree_nearest_pair_trace",
+  "desc": "insert random points into a balanced kd-tree and report the nearest-pair distance and pair."
+ },
+ {
+  "name": "rational_bareiss_determinant",
+  "desc": "compute exact rational determinants of small matrices using fraction-free elimination rather than floating arithmetic."
+ },
+ {
+  "name": "superset_sum_dp_trace",
+  "desc": "compute exact exact subset-sum or all-supersets answers with a one-dimensional limited-state superset DP."
+ },
+ {
+  "name": "rational_reconstruction_trace",
+  "desc": "reconstruct a small rational from numerator and denominator residue classes and modulus period data using Chinese remainder exactness."
+ },
+ {
+  "name": "finite_field_iteration_cycle_trace",
+  "desc": "iterate low-degree maps over a prime field and report exact cycle length, fixed points, and preperiod."
+ },
+ {
+  "name": "restricted_partition_count_trace",
+  "desc": "count integer partitions with small size-specific allowance rules via memoized canonical recurrence."
+ },
+ {
+  "name": "derangement_inclusion_exclusion_trace",
+  "desc": "compute exact derangement or fixed-point-restricted permutation counts with inclusion-exclusion over limited subsets."
+ },
+ {
+  "name": "bdd_sat_trace",
+  "desc": "evaluate succinct boolean formulas through canonical ordered BDDs and report exact SAT values and synthesis."
+ },
+ {
+  "name": "arithmetic_coding_bit_trace",
+  "desc": "produce exact output bits for a small arithmetic coder instance and verify decoded symbols and interval invariants."
+ },
+ {
+  "name": "picks_theorem_lattice_count_trace",
+  "desc": "count lattice points in a small simple polygon exactly using Pick's theorem on rational boundary data."
+ },
+ {
+  "name": "noncrossing_matching_count_trace",
+  "desc": "count exact noncrossing perfect matchings of boundary-labeled points via dynamic programming over intervals."
+ },
+ {
+  "name": "legendre_log_floor_trace",
+  "desc": "compute floor of exact logarithm of factorial-like products using Legendre valuation, carry, and inequality edge cases."
+ },
+ {
+  "name": "prefix_residue_collision_count_trace",
+  "desc": "count exact repeated prefix-sum residues modulo a small modulus with edge cases at position zero."
+ },
+ {
+  "name": "monotonic_queue_window_trace",
+  "desc": "exact trace of a stream evaluated using a monotonic queue for sliding-window aggregates."
+ },
+ {
+  "name": "shared_subexpression_circuit_trace",
+  "desc": "bit-tracing shared-subexpression Boolean circuits while preventing repeated recomputation."
+ },
+ {
+  "name": "integer_binary_search_trace",
+  "desc": "binary-search trace on integer intervals with overflow-sensitive midpoint and boundary choices."
+ },
+ {
+  "name": "modular_polynomial_remainder_trace",
+  "desc": "reducing integer-valued polynomials modulo small values and tracking exact remainders."
+ },
+ {
+  "name": "branch_prediction_cost_trace",
+  "desc": "exact cost count for data-dependent branches in a small fixed-width program."
+ },
+ {
+  "name": "matrix_transform_trace",
+  "desc": "index-preserving rotations/reflections and permutation of tiny integer matrices."
+ },
+ {
+  "name": "mutex_fifo_queue_trace",
+  "desc": "FIFO-queue lock simulation and completion order for small critical sections."
+ },
+ {
+  "name": "small_bin_packing_exact_trace",
+  "desc": "exact minimum bin assignment for random item sizes via small exhaustive search."
+ },
+ {
+  "name": "first_order_unification_occurs_check",
+  "desc": "compute Robinson unification with occurs check and report exact substitutions or failure for random small terms."
+ },
+ {
+  "name": "lowlink_bridge_trace",
+  "desc": "compute all bridges and articulation points from a randomized DFS using numbering and low-link values."
+ },
+ {
+  "name": "beta_eta_normal_form_trace",
+  "desc": "reduce random lambda terms through exact beta/eta reduction and report normal form and step counts."
+ },
+ {
+  "name": "two_sat_implication_certificate",
+  "desc": "determine satisfiability from a CNF implication graph and output an exact satisfying assignment or unsatisfiable core."
+ },
+ {
+  "name": "linear_diophantine_residue_output",
+  "desc": "solve ax+by=c for all integer solutions and report them in canonical residue form."
+ },
+ {
+  "name": "sturm_root_certificate_trace",
+  "desc": "count roots of an integer polynomial in a given rational interval using exact Sturm sequence evaluations."
+ },
+ {
+  "name": "checksum_sequence_error_position",
+  "desc": "generate a random check sequence over finite fields and locate the first corrupted symbol exactly."
+ },
+ {
+  "name": "online_bin_cover_reconstruction",
+  "desc": "given interval cover choices, reconstruct the minimal cover and count redundant selected intervals."
+ },
+ {
+  "name": "queue_disciplined_lot_sizing",
+  "desc": "minimize setup plus holding cost for a random demand sequence with exact DP reconstruction."
+ },
+ {
+  "name": "expression_variable_renaming_preservation",
+  "desc": "substitute variables in abstract syntax trees and check that semantics and binding are preserved exactly."
+ },
+ {
+  "name": "automaton_product_state_trace",
+  "desc": "determinize by tracking product states for a random two-automaton intersection instance and report acceptability."
+ },
+ {
+  "name": "symbolic_gemm_tiling_trace",
+  "desc": "partition a symbolic blocked matrix product into legal task tiles and verify dependence order and shapes."
+ },
+ {
+  "name": "latin_square_completion_counter",
+  "desc": "count exact completions of a tiny Latin-square board under row/column/symbol constraints."
+ },
+ {
+  "name": "flow_conservation_audit",
+  "desc": "given a random digraph with capacities and a submitted flow, verify capacity, conservation, and compute whether it is a valid minimum-cut certificate."
+ },
+ {
+  "name": "abstract_interpretation_fixed_point_trace",
+  "desc": "evaluate a tiny program over a finite product abstract domain and report the exact least fixed point."
+ },
+ {
+  "name": "tensor_contraction_cost_trace",
+  "desc": "given random sparse tensor shapes, choose the minimal-cost contraction order and verify total operations exactly."
+ },
+ {
+  "name": "counter_machine_run_trace",
+  "desc": "simulate a tiny two-counter machine from reset configurations and report reachability, halting state, or exact run length."
+ },
+ {
+  "name": "perfect_hashing_seed_trace",
+  "desc": "given a small key set and a hash family specification, construct a seed that avoids collisions on the set and verify the guarantee."
+ },
+ {
+  "name": "commutative_rewrite_normal_form_trace",
+  "desc": "normalize tiny commutative/associative expression trees to canonical form and count distinct equivalence classes."
+ },
+ {
+  "name": "maximum_planarity_layout_verifier",
+  "desc": "project a planar straight-line graph and check planarity witness conditions like planar embedding and absence of crossing edges."
+ },
+ {
+  "name": "finite_congruence_class_simulator",
+  "desc": "given random congruence relations on a finite structure, compute exact relation-preserving transitions and closure."
+ },
+ {
+  "name": "chip_firing_stabilization_trace",
+  "desc": "simulate small chip-firing on graphs until stable and report stable configurations exactly."
+ },
+ {
+  "name": "minimal_prefix_code_length_check",
+  "desc": "given a code length per repeated symbol, verify kraft feasibility and compute whether the maximal redundancy occurs."
+ },
+ {
+  "name": "random_csp_sentinel_trace",
+  "desc": "generate a tiny CSP with hidden sentinel constraints and find the exact sentinel-respecting solutions."
+ },
+ {
+  "name": "page_table_translation_trace",
+  "desc": "simulate random virtual-address accesses through paginated tables and report exact frame numbers, faults and TLB outcomes."
+ },
+ {
+  "name": "round_robin_scheduling_trace",
+  "desc": "simulate a time-sliced scheduler and report exact completion, wait and turnaround times for randomized process requests."
+ },
+ {
+  "name": "token_bucket_admission_trace",
+  "desc": "apply randomized network arrival times to a token-bucket limiter and report the exact accept/drop sequence."
+ },
+ {
+  "name": "struct_padding_offset_trace",
+  "desc": "compute exact member offsets, padding bytes and total struct size for randomized heterogeneous member lists."
+ },
+ {
+  "name": "endianness_int_codec_trace",
+  "desc": "encode, decode, rotate and increment fixed-width integers under a requested byte order and report exact bit patterns."
+ },
+ {
+  "name": "avl_rotation_trace",
+  "desc": "insert and delete randomized keys into an AVL tree and report node rotations and balance-factor changes."
+ },
+ {
+  "name": "splay_tree_trace",
+  "desc": "perform randomized accesses on a splay tree and report the exact rotation trace and access counts."
+ },
+ {
+  "name": "cache_coherence_state_trace",
+  "desc": "simulate MESI-like coherence traffic for shared cache lines and report exact line states after randomized reads and writes."
+ },
+ {
+  "name": "process_fork_exec_trace",
+  "desc": "execute a randomized small process-creation workload and report exact exit statuses and scheduling order."
+ },
+ {
+  "name": "free_list_allocator_trace",
+  "desc": "perform randomized allocate/free calls against a binned free-list allocator and report exact addresses and remaining lists."
+ },
+ {
+  "name": "mark_sweep_gc_trace",
+  "desc": "simulate randomized heap graphs under mark-sweep collection and report mark order, roots scanned and reclaimed objects."
+ },
+ {
+  "name": "rope_text_edit_trace",
+  "desc": "apply randomized concat, split, insert and delete edits to a rope structure and report the final text and tree shape."
+ },
+ {
+  "name": "polynomial_gcd_certificate_trace",
+  "desc": "given a candidate gcd and quotient/remainder certificates, verify divisibility invariants and reduce the remainder until degree 0."
+ },
+ {
+  "name": "polytope_facet_separation_audit",
+  "desc": "audit a proposed small polytope by checking vertex enumeration, facet-plane inequality signs, and whether the candidate intersection is exact."
+ },
+ {
+  "name": "tournament_ranking_margin_trace",
+  "desc": "compute exact margins or outcome counts for small oriented matchings and verify that ranking changes preserve the stated order."
+ },
+ {
+  "name": "profile_state_tiling_count_trace",
+  "desc": "derive profile-state DP counts for a small tileable region and explain which state masks force each forced placement."
+ },
+ {
+  "name": "arrangement_line_incidence_count_trace",
+  "desc": "compute the exact vertex and incidence count for a small arrangement of rational lines or low-degree curves."
+ },
+ {
+  "name": "interactive_verifier_transcript_replay",
+  "desc": "replay a small interactive oracle transcript for accept/reject and account for each verifier random tape bit."
+ },
+ {
+  "name": "syndrome_extraction_candidate_trace",
+  "desc": "supply and check syndrome candidates for a small linear-code word and correction claim."
+ },
+ {
+  "name": "delta_stream_decoder_trace",
+  "desc": "decode a self-synchronizing synthetic delta stream and catch off-by-one or carry-boundary errors in reconstruction."
+ },
+ {
+  "name": "fixed_point_block_filter_trace",
+  "desc": "reproduce fixed-point filter arithmetic bit-for-bit and identify every rounding, saturation, and shift point."
+ },
+ {
+  "name": "grammar_normal_form_equality_trace",
+  "desc": "convert a small grammar into an equivalent documented normal form and verify the translation on sample derivations."
+ },
+ {
+  "name": "boolean_cube_margin_check_trace",
+  "desc": "choose exact margin certificates for small Boolean objectives and reject candidates whose implied set does not match."
+ },
+ {
+  "name": "compact_range_set_decoder_trace",
+  "desc": "decode compressed range-encoded synthetic sets and reconcile adjacency boundaries after each run."
+ },
+ {
+  "name": "half_open_lattice_rect_count_trace",
+  "desc": "count integer lattice points strictly inside axis-aligned rectangles after parity-shifted boundary clipping."
+ },
+ {
+  "name": "exact_rational_cosine_decision_trace",
+  "desc": "decide exact sign of cos-like values represented as rational Pythagorean rationals without floating point."
+ },
+ {
+  "name": "bit_reversal_index_transposition_trace",
+  "desc": "permute bit pairs through a fixed ordering and verify whether the image arrangement is a valid permutation."
+ },
+ {
+  "name": "stack_based_postfix_path_evaluation_trace",
+  "desc": "replay parenthesized postfix expressions and report stack discipline violations at each step."
+ },
+ {
+  "name": "bisection_phase_descent_trace",
+  "desc": "maintain two candidate disjoint intervals until reported depth is stable and exits only with certified results."
+ },
+ {
+  "name": "vector_gauss_elimination_rational_trace",
+  "desc": "reduce a small rational matrix with symbolic pivot selection and check exact reduced form."
+ },
+ {
+  "name": "nim_heap_mex_probe_trace",
+  "desc": "compute xor-value winner states and one-move reductions for small heap configurations."
+ },
+ {
+  "name": "deterministic_dirty_bit_scan_trace",
+  "desc": "scan mark-sweep objects in FIFO order and update mark bits and sweep pointer deterministically."
+ },
+ {
+  "name": "bounded_counter_range_codec_trace",
+  "desc": "decode variable-width bounded counters and reject out-of-range encodings at first violation."
+ },
+ {
+  "name": "dual_lattice_point_enumerator",
+  "desc": "enumerate points minimally violating rational half-plane constraints row by row."
+ },
+ {
+  "name": "small_graph_feedback_arc_candidate_trace",
+  "desc": "enumerate candidate feedback arcs and verify each candidate removes a directed cycle exactly once."
+ },
+ {
+  "name": "hand_carry_circuit_underflow_probe",
+  "desc": "evaluates ripple-carry signed arithmetic and reports under/overflow boundaries exactly."
+ },
+ {
+  "name": "gap_array_stride_reconstruction",
+  "desc": "reconstructs a monotonic indexed array from compressed gaps while validating bounds and duplicates."
+ },
+ {
+  "name": "monotone_route_turn_allocator",
+  "desc": "computes the lexicographically smallest path subject to turn-budget constraints in a grid."
+ },
+ {
+  "name": "affine_depth_projection_trace",
+  "desc": "tracks signed perspective/projection depths across affine planes to resolve opaque-surface order."
+ },
+ {
+  "name": "bitwidth_allocator_register_spill",
+  "desc": "allocates packed integers into a fixed register file and counts forced spills by earliest-use order."
+ },
+ {
+  "name": "weighted_interval_median_sweep",
+  "desc": "updates two heaps incrementally and reports running medians for weighted endpoints."
+ },
+ {
+  "name": "two_counter_balanced_parenthesis_trace",
+  "desc": "maintains virtual counters for nested opening/closing categories and reports underflow positions."
+ },
+ {
+  "name": "odd_even_pairing_trace",
+  "desc": "pairs equal-depth stack tokens in odd/even waves and records invalid interactions."
+ },
+ {
+  "name": "bounded_increment_matrix_trace",
+  "desc": "applies a carry-aware increment to fixed-width rows and detects rows requiring propagation."
+ },
+ {
+  "name": "normalized_vector_residue_check",
+  "desc": "computes scaled residues after normalizing rational vector components and verifies exact zero."
+ },
+ {
+  "name": "serial_sum_rounding_plan_trace",
+  "desc": "plans pairwise summation order that minimizes signed rounding error for fixed-point inputs."
+ },
+ {
+  "name": "brzozowski_derivative_equivalence_trace",
+  "desc": "compute exact derivative-based DFA comparison results for random small regular expressions."
+ },
+ {
+  "name": "unsat_core_minimization_trace",
+  "desc": "find the smallest random subset of clauses that remains unsatisfiable."
+ },
+ {
+  "name": "happens_before_partial_order_audit",
+  "desc": "determine whether random small observed event-order constraints are consistent under acyclic release-acquire rules."
+ },
+ {
+  "name": "interval_dependency_delta_trace",
+  "desc": "evaluate exact sign and bounds for tiny interval arithmetic expressions generated from random dependency DAGs."
+ },
+ {
+  "name": "factorial_number_system_permutation_trace",
+  "desc": "invert and lexicographically normalize random permutations using factorial number system ranks."
+ },
+ {
+  "name": "stable_marriage_proposal_trace",
+  "desc": "simulate exact preference-based proposal rounds and verify final stable partner output."
+ },
+ {
+  "name": "exact_knapsack_cover_trace",
+  "desc": "enumerate exact subset-sum cover results under small integer constraints and weight limits."
+ },
+ {
+  "name": "subtype_proof_obligation_trace",
+  "desc": "check exact solvability of subtype constraints over finite join-meet lattices."
+ },
+ {
+  "name": "halfspace_stabbing_count_trace",
+  "desc": "compute exact numbers of covered cells and boundary events for small halfspace arrangements."
+ },
+ {
+  "name": "delta_log_replay_trace",
+  "desc": "replay a random small database delta log with conflict rules and verify restored exact state."
+ },
+ {
+  "name": "certificate_invariant_checker",
+  "desc": "verify path, coloring, or cover certificates against random tiny verifier constraints."
+ },
+ {
+  "name": "exact_parse_bottom_up_reduce_trace",
+  "desc": "reduce random small token strings with a deterministic bottom-up LR parser and report exact reduction steps."
+ }
+]
